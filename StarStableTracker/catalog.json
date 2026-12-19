@@ -1,0 +1,3880 @@
+{
+ "collections": [
+  {
+   "id": "fallen_stars",
+   "title": "Fallen Stars",
+   "items": [
+    {
+     "id": "fallen_stars-aideen-s-plaza-1",
+     "name": "Star 1",
+     "group": "Aideen's Plaza",
+     "note": "(X: 7, Y: 3) Stand directly in front of Konrad (the man sitting on the fountain ledge), and head to the pair of horses, behind the well, to the right. Click on the horse on the right with The Star symbol on it. A star will appear from the well."
+    },
+    {
+     "id": "fallen_stars-aideen-s-plaza-2",
+     "name": "Star 2",
+     "group": "Aideen's Plaza",
+     "note": "Head to X: 6, Y: 1 and grab a cupcake out of the display. Then head to X: 11, Y: 7 and click on the fox in the green trash can, he will dig out a star, grab it, and run off. Chase the fox until you have figured out his running pattern. Then head to the spot he will run to next and place the cupcake "
+    },
+    {
+     "id": "fallen_stars-cliffside-county-1",
+     "name": "Star 1",
+     "group": "Cliffside County",
+     "note": "(X: 107, Y: 177) At a drop behind the arena overlooking the forgotten fields"
+    },
+    {
+     "id": "fallen_stars-cliffside-county-2",
+     "name": "Star 2",
+     "group": "Cliffside County",
+     "note": "(X: 112, Y: 186) On the Riding Arena roof"
+    },
+    {
+     "id": "fallen_stars-cliffside-county-3",
+     "name": "Star 3",
+     "group": "Cliffside County",
+     "note": "(X: 129, Y: 189) Go to X: 126, Y: 194, face east and go past the fence. Then ride to your left along the cliff, the star is over the rock and next to a tree."
+    },
+    {
+     "id": "fallen_stars-cliffside-county-4",
+     "name": "Star 4",
+     "group": "Cliffside County",
+     "note": "(X: 107, Y: 195) Next to a campfire, behind a birch tree."
+    },
+    {
+     "id": "fallen_stars-cliffside-county-5",
+     "name": "Star 5",
+     "group": "Cliffside County",
+     "note": "(X: 130, Y: 205) Go to X: 132, Y: 203. there is a safe drop to the star."
+    },
+    {
+     "id": "fallen_stars-cliffside-county-6",
+     "name": "Star 6",
+     "group": "Cliffside County",
+     "note": "(X: 108, Y: 198) Go to X: 115, Y: 200 and face south. Go down the hill and go right. There will be a sand path below the water that your horse can walk on. Follow to the star."
+    },
+    {
+     "id": "fallen_stars-crescent-moon-village-1",
+     "name": "Star 1",
+     "group": "Crescent Moon Village",
+     "note": "(X: 89, Y: 323) Underneath the fishing dock."
+    },
+    {
+     "id": "fallen_stars-crescent-moon-village-2",
+     "name": "Star 2",
+     "group": "Crescent Moon Village",
+     "note": "(X: 88, Y: 331) In bushes by building near windmill and market stall."
+    },
+    {
+     "id": "fallen_stars-crescent-moon-village-3",
+     "name": "Star 3",
+     "group": "Crescent Moon Village",
+     "note": "(X: 94, Y: 332) In the bushes between the houses next to Camilla Turnstone."
+    },
+    {
+     "id": "fallen_stars-dundull-1",
+     "name": "Star 1",
+     "group": "Dundull",
+     "note": "(X: 371, Y: 365) Under a dock."
+    },
+    {
+     "id": "fallen_stars-dundull-2",
+     "name": "Star 2",
+     "group": "Dundull",
+     "note": "(X: 394, Y: 343) Next to a tree, near the bus stop."
+    },
+    {
+     "id": "fallen_stars-dundull-3",
+     "name": "Star 3",
+     "group": "Dundull",
+     "note": "(X: 388, Y: 346) In the corn field next to the village."
+    },
+    {
+     "id": "fallen_stars-dundull-4",
+     "name": "Star 4",
+     "group": "Dundull",
+     "note": "(X: 381, Y: 356) Behind a house on the main square."
+    },
+    {
+     "id": "fallen_stars-dundull-5",
+     "name": "Star 5",
+     "group": "Dundull",
+     "note": "(X: 393, Y: 365) Behind a tree on the hill surrounding the village."
+    },
+    {
+     "id": "fallen_stars-the-everwind-fields-1",
+     "name": "Star 1",
+     "group": "The Everwind Fields",
+     "note": "(X: 200, Y: 121) In a hole by the bottom of the mountain south of Observatory."
+    },
+    {
+     "id": "fallen_stars-the-everwind-fields-2",
+     "name": "Star 2",
+     "group": "The Everwind Fields",
+     "note": "(X: 166, Y: 119) Behind the Ski Lift. The star will be in a clump of bushes."
+    },
+    {
+     "id": "fallen_stars-the-everwind-fields-3",
+     "name": "Star 3",
+     "group": "The Everwind Fields",
+     "note": "(X: 149, Y: 129) Behind a white house at The Baroness' Racetrack."
+    },
+    {
+     "id": "fallen_stars-the-everwind-fields-4",
+     "name": "Star 4",
+     "group": "The Everwind Fields",
+     "note": "(X: 197, Y: 149) In between a clump of boulders."
+    },
+    {
+     "id": "fallen_stars-the-everwind-fields-5",
+     "name": "Star 5",
+     "group": "The Everwind Fields",
+     "note": "(X: 175, Y: 144) In the Everwind Dumping Site. Inside a big U shaped boulder."
+    },
+    {
+     "id": "fallen_stars-firgrove-1",
+     "name": "Star 1",
+     "group": "Firgrove",
+     "note": "(X: 312, Y: 246) In a hole filled with trees and bushes to the left of Birk's Passage."
+    },
+    {
+     "id": "fallen_stars-firgrove-2",
+     "name": "Star 2",
+     "group": "Firgrove",
+     "note": "(X: 341, Y: 240) In some bushes near a mountain at the right side of the spies' summer house - approach via right side of bear's cave."
+    },
+    {
+     "id": "fallen_stars-firgrove-3",
+     "name": "Star 3",
+     "group": "Firgrove",
+     "note": "(X: 300, Y: 215) In the bushes next to one of the buildings in Silverglade Mine."
+    },
+    {
+     "id": "fallen_stars-firgrove-4",
+     "name": "Star 4",
+     "group": "Firgrove",
+     "note": "(X: 323, Y: 194) In the bushes under the wooden bridge, near the start of the Firgrove racetrack."
+    },
+    {
+     "id": "fallen_stars-firgrove-5",
+     "name": "Star 5",
+     "group": "Firgrove",
+     "note": "(X: 350, Y: 185) Between two trees on ledge with white fence overlooking Firgrove Village. Turn left at the end of the bridge (x:339, Y:199) and go up the mountain."
+    },
+    {
+     "id": "fallen_stars-firgrove-6",
+     "name": "Star 6",
+     "group": "Firgrove",
+     "note": "(X: 353, Y: 175) Tree behind house in Firgrove Village."
+    },
+    {
+     "id": "fallen_stars-firgrove-7",
+     "name": "Star 7",
+     "group": "Firgrove",
+     "note": "(X:312, Y:162) Behind the Mountaineer's Hut up on the hidden mountain path. Take path beneath fallen tree bridge and to the right. go to the firgrove passage and veer off at the first fence break walk the grassy path climb off your horse and go on foot."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-1",
+     "name": "Star 1",
+     "group": "The Forgotten Fields",
+     "note": "(X: 121, Y: 217) This star requires four people to get. There will be a clearing with four stones with star patterns on them. Each person must stand on one stone and you will get an anim before a star will appear on the stone in the middle."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-2",
+     "name": "Star 2",
+     "group": "The Forgotten Fields",
+     "note": "(X: 114, Y: 226) Found atop Pumpkin Cliff Head to X: 113, Y: 223 and face east, you will see a small path in between a pine tree and a rock face, follow the trail. Once you have reached X: 119, Y:224, stop and face west. You will see the rock path continues, carefully follow the path up to a patch o"
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-3",
+     "name": "Star 3",
+     "group": "The Forgotten Fields",
+     "note": "(X: 98, Y: 206) Underneath the Bridge along the Greydew Coast heading toward Wolf Hall Inn/Greendale. You will have to jump and fall to reach it. Easiest to attempt closer/alongside the bridge."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-4",
+     "name": "Star 4",
+     "group": "The Forgotten Fields",
+     "note": "(X: 68, Y: 206) Behind a large boulder. This is in a crevice with a tree inside. You will need to go in to get the star. Call for pickup required."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-5",
+     "name": "Star 5",
+     "group": "The Forgotten Fields",
+     "note": "(X: 37, Y: 201) Follow the coastline West past the Ancient Tree and it's on the side of the cliff behind a rock."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-6",
+     "name": "Star 6",
+     "group": "The Forgotten Fields",
+     "note": "(X: 77, Y: 212) Head to X: 91, Y: 218 and face northwest you should be looking at a space between the two fences. Follow the trail to the coordinates on the left, the star will be behind a giant tree."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-7",
+     "name": "Star 7",
+     "group": "The Forgotten Fields",
+     "note": "(X: 78, Y: 188) Head to the coordinates on the left and you will notice a star in the middle of a circle of runestones. run into it and the star will start to travel in front of you just out of your reach. Stop your horse, dismount and walk up to the star. you will then be able to collect it."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--1",
+     "name": "Star 1",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 90, Y: 192) Behind a little house on the hill."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--2",
+     "name": "Star 2",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 80, Y: 172) In the Medieval Camp, behind the wooden stands."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--3",
+     "name": "Star 3",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 73, Y: 165) In the bushes near the shore."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--4",
+     "name": "Star 4",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 57, Y: 176) At the beach, in between the rocks."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--5",
+     "name": "Star 5",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 57, Y: 194) In the bushes, between trees."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--6",
+     "name": "Star 6",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 102, Y: 162) Under a hanging rock at the beach."
+    },
+    {
+     "id": "fallen_stars-the-forgotten-fields-north--7",
+     "name": "Star 7",
+     "group": "The Forgotten Fields (North)",
+     "note": "(X: 86, Y: 204) Behind a little house, near the Unfortunate Dews' Farm."
+    },
+    {
+     "id": "fallen_stars-fort-pinta-1",
+     "name": "Star 1",
+     "group": "Fort Pinta",
+     "note": "(X: 251, Y: 252) On a tiny island at the beach."
+    },
+    {
+     "id": "fallen_stars-fort-pinta-2",
+     "name": "Star 2",
+     "group": "Fort Pinta",
+     "note": "(X: 241, Y: 264) At the end of the wall surrounding Fort Pinta."
+    },
+    {
+     "id": "fallen_stars-fort-pinta-3",
+     "name": "Star 3",
+     "group": "Fort Pinta",
+     "note": "(X: 239, Y: 271) On one of the towers of the surrounding wall."
+    },
+    {
+     "id": "fallen_stars-fort-pinta-4",
+     "name": "Star 4",
+     "group": "Fort Pinta",
+     "note": "(X: 236, Y: 274) On a little balcony facing the harbor, on the surrounding wall."
+    },
+    {
+     "id": "fallen_stars-fort-pinta-5",
+     "name": "Star 5",
+     "group": "Fort Pinta",
+     "note": "(X: 234, Y: 258) Between little sheds at the beach."
+    },
+    {
+     "id": "fallen_stars-fort-pinta-6",
+     "name": "Star 6",
+     "group": "Fort Pinta",
+     "note": "(X: 233, Y: 274) On the terrace behind the disco, next to one of the sofas."
+    },
+    {
+     "id": "fallen_stars-the-golden-fields-1",
+     "name": "Star 1",
+     "group": "The Golden Fields",
+     "note": "(X: 230, Y: 212) Behind haybales in a storage area between the mountains."
+    },
+    {
+     "id": "fallen_stars-the-golden-fields-2",
+     "name": "Star 2",
+     "group": "The Golden Fields",
+     "note": "(X: 239, Y: 213) In bushes by a tree by the shore of the Silversong River."
+    },
+    {
+     "id": "fallen_stars-the-golden-fields-3",
+     "name": "Star 3",
+     "group": "The Golden Fields",
+     "note": "(X: 206, Y: 221) On a cliff located behind the G.E.D Billboard."
+    },
+    {
+     "id": "fallen_stars-the-golden-fields-4",
+     "name": "Star 4",
+     "group": "The Golden Fields",
+     "note": "(X: 243, Y: 189) In bushes by An old boathouse."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-1",
+     "name": "Star 1",
+     "group": "Goldenhills Valley",
+     "note": "(X: 125 , Y: 151) In a bush on a hidden path behind Jasper's barn."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-2",
+     "name": "Star 2",
+     "group": "Goldenhills Valley",
+     "note": "(X: 114, Y: 108) Just outside the witch's cave to the left in brambles/bushes."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-3",
+     "name": "Star 3",
+     "group": "Goldenhills Valley",
+     "note": "(X: 119 Y: 96) West side of the witch's swamp on the shore, you have to jump from the platform onto the ledge of the shore to get it. Jump into the swamp to return to the entrance."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-4",
+     "name": "Star 4",
+     "group": "Goldenhills Valley",
+     "note": "(X: 74, Y: 126) In a large bush along the race track."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-5",
+     "name": "Star 5",
+     "group": "Goldenhills Valley",
+     "note": "(X: 77, Y: 137) In a bush at the base of a cliff."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-6",
+     "name": "Star 6",
+     "group": "Goldenhills Valley",
+     "note": "(X: 74, Y: 151) Go to X: 80, Y: 147 and jump over the fence. Follow the trail. The star is in a bush beside the hut."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-7",
+     "name": "Star 7",
+     "group": "Goldenhills Valley",
+     "note": "(X: 67, Y: 155) Scarecrow Hill in the old church ruins."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-8",
+     "name": "Star 8",
+     "group": "Goldenhills Valley",
+     "note": "(X: 51, Y: 152) Inside Smuggler's Cave behind a pole."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-9",
+     "name": "Star 9",
+     "group": "Goldenhills Valley",
+     "note": "(X: 49 Y: 135) In a bush behind some barrels at Labyrinth Shore."
+    },
+    {
+     "id": "fallen_stars-goldenhills-valley-10",
+     "name": "Star 10",
+     "group": "Goldenhills Valley",
+     "note": "(X: 36, Y: 74) In a bush along the race track."
+    },
+    {
+     "id": "fallen_stars-governor-s-fall-1",
+     "name": "Star 1",
+     "group": "Governor's Fall",
+     "note": "(X: 2, Y: 7) In an alley behind Jollister, behind a trash can in the corner."
+    },
+    {
+     "id": "fallen_stars-governor-s-fall-2",
+     "name": "Star 2",
+     "group": "Governor's Fall",
+     "note": "(X: 0, Y: 3) You will be standing in front of Star Stable HQ, Click on the keypad and enter the code 1085, a star will appear in the alley to the right."
+    },
+    {
+     "id": "fallen_stars-governor-s-fall-3",
+     "name": "Star 3",
+     "group": "Governor's Fall",
+     "note": "There is a green car driving around with a Star on top of it, You will have to chase it."
+    },
+    {
+     "id": "fallen_stars-the-graydew-mountains-1",
+     "name": "Star 1",
+     "group": "The Graydew Mountains",
+     "note": "(X: 101, Y: 287) The star is behind a boulder, behind the grape fields, near two trees."
+    },
+    {
+     "id": "fallen_stars-the-graydew-mountains-2",
+     "name": "Star 2",
+     "group": "The Graydew Mountains",
+     "note": "(X: 122, Y: 314) A little ways off the path to observatory 12 off the 2nd hair pin turn on the cliff between a boulder and a tree."
+    },
+    {
+     "id": "fallen_stars-the-graydew-mountains-3",
+     "name": "Star 3",
+     "group": "The Graydew Mountains",
+     "note": "(X: 123, Y:252) Head inside the secret Greydew pass. X: 122 Y: 250, the star is behind the big tree on the left."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-1",
+     "name": "Star 1",
+     "group": "The Harvest Counties",
+     "note": "(X: 69, Y: 250) The star is spinning on one of the blades of the mill. You may need to jump on the bags beside the mill to reach it. Depending on the day, the Mill may not be working and you will have to speak to Jakob, to get it spinning again."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-2",
+     "name": "Star 2",
+     "group": "The Harvest Counties",
+     "note": "(X: 24, Y: 270) Next to the flower field, between the back of Dorith's house and a large rock."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-3",
+     "name": "Star 3",
+     "group": "The Harvest Counties",
+     "note": "(X: 35, Y: 269) Found at the Abandoned Picnic. Head to X: 36, Y: 266 and face northwest, you should be looking at a white hone pole. Ride up to it, stop and face south. Go up the rocky hill in front of you and head to the coordinates on the left."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-4",
+     "name": "Star 4",
+     "group": "The Harvest Counties",
+     "note": "(X: 44, Y: 272) Underneath the broken dock."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-5",
+     "name": "Star 5",
+     "group": "The Harvest Counties",
+     "note": "(X: 3, Y: 247) At the Old Runestone. Head to X: 6, Y: 253 and face northwest, you should see a sole runestone, on a small island. Jump to the submerged road and head towards the stone. The star will be floating behind it."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-6",
+     "name": "Star 6",
+     "group": "The Harvest Counties",
+     "note": "(X: 30, Y: 221) In a wheelbarrow, at the end of the dock."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-7",
+     "name": "Star 7",
+     "group": "The Harvest Counties",
+     "note": "(X: 149, Y: 257) Hidden between Wolf Hall Inn and Epona, above the gate."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-8",
+     "name": "Star 8",
+     "group": "The Harvest Counties",
+     "note": "(X: 105, Y: 251) In Greendale forest, bushes along the Challenging Greendale Race route."
+    },
+    {
+     "id": "fallen_stars-the-harvest-counties-9",
+     "name": "Star 9",
+     "group": "The Harvest Counties",
+     "note": "(X: 109, Y: 242) Head to the coordinates on the left and you will be in front of the rope ladder to a tree house, You must have the tree house key to enter it. Dismount and use the key on the ladder to be brought up. The star will be right in front of you."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-1",
+     "name": "Star 1",
+     "group": "Hollow Woods",
+     "note": "(X: 229, Y: 126) Next to a tree."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-2",
+     "name": "Star 2",
+     "group": "Hollow Woods",
+     "note": "(X: 230, Y: 159) In a tree trunk."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-3",
+     "name": "Star 3",
+     "group": "Hollow Woods",
+     "note": "(X: 206, Y: 163) Behind the board."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-4",
+     "name": "Star 4",
+     "group": "Hollow Woods",
+     "note": "(X: 271, Y: 165) Behind a tree."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-5",
+     "name": "Star 5",
+     "group": "Hollow Woods",
+     "note": "(X: 273, Y: 150) In a tree trunk."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-6",
+     "name": "Star 6",
+     "group": "Hollow Woods",
+     "note": "(X: 253, Y: 126) In a tree root."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-7",
+     "name": "Star 7",
+     "group": "Hollow Woods",
+     "note": "(X: 222, Y: 172) In the bushes next to the tree with carved names."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-8",
+     "name": "Star 8",
+     "group": "Hollow Woods",
+     "note": "(X: 293, Y: 96) In a shed behind Avalon's house."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-9",
+     "name": "Star 9",
+     "group": "Hollow Woods",
+     "note": "(X: 234, Y: 106) Next to a tree."
+    },
+    {
+     "id": "fallen_stars-hollow-woods-10",
+     "name": "Star 10",
+     "group": "Hollow Woods",
+     "note": "(X: 226, Y: 145) Interact with the blue sparkles at the bottom of the tree and the star will come down."
+    },
+    {
+     "id": "fallen_stars-jarlaheim-1",
+     "name": "Star 1",
+     "group": "Jarlaheim",
+     "note": "(X: 46, Y: 249) In the corner of the south tower balcony."
+    },
+    {
+     "id": "fallen_stars-jarlaheim-2",
+     "name": "Star 2",
+     "group": "Jarlaheim",
+     "note": "(X: 47, Y: 250) Dark Alley between a shop and empty stall near eastern gate."
+    },
+    {
+     "id": "fallen_stars-jarlaheim-3",
+     "name": "Star 3",
+     "group": "Jarlaheim",
+     "note": "(X: 40, Y: 237) Behind the wall between two buildings next to Jan Jarlasson across from transport trailer."
+    },
+    {
+     "id": "fallen_stars-jarlaheim-4",
+     "name": "Star 4",
+     "group": "Jarlaheim",
+     "note": "(X: 46, Y: 239) Tucked in a corner between the wall and the ramp near Cornelia."
+    },
+    {
+     "id": "fallen_stars-jarlaheim-5",
+     "name": "Star 5",
+     "group": "Jarlaheim",
+     "note": "(X: 49, Y: 253) Inside a barrel by Stablebucks Café."
+    },
+    {
+     "id": "fallen_stars-jorvik-city-mall-1",
+     "name": "Star 1",
+     "group": "Jorvik City Mall",
+     "note": "(X: 2, Y: 2) On the third floor inside a concrete pipe by the stairs."
+    },
+    {
+     "id": "fallen_stars-jorvik-city-harbor-pier-13--1",
+     "name": "Star 1",
+     "group": "Jorvik City Harbor (Pier 13)",
+     "note": "(X: 8, Y: 17) Walk into the Security Guard that is standing on the left side of the main building, he will then drop a key to pick up. Walk then to the coordinates, unlock the gates and follow the stairs up."
+    },
+    {
+     "id": "fallen_stars-marchenghast-1",
+     "name": "Star 1",
+     "group": "Marchenghast",
+     "note": "(X: 85 Y: 79) Inside Marchenghast Maze"
+    },
+    {
+     "id": "fallen_stars-marchenghast-2",
+     "name": "Star 2",
+     "group": "Marchenghast",
+     "note": "(X: 77 Y: 65) Behind the House"
+    },
+    {
+     "id": "fallen_stars-marchenghast-3",
+     "name": "Star 3",
+     "group": "Marchenghast",
+     "note": "(X: 110 Y: 58) Below the Veiled Hamlet"
+    },
+    {
+     "id": "fallen_stars-marchenghast-4",
+     "name": "Star 4",
+     "group": "Marchenghast",
+     "note": "(X: 99 Y: 47) Left of the Veiled Hamlet"
+    },
+    {
+     "id": "fallen_stars-marchenghast-5",
+     "name": "Star 5",
+     "group": "Marchenghast",
+     "note": "(X: 64 Y: 52) Jump from beside the Watchtower"
+    },
+    {
+     "id": "fallen_stars-marchenghast-7",
+     "name": "Star 7",
+     "group": "Marchenghast",
+     "note": "(X: 75 Y: 48) In a small hollow near the Swamp"
+    },
+    {
+     "id": "fallen_stars-marchenghast-8",
+     "name": "Star 8",
+     "group": "Marchenghast",
+     "note": "(X: 89 Y: 63) Beside the Castle Wall"
+    },
+    {
+     "id": "fallen_stars-marchenghast-9",
+     "name": "Star 9",
+     "group": "Marchenghast",
+     "note": "(X: 102 Y: 37) Veiled Hamlet beside a house"
+    },
+    {
+     "id": "fallen_stars-marchenghast-10",
+     "name": "Star 10",
+     "group": "Marchenghast",
+     "note": "(X: 96 Y: 85) Go to X: 94 Y: 85 and go through the part between the smaller door (on the left) and the big door, You´ll come out in a hidden alley. Go to the wagon on the left and the star is inside it."
+    },
+    {
+     "id": "fallen_stars-mirror-marshes-1",
+     "name": "Star 1",
+     "group": "Mirror Marshes",
+     "note": "(X: 161, Y: 324) In the water in some cattails. Hard to see. Requires you to walk towards it then click."
+    },
+    {
+     "id": "fallen_stars-mirror-marshes-2",
+     "name": "Star 2",
+     "group": "Mirror Marshes",
+     "note": "(X: 142, Y: 315) Between rocks hidden behind a tree."
+    },
+    {
+     "id": "fallen_stars-mirror-marshes-3",
+     "name": "Star 3",
+     "group": "Mirror Marshes",
+     "note": "(X: 159, Y: 335) Between rocks and trees."
+    },
+    {
+     "id": "fallen_stars-mirror-marshes-4",
+     "name": "Star 4",
+     "group": "Mirror Marshes",
+     "note": "(X: 169, Y: 311) Go to X: 156 Y: 312 on Full Moon Road. Face east. Ride along the shoreline. It's between a tree and rocks."
+    },
+    {
+     "id": "fallen_stars-mirror-marshes-5",
+     "name": "Star 5",
+     "group": "Mirror Marshes",
+     "note": "(X: 166, Y: 333) In some bushes between a group of trees."
+    },
+    {
+     "id": "fallen_stars-mistfall-1",
+     "name": "Star 1",
+     "group": "Mistfall",
+     "note": "(X: 390, Y: 288) Head to X: 388, Y: 291, and face North, you should be staring at a bush. Walk through it and follow the hidden trail."
+    },
+    {
+     "id": "fallen_stars-mistfall-2",
+     "name": "Star 2",
+     "group": "Mistfall",
+     "note": "(X: 327, Y: 318) The hidden campsite at The Keel. Go to X: 332, Y: 324 and follow the narrow path along the oceanside."
+    },
+    {
+     "id": "fallen_stars-mistfall-3",
+     "name": "Star 3",
+     "group": "Mistfall",
+     "note": "(X: 301, Y: 254) Head to X: 310, Y: 257, and face northwest. You should be facing a bush. Walk through it and follow the path to the coordinates. It will be behind the tree."
+    },
+    {
+     "id": "fallen_stars-mistfall-4",
+     "name": "Star 4",
+     "group": "Mistfall",
+     "note": "(X: 315, Y: 259) In the animal pen, in a small cave filled with bushes."
+    },
+    {
+     "id": "fallen_stars-mistfall-5",
+     "name": "Star 5",
+     "group": "Mistfall",
+     "note": "(X: 334, Y: 310) Head to X: 326, Y: 311, and face south, You should be facing a rocky hill. Carefully ride up the hill until you reach the log bridge. Cross the bridge and follow the hidden trail."
+    },
+    {
+     "id": "fallen_stars-mistfall-6",
+     "name": "Star 6",
+     "group": "Mistfall",
+     "note": "(X: 378, Y: 330) Head to X: 385, Y: 347 and pick up a loose carrot on the ground, then head to the coordinates on the left and you will notice a hole next to the tree. Place a carrot by the hole and a rabbit will appear and give you a star."
+    },
+    {
+     "id": "fallen_stars-mistfall-7",
+     "name": "Star 7",
+     "group": "Mistfall",
+     "note": "(X: 371, Y: 315 (on the island in Mistfall Lake)) Head to X: 386, Y: 356 (just across the road from Rania Varanger's house) and click the garbage bin to get some bread crumbs, then head to the coordinates on the left. Place the crumbs on the water, and a fish will bring the star to you."
+    },
+    {
+     "id": "fallen_stars-mistfall-8",
+     "name": "Star 8",
+     "group": "Mistfall",
+     "note": "(X: 364, Y: 332) Head to X: 387, Y: 356, (across the road from Rania's and down toward the barn on the right) click the cookie on the table to get some bread and cookie crumbs, then head to X: 359, Y: 328 on the peregrine trail and face East. Walk forward onto the edge and place the crumbs there. A "
+    },
+    {
+     "id": "fallen_stars-moorland-1",
+     "name": "Star 1",
+     "group": "Moorland",
+     "note": "(X: 186, Y: 240) Behind the Moorland barn, in between the barn and the fence."
+    },
+    {
+     "id": "fallen_stars-moorland-2",
+     "name": "Star 2",
+     "group": "Moorland",
+     "note": "(X: 179, Y: 251) Behind a fence section, along the Moorland Championship route."
+    },
+    {
+     "id": "fallen_stars-moorland-3",
+     "name": "Star 3",
+     "group": "Moorland",
+     "note": "(X: 170, Y: 238) Near the old pole bending grounds beside a cliff."
+    },
+    {
+     "id": "fallen_stars-moorland-4",
+     "name": "Star 4",
+     "group": "Moorland",
+     "note": "(X: 179, Y: 229) In the mine, when you go in head to the left and go through the hallway."
+    },
+    {
+     "id": "fallen_stars-moorland-5",
+     "name": "Star 5",
+     "group": "Moorland",
+     "note": "(X: 189, Y: 228) Just behind Conrad Maarsden's house."
+    },
+    {
+     "id": "fallen_stars-moorland-6",
+     "name": "Star 6",
+     "group": "Moorland",
+     "note": "(X: 204, Y: 223) In the GED worksite, behind a bush near one of the wooden sheds."
+    },
+    {
+     "id": "fallen_stars-moorland-7",
+     "name": "Star 7",
+     "group": "Moorland",
+     "note": "(X: 212, Y: 228) Behind Old Jasper's house, past the fence to Fort Pinta. It's hiding under a tree."
+    },
+    {
+     "id": "fallen_stars-moorland-8",
+     "name": "Star 8",
+     "group": "Moorland",
+     "note": "(X: 218, Y: 244) Near Loop's Fishing Gear, in the water."
+    },
+    {
+     "id": "fallen_stars-moorland-9",
+     "name": "Star 9",
+     "group": "Moorland",
+     "note": "(X: 216, Y: 249) Up near the lighthouse, hiding in a bush."
+    },
+    {
+     "id": "fallen_stars-new-hillcrest-1",
+     "name": "Star 1",
+     "group": "New Hillcrest",
+     "note": "(X: 143, Y: 335) Behind the beige house on its roof. You will need to jump onto the deck to reach it."
+    },
+    {
+     "id": "fallen_stars-new-hillcrest-2",
+     "name": "Star 2",
+     "group": "New Hillcrest",
+     "note": "(X: 154, Y: 341) Behind the Winterwell Mansion."
+    },
+    {
+     "id": "fallen_stars-new-hillcrest-3",
+     "name": "Star 3",
+     "group": "New Hillcrest",
+     "note": "(X: 137, Y: 332) Head to X: 145, Y:336 you will be on a hill behind the Cul-de-sac. Face Northwest and follow the thin strip of land next to the wall, walk the road until you reach a small brown cliff, the Star will be in the middle of it."
+    },
+    {
+     "id": "fallen_stars-new-hillcrest-4",
+     "name": "Star 4",
+     "group": "New Hillcrest",
+     "note": "(X: 150, Y: 391) Head to X: 143, Y: 356 and you will see to flag markers laying on the sand, click on them and a star will appear, prompting a special race complete the race to win the star."
+    },
+    {
+     "id": "fallen_stars-nilmer-s-highland-1",
+     "name": "Star 1",
+     "group": "Nilmer's Highland",
+     "note": "(X: 150, Y: 228) Go straight down path into ravine to the left of Ydris's Circus. In brambles by tree."
+    },
+    {
+     "id": "fallen_stars-nilmer-s-highland-2",
+     "name": "Star 2",
+     "group": "Nilmer's Highland",
+     "note": "(X: 144, Y: 226) On top of rock near bridge."
+    },
+    {
+     "id": "fallen_stars-nilmer-s-highland-3",
+     "name": "Star 3",
+     "group": "Nilmer's Highland",
+     "note": "(X: 154, Y: 237) Between stone fence and rock face beside tree in brambles."
+    },
+    {
+     "id": "fallen_stars-nilmer-s-highland-4",
+     "name": "Star 4",
+     "group": "Nilmer's Highland",
+     "note": "(X: 164, Y: 244) Down along riverside in Smugglers' Hideout. Approach from Birch Hill/Old Silverglade Road along Southsilver Waters. (Walk around behind fencing to obtain."
+    },
+    {
+     "id": "fallen_stars-shipwreck-shore-1",
+     "name": "Star 1",
+     "group": "Shipwreck Shore",
+     "note": "(X: 48, Y:316) In a bush between some rocks."
+    },
+    {
+     "id": "fallen_stars-shipwreck-shore-2",
+     "name": "Star 2",
+     "group": "Shipwreck Shore",
+     "note": "(X: 53, Y: 340) On top of a small hill in bushes south of the shore."
+    },
+    {
+     "id": "fallen_stars-shipwreck-shore-3",
+     "name": "Star 3",
+     "group": "Shipwreck Shore",
+     "note": "(X: 55, Y: 316) In a clearing with bushes and trees close to the shore."
+    },
+    {
+     "id": "fallen_stars-silverglade-village-1",
+     "name": "Star 1",
+     "group": "Silverglade Village",
+     "note": "(X: 187 Y: 191) Click on the lyre at the top of the fountain in the main town square opposite the council man, the star will then appear."
+    },
+    {
+     "id": "fallen_stars-silverglade-village-2",
+     "name": "Star 2",
+     "group": "Silverglade Village",
+     "note": "(X: 188 Y: 196) On the tree"
+    },
+    {
+     "id": "fallen_stars-silverglade-village-3",
+     "name": "Star 3",
+     "group": "Silverglade Village",
+     "note": "(X: 189 Y: 179) Click on the ball, the star will then fall from the pole for you to collect."
+    },
+    {
+     "id": "fallen_stars-silverglade-vineyard-1",
+     "name": "Star 1",
+     "group": "Silverglade Vineyard",
+     "note": "(X: 139, Y: 162) In the Wine cellar basement where the irrigation computer is. Behind the pump."
+    },
+    {
+     "id": "fallen_stars-silverglade-vineyard-2",
+     "name": "Star 2",
+     "group": "Silverglade Vineyard",
+     "note": "(X: 138, Y: 170) Inside the Library, move your camera to look at the ceiling."
+    },
+    {
+     "id": "fallen_stars-silverglade-vineyard-3",
+     "name": "Star 3",
+     "group": "Silverglade Vineyard",
+     "note": "(X: 132, Y: 161) Behind the barrels."
+    },
+    {
+     "id": "fallen_stars-silverglade-vineyard-4",
+     "name": "Star 4",
+     "group": "Silverglade Vineyard",
+     "note": "(X: 153, Y: 160) Next to the little Gardenhouse."
+    },
+    {
+     "id": "fallen_stars-silverglade-vineyard-5",
+     "name": "Star 5",
+     "group": "Silverglade Vineyard",
+     "note": "(X: 135, Y: 173) Go to area with Tyra and the building surrounded by hay bales. It is located next to the white tree behind the white and iron fence to the right of the building. (You will need to walk along the ledge behind the fence to reach it.)"
+    },
+    {
+     "id": "fallen_stars-south-epona-1",
+     "name": "Star 1",
+     "group": "South Epona",
+     "note": "(X: 113 Y: 368) To the right of the secret entrance to Fort Maria"
+    },
+    {
+     "id": "fallen_stars-south-epona-2",
+     "name": "Star 2",
+     "group": "South Epona",
+     "note": "(X: 118 Y: 369) Next to the main entrance of Fort Maria, behind the wall to the left of the door"
+    },
+    {
+     "id": "fallen_stars-south-epona-3",
+     "name": "Star 3",
+     "group": "South Epona",
+     "note": "(X: 91 Y: 299) Behind Li-Jian in Stormgarden, behind a set of hay bales"
+    },
+    {
+     "id": "fallen_stars-south-epona-4",
+     "name": "Star 4",
+     "group": "South Epona",
+     "note": "(X: 95 Y: 294) Next to the shed in the pig sty in Stormgarden"
+    },
+    {
+     "id": "fallen_stars-south-epona-5",
+     "name": "Star 5",
+     "group": "South Epona",
+     "note": "(X: 133, Y: 303) Inside Observatory 12 on the top level"
+    },
+    {
+     "id": "fallen_stars-south-epona-6",
+     "name": "Star 6",
+     "group": "South Epona",
+     "note": "(X: 130 Y: 301) Next to the ramp outside Observatory 12 behind a rock"
+    },
+    {
+     "id": "fallen_stars-south-epona-7",
+     "name": "Star 7",
+     "group": "South Epona",
+     "note": "(X: 153 Y: 390) Behind the rock"
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-1",
+     "name": "Star 1",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 202, Y: 351) On top of a tall rock. You will have to jump for it."
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-2",
+     "name": "Star 2",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 159, Y: 379) On a cliff hidden behind some branches."
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-3",
+     "name": "Star 3",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 275 ,Y: 352) Beneath top layer of rock cliff behind and above the Farm stable."
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-4",
+     "name": "Star 4",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 282, Y: 371) Underneath the jutting rocks facing SE along the cliff's edge."
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-5",
+     "name": "Star 5",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 291, Y: 393) Behind the lighthouse. Go up stairs on foot and around."
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-6",
+     "name": "Star 6",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 285, Y: 393) Underneath the Outhouse, You have to fall to reach it."
+    },
+    {
+     "id": "fallen_stars-south-hoof-peninsula-7",
+     "name": "Star 7",
+     "group": "South Hoof Peninsula",
+     "note": "(X: 244, Y: 378) Click on the purple rune on the rock and the star will appear and start flying away. You will have to catch it. Click it while it’s in the air and it will return to the original coordinates, where you can collect it."
+    },
+    {
+     "id": "fallen_stars-sunset-isles-1",
+     "name": "Star 1",
+     "group": "Sunset Isles",
+     "note": "(X: 118, Y: 380) Next to a rock on the north side of the Isles."
+    },
+    {
+     "id": "fallen_stars-sunset-isles-2",
+     "name": "Star 2",
+     "group": "Sunset Isles",
+     "note": "(X: 126, Y: 389) In the bushes on one of the bigger isles."
+    },
+    {
+     "id": "fallen_stars-sunset-isles-3",
+     "name": "Star 3",
+     "group": "Sunset Isles",
+     "note": "(X: 97, Y: 392) Next to a rock on the west side of the Isles."
+    },
+    {
+     "id": "fallen_stars-valedale-1",
+     "name": "Star 1",
+     "group": "Valedale",
+     "note": "(X: 256, Y: 86) Druid's paddock, close to a blue flames, behind a tree."
+    },
+    {
+     "id": "fallen_stars-valedale-2",
+     "name": "Star 2",
+     "group": "Valedale",
+     "note": "(X: 266, Y: 95) Druid's Paddock - close to rock ledge, walk out to retrieve."
+    },
+    {
+     "id": "fallen_stars-valedale-3",
+     "name": "Star 3",
+     "group": "Valedale",
+     "note": "(X: 296, Y: 84) Ledge near entrance of Valley of the Hidden Dinosaur."
+    },
+    {
+     "id": "fallen_stars-valedale-4",
+     "name": "Star 4",
+     "group": "Valedale",
+     "note": "(X: 283, Y: 102) Under the bridge, jump in and swim from left side of bridge and under."
+    },
+    {
+     "id": "fallen_stars-valedale-5",
+     "name": "Star 5",
+     "group": "Valedale",
+     "note": "(X: 301, Y: 110) By the bench in the open resting area."
+    },
+    {
+     "id": "fallen_stars-valedale-6",
+     "name": "Star 6",
+     "group": "Valedale",
+     "note": "(X: 329, Y: 104) Go Across the bridge to the falls go down the sand and run into the Fall to grab star you only have a few seconds act fast."
+    },
+    {
+     "id": "fallen_stars-valedale-7",
+     "name": "Star 7",
+     "group": "Valedale",
+     "note": "(X: 300, Y: 141) Ride over rock cliff surrounding the lake and into trees; star at the base of a tree in the brambles."
+    },
+    {
+     "id": "fallen_stars-valedale-8",
+     "name": "Star 8",
+     "group": "Valedale",
+     "note": "(X: 308, Y: 114) Behind the tree by the rocks."
+    },
+    {
+     "id": "fallen_stars-valedale-9",
+     "name": "Star 9",
+     "group": "Valedale",
+     "note": "(X: 255, Y;155) Hidden in rock under the waterfall."
+    },
+    {
+     "id": "fallen_stars-valedale-10",
+     "name": "Star 10",
+     "group": "Valedale",
+     "note": "(X: 320, Y: 127) Under the obstacle behind the hay stacks."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-1",
+     "name": "Star 1",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 364, Y: 83) Near the back end of the valley (go through a valley that has a rock bridge over it, off the beaten path towards the northeast). Head up the ledge to the right where you'll see one of the igloo-type formations. It's around the backside of the ice dome."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-2",
+     "name": "Star 2",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 371, Y: 89) On top of ice pillar. Walk up the side of the mountain and go out via protruding icicles and jump onto pillar."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-3",
+     "name": "Star 3",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 406, Y: 65) On an elevated slope."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-4",
+     "name": "Star 4",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 400, Y: 53) Behind one of the large ice chunks next to Stonecutter's Vault."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-5",
+     "name": "Star 5",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 377, Y: 68) In the Ice Forest, behind a pile of rocks."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-6",
+     "name": "Star 6",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 300, Y: 31) In the bushes. Start at the path at X: 312, Y: 22."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-7",
+     "name": "Star 7",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 301, Y: 56) On top of a small incline next to the main path, behind the rocks."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-8",
+     "name": "Star 8",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 310, Y: 69) Behind the big ice tower."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-9",
+     "name": "Star 9",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 339, Y: 29) On Icepeak Island, follow the ledge to the right of the ice hut and it will be in a little pocket on the side of the peak."
+    },
+    {
+     "id": "fallen_stars-valley-of-the-hidden-dinosaur-10",
+     "name": "Star 10",
+     "group": "Valley of the Hidden Dinosaur",
+     "note": "(X: 318, Y: 28) Between three boulders just past a smaller ice island at the base of a cliff topped with dead trees."
+    },
+    {
+     "id": "fallen_stars-wildwoods-1",
+     "name": "Star 1",
+     "group": "Wildwoods",
+     "note": "(X: 398, Y: 241) Go to the watchtower and climb to the top. There will be a box on the outer balcony, which can be seen through the window behind the backpack. The box will fall to the ground beneath the watchtower, releasing the star. The star will land beneath a tree at the coordinates."
+    },
+    {
+     "id": "fallen_stars-wildwoods-2",
+     "name": "Star 2",
+     "group": "Wildwoods",
+     "note": "(X: 403, Y: 222) Behind the large tree on the cliff."
+    },
+    {
+     "id": "fallen_stars-wildwoods-3",
+     "name": "Star 3",
+     "group": "Wildwoods",
+     "note": "(X: 376, Y: 231) Under the waterfall. Use the ledge at X: 375 Y: 233 to gain distance, as swimming is too slow."
+    },
+    {
+     "id": "fallen_stars-wildwoods-4",
+     "name": "Star 4",
+     "group": "Wildwoods",
+     "note": "(X: 400, Y: 261) Inside the tree."
+    },
+    {
+     "id": "fallen_stars-wildwoods-5",
+     "name": "Star 5",
+     "group": "Wildwoods",
+     "note": "(X: 367, Y: 258) To the left of the entrance to the Wildwoods from Dundull. There is a narrow trail that can be accessed at X: 369, Y: 261 that leads to the ledge. Follows the rock ledge to the star."
+    },
+    {
+     "id": "fallen_stars-wildwoods-6",
+     "name": "Star 6",
+     "group": "Wildwoods",
+     "note": "(X: 394, Y: 257) Click the flower in the tree stump, it'll turn into the star."
+    },
+    {
+     "id": "fallen_stars-wildwoods-north--1",
+     "name": "Star 1",
+     "group": "Wildwoods (North)",
+     "note": "(X: 388, Y: 194) At the horse spa, click on the blue windchime and the star will appear."
+    },
+    {
+     "id": "fallen_stars-wildwoods-north--2",
+     "name": "Star 2",
+     "group": "Wildwoods (North)",
+     "note": "(X: 375, Y: 184) Go to X: 372, Y: 178 and follow the path between the trees until you get to the runestone. Then, turn left towards the small path, the star is right behind the tree."
+    },
+    {
+     "id": "fallen_stars-wildwoods-north--3",
+     "name": "Star 3",
+     "group": "Wildwoods (North)",
+     "note": "(X: 388, Y: 155) Inside the tree behind the rock"
+    },
+    {
+     "id": "fallen_stars-wildwoods-north--4",
+     "name": "Star 4",
+     "group": "Wildwoods (North)",
+     "note": "(X: 401, Y: 156) Behind the Mystic Foal"
+    },
+    {
+     "id": "fallen_stars-wildwoods-north--5",
+     "name": "Star 5",
+     "group": "Wildwoods (North)",
+     "note": "(X: 404, Y: 192) By the Home Stable"
+    },
+    {
+     "id": "fallen_stars-wildwoods-north--6",
+     "name": "Star 6",
+     "group": "Wildwoods (North)",
+     "note": "(X: 371, Y: 161) Behind Athena"
+    },
+    {
+     "id": "fallen_stars-winter-village-1",
+     "name": "Star 1",
+     "group": "Winter Village",
+     "note": "(X: 42, Y: 14) Come down the hill towards town and take the right fork in the path toward the skating rink. Turn left following the path and on the right you'll see a set of two houses behind a fence. The star is on the far side of the first house behind the fence."
+    },
+    {
+     "id": "fallen_stars-winter-village-2",
+     "name": "Star 2",
+     "group": "Winter Village",
+     "note": "(X: 30, Y: 46) Head to the coordinates and you will see the star floating in the snow close to a wooden dock. Do not approach on your horse or it will disappear. If you fail to click on it in time, the Star will teleport around the area until you catch it. It will not move far from the original loca"
+    },
+    {
+     "id": "fallen_stars-winter-village-3",
+     "name": "Star 3",
+     "group": "Winter Village",
+     "note": "(X: 8, Y: 33) Ride to the far side of the frozen lake (opposite the village) and turn to your right, the star is behind a large rock formation there."
+    },
+    {
+     "id": "fallen_stars-winter-village-4",
+     "name": "Star 4",
+     "group": "Winter Village",
+     "note": "(X: 27, Y: 31) Near the main ice platform, head to X: 25, Y: 34 on the ramp and face north. You will see a sparkling trail leading to the star. follow the sparkling path through the air to the coordinates on the left."
+    },
+    {
+     "id": "fallen_stars-winter-village-5",
+     "name": "Star 5",
+     "group": "Winter Village",
+     "note": "(X: 46, Y: 50) Go to the pier on the lake at X:29, Y:42. Head north and turn left at X:34, Y:52 to go behind the rock formation. Go to X:42, Y:52 and you will see a clump of three fir trees to your left. The star is behind the trees."
+    },
+    {
+     "id": "fallen_stars-winter-village-6",
+     "name": "Star 6",
+     "group": "Winter Village",
+     "note": "(X:9, Y:11) Head to X:13, Y:15 at the edge of the smaller pond near the penguins. Go forward and as you crest the hill, you will see a rock and crystal cluster ahead. Go around the rock and crystal cluster to the coordinates on the left. The star is between two trees behind the rock."
+    }
+   ]
+  },
+  {
+   "id": "spiders",
+   "title": "Spiders",
+   "items": [
+    {
+     "id": "spiders-eastern-epona-1",
+     "name": "Spider 1",
+     "group": "Eastern Epona",
+     "note": "(X:118 Y:369) At Fort Maria on the wall by the door."
+    },
+    {
+     "id": "spiders-eastern-epona-2",
+     "name": "Spider 2",
+     "group": "Eastern Epona",
+     "note": "(X:156 Y:365) Next to the bridge to South Hoof, out on Mirror Rocks."
+    },
+    {
+     "id": "spiders-eastern-epona-3",
+     "name": "Spider 3",
+     "group": "Eastern Epona",
+     "note": "(X:166 Y:331) In Mirror Marshes, hiding in the cattails, on the sand."
+    },
+    {
+     "id": "spiders-eastern-epona-4",
+     "name": "Spider 4",
+     "group": "Eastern Epona",
+     "note": "(X:168 Y:305) On the cliff next to the runestone heading down towards the water."
+    },
+    {
+     "id": "spiders-eastern-epona-5",
+     "name": "Spider 5",
+     "group": "Eastern Epona",
+     "note": "(X:166 Y:273) At Dew's Farm inside the barn, crawling on wall."
+    },
+    {
+     "id": "spiders-eastern-epona-6",
+     "name": "Spider 6",
+     "group": "Eastern Epona",
+     "note": "(X:135 Y:275) In the Guardian's Dale, behind the winged statue."
+    },
+    {
+     "id": "spiders-eastern-epona-7",
+     "name": "Spider 7",
+     "group": "Eastern Epona",
+     "note": "(X:106 Y:345) Under a rock jutting out from The Great Thunder."
+    },
+    {
+     "id": "spiders-eastern-epona-8",
+     "name": "Spider 8",
+     "group": "Eastern Epona",
+     "note": "(X:99 Y:397) On the Old Wreck."
+    },
+    {
+     "id": "spiders-eastern-epona-9",
+     "name": "Spider 9",
+     "group": "Eastern Epona",
+     "note": "(X:172 Y:277) On the wall of the building near the chicken coop at Dew’s Farm."
+    },
+    {
+     "id": "spiders-eastern-epona-10",
+     "name": "Spider 10",
+     "group": "Eastern Epona",
+     "note": "(X:132 Y:301) Inside Observatory 12, in an open box on the bottom level."
+    },
+    {
+     "id": "spiders-firgrove-1",
+     "name": "Spider 1",
+     "group": "Firgrove",
+     "note": "(X:301 Y:211) At Silverglade Mines, on the second story at the back side. You can jump from the rock at the back onto the roof, jump over the next taller roof, and then the spider is on the wall."
+    },
+    {
+     "id": "spiders-firgrove-2",
+     "name": "Spider 2",
+     "group": "Firgrove",
+     "note": "(X:271 Y:225) In the Apple Grove, in an apple bucket under a ladder."
+    },
+    {
+     "id": "spiders-firgrove-3",
+     "name": "Spider 3",
+     "group": "Firgrove",
+     "note": "(X:258 Y:251) From Starshine Ranch, go SW to the beach along the river. Spider is on the right side of the fisherman's hut and picnic spot."
+    },
+    {
+     "id": "spiders-firgrove-4",
+     "name": "Spider 4",
+     "group": "Firgrove",
+     "note": "(X:340 Y:232) In the cave with the bear (dismount and go around the edge of the inside of the cave). Stay as close to the wall as you can to avoid waking the bear."
+    },
+    {
+     "id": "spiders-firgrove-5",
+     "name": "Spider 5",
+     "group": "Firgrove",
+     "note": "(X:327 Y:224) At the Mountain Dumping Site in the bush between the cement pipe and the bags of cement."
+    },
+    {
+     "id": "spiders-firgrove-6",
+     "name": "Spider 6",
+     "group": "Firgrove",
+     "note": "(X:249 Y:189) Under the bridge on the Firgrove side."
+    },
+    {
+     "id": "spiders-firgrove-7",
+     "name": "Spider 7",
+     "group": "Firgrove",
+     "note": "(X: 342 Y:159) From Firgrove take the Firgrove Mountain Passage. As you reach the top, the spider is on a large tree on your right, beside the cliff."
+    },
+    {
+     "id": "spiders-firgrove-8",
+     "name": "Spider 8",
+     "group": "Firgrove",
+     "note": "(X:296 Y:161) Follow the mountain path from Firgrove (the Red String Trail) up to the top until you've reached X:311 Y:150. Turn left and follow the green/grassy path until you've reached the Primeval Tree at X:305 Y:153. Continue SW past the Primeval Tree and over the rock with the dirt path. Follo"
+    },
+    {
+     "id": "spiders-firgrove-9",
+     "name": "Spider 9",
+     "group": "Firgrove",
+     "note": "(X:343 Y:170) In a white flowerbox on a building next to the cafe."
+    },
+    {
+     "id": "spiders-firgrove-10",
+     "name": "Spider 10",
+     "group": "Firgrove",
+     "note": "(X:344 Y:224) On the ground to the left of the door between the stacked barrels outside the barn where the German family (Günther, Helga and Gretchen) live."
+    },
+    {
+     "id": "spiders-fort-pinta-1",
+     "name": "Spider 1",
+     "group": "Fort Pinta",
+     "note": "(X:231 Y:258) To the right of the dock by the bridge to Fort Pinta. On the ground between the very large boulder and small boulder to the right of the dock. Because it's on the side closest to the water, walk as close as you can between the two rocks to see the spider. (Blue)"
+    },
+    {
+     "id": "spiders-fort-pinta-2",
+     "name": "Spider 2",
+     "group": "Fort Pinta",
+     "note": "(X:248 Y:275) Underneath the center \"diving board\" at the Fort Pinta beach, located on the left support under the life preserver. (Blue)"
+    },
+    {
+     "id": "spiders-fort-pinta-3",
+     "name": "Spider 3",
+     "group": "Fort Pinta",
+     "note": "(X:246 Y:247) Floating in the water at the Fort Pinta beach, next to the large rock that you first past during the Fort Pinta championship. (Blue)"
+    },
+    {
+     "id": "spiders-fort-pinta-4",
+     "name": "Spider 4",
+     "group": "Fort Pinta",
+     "note": "(X:243 Y:233) On the outside of the north-facing wall of Doyle's Abbey. (Brown)"
+    },
+    {
+     "id": "spiders-fort-pinta-5",
+     "name": "Spider 5",
+     "group": "Fort Pinta",
+     "note": "(X:229 Y:264) Behind James on the wall of the lookout platform holding the cannons. (Brown)"
+    },
+    {
+     "id": "spiders-goldenhills-valley-1",
+     "name": "Spider 1",
+     "group": "Goldenhills Valley",
+     "note": "(X:116 Y:156) Hiding in the pumpkin field near two groups of pumpkins."
+    },
+    {
+     "id": "spiders-goldenhills-valley-2",
+     "name": "Spider 2",
+     "group": "Goldenhills Valley",
+     "note": "(X:53 Y:145) On the back of Scarecrow Hill on the side of the cliff, you must jump to reach."
+    },
+    {
+     "id": "spiders-goldenhills-valley-3",
+     "name": "Spider 3",
+     "group": "Goldenhills Valley",
+     "note": "(X:78 Y:146) Overhanging a small hill just south of Scarecrow Hill. Approach from the grassy side and it's just on the other side of the cliff top."
+    },
+    {
+     "id": "spiders-goldenhills-valley-4",
+     "name": "Spider 4",
+     "group": "Goldenhills Valley",
+     "note": "(X:104 Y:158) By the water, near a runestone on a beach in a small dip to the south of the entrance to GHV."
+    },
+    {
+     "id": "spiders-goldenhills-valley-5",
+     "name": "Spider 5",
+     "group": "Goldenhills Valley",
+     "note": "(X:53 Y:134) On the back of a barrel on the path to the Smugglers' Cave along Labyrinth Shore. (Blue)"
+    },
+    {
+     "id": "spiders-goldenhills-valley-6",
+     "name": "Spider 6",
+     "group": "Goldenhills Valley",
+     "note": "(X:45 Y:89) Between rocks by the water at Goldenleaf Stables where you cross from the stables to Aideen's Ascent."
+    },
+    {
+     "id": "spiders-goldenhills-valley-7",
+     "name": "Spider 7",
+     "group": "Goldenhills Valley",
+     "note": "(X:35 Y:141) Cape West Fishing Village – Sitting in the last tire on the lefthand side of the ferry dock. (Black)"
+    },
+    {
+     "id": "spiders-goldenhills-valley-8",
+     "name": "Spider 8",
+     "group": "Goldenhills Valley",
+     "note": "(X:47 Y:106) Head to X:45 Y:89 and cross the water to Aideen's Ascent. Follow the path to the right and up to the cave Smuggler's Roost. Inside the front right wall of the cave. You will have to jump to get it."
+    },
+    {
+     "id": "spiders-goldenhills-valley-9",
+     "name": "Spider 9",
+     "group": "Goldenhills Valley",
+     "note": "(X:76 Y:131) On a tree trunk in the Goldenleaf Forest. Just past Scarecrow Hill on the Golden Road, take the path down into the Forest that starts at X:68 Y:135. At the bottom of the hill, the path ends in a T intersection with the race path. On the bigger tree to your left, just past a race obstacl"
+    },
+    {
+     "id": "spiders-goldenhills-valley-10",
+     "name": "Spider 10",
+     "group": "Goldenhills Valley",
+     "note": "(X:120 Y:100) At Pi, the witch's house underneath the ramp to the second floor railing."
+    },
+    {
+     "id": "spiders-jorvik-city-1",
+     "name": "Spider 1",
+     "group": "Jorvik City",
+     "note": "(X:14 Y:14) At Pier 13 on the lower edge of the dock on the water side of the boat cleat. (Blue)"
+    },
+    {
+     "id": "spiders-jorvik-city-2",
+     "name": "Spider 2",
+     "group": "Jorvik City",
+     "note": "(X:-344 Y:166 (It's the only open cage)) At Pier 13 in the warehouse. In the lab area, the spider will be in Nightdust's cage. (Brown)"
+    },
+    {
+     "id": "spiders-jorvik-city-3",
+     "name": "Spider 3",
+     "group": "Jorvik City",
+     "note": "(X:10 Y:2) At Aideen's plaza in a pink flower bush next to the building beside the big tree with the sleeping man (not the café)."
+    },
+    {
+     "id": "spiders-jorvik-city-4",
+     "name": "Spider 4",
+     "group": "Jorvik City",
+     "note": "(X:8 Y:8) At Governor’s Fall on back of stage in the ice cream parlor."
+    },
+    {
+     "id": "spiders-jorvik-city-5",
+     "name": "Spider 5",
+     "group": "Jorvik City",
+     "note": "(X:5 Y:7) At Governor's Fall in the shop window in the dog bed."
+    },
+    {
+     "id": "spiders-mistfall-1",
+     "name": "Spider 1",
+     "group": "Mistfall",
+     "note": "(X:323 Y:265) In the wheat field at Birk's Grange."
+    },
+    {
+     "id": "spiders-mistfall-2",
+     "name": "Spider 2",
+     "group": "Mistfall",
+     "note": "(X:326 Y:302) Under the bridge, you can walk into the water on the cliff-side of the bridge to reach it."
+    },
+    {
+     "id": "spiders-mistfall-3",
+     "name": "Spider 3",
+     "group": "Mistfall",
+     "note": "(X:370 Y:342) Out on a rock in the ocean to the right of some tall grasses."
+    },
+    {
+     "id": "spiders-mistfall-4",
+     "name": "Spider 4",
+     "group": "Mistfall",
+     "note": "(X:379 Y:351) Under Councilman Skoll's front porch, on the right side."
+    },
+    {
+     "id": "spiders-mistfall-5",
+     "name": "Spider 5",
+     "group": "Mistfall",
+     "note": "(X:372 Y:334) First house on the left after the last bridge before Dundull. Inside the house, under the bed."
+    },
+    {
+     "id": "spiders-mistfall-6",
+     "name": "Spider 6",
+     "group": "Mistfall",
+     "note": "(X:389 Y:291) Take the path up behind the ranger station and it's under an upturned tree root on the outcropping."
+    },
+    {
+     "id": "spiders-mistfall-7",
+     "name": "Spider 7",
+     "group": "Mistfall",
+     "note": "(X:372 Y:305) In bushes next to a tree stump and tree on near the edge of a cliff on top of the Bramble Gorge tunnel looking at the lake."
+    },
+    {
+     "id": "spiders-mistfall-8",
+     "name": "Spider 8",
+     "group": "Mistfall",
+     "note": "(X:363 Y:293) On the highest cliff above the Wolves Den, in some bushes around the center of the cliff."
+    },
+    {
+     "id": "spiders-mistfall-9",
+     "name": "Spider 9",
+     "group": "Mistfall",
+     "note": "(X:382 Y:319) Walking along the dirt wall at a small tunneled entrance to the lake."
+    },
+    {
+     "id": "spiders-mistfall-10",
+     "name": "Spider 10",
+     "group": "Mistfall",
+     "note": "(X:373 Y:322) Floating in the lake just off a small peninsula with a boathouse and boat - take the small path on the left just before the last bridge before you get to Dundull."
+    },
+    {
+     "id": "spiders-moorland-1",
+     "name": "Spider 1",
+     "group": "Moorland",
+     "note": "(X:188 Y:246) Inside the stable area, hidden in white flowers against the wall by a door behind the sales horses on the left."
+    },
+    {
+     "id": "spiders-moorland-2",
+     "name": "Spider 2",
+     "group": "Moorland",
+     "note": "(X:192 Y:254) On the side of Ms. Holdsworth’s house, next to her onion patch. (Green)"
+    },
+    {
+     "id": "spiders-moorland-3",
+     "name": "Spider 3",
+     "group": "Moorland",
+     "note": "(X:217 Y:249) In the boat on the right side behind Mr. Cod. (Blue)"
+    },
+    {
+     "id": "spiders-moorland-4",
+     "name": "Spider 4",
+     "group": "Moorland",
+     "note": "(X:180 Y:228) Left side of the Damascus Mine, crawling up and down the backside of the wooden column. You may have to rotate your camera to see it. (Brown)"
+    },
+    {
+     "id": "spiders-moorland-5",
+     "name": "Spider 5",
+     "group": "Moorland",
+     "note": "(X:214 Y:233) Jasper’s old barn."
+    },
+    {
+     "id": "spiders-silverglade-acres-1",
+     "name": "Spider 1",
+     "group": "Silverglade Acres",
+     "note": "(X:181 Y:213) On the second of three pillars on the Silverglade Castle's balcony (right side). (Green)"
+    },
+    {
+     "id": "spiders-silverglade-acres-2",
+     "name": "Spider 2",
+     "group": "Silverglade Acres",
+     "note": "(X:203 Y:220) On the edge of a cliff just past the rune circle overlooking the old construction site in Moorland."
+    },
+    {
+     "id": "spiders-silverglade-acres-3",
+     "name": "Spider 3",
+     "group": "Silverglade Acres",
+     "note": "(X:187 Y:191) On the second tier of the Silverglade Village fountain. (Blue)"
+    },
+    {
+     "id": "spiders-silverglade-acres-4",
+     "name": "Spider 4",
+     "group": "Silverglade Acres",
+     "note": "(X:137 Y: 147) On a web in the wine cellar, first room on the left with shelves of barrels."
+    },
+    {
+     "id": "spiders-silverglade-acres-5",
+     "name": "Spider 5",
+     "group": "Silverglade Acres",
+     "note": "(X:153 Y:181) Since the Manor makeover, the spider is now on the first row of vines at the end nearest the balcony wall."
+    },
+    {
+     "id": "spiders-silverglade-acres-6",
+     "name": "Spider 6",
+     "group": "Silverglade Acres",
+     "note": "(X:168 Y:116) At the blocked entrance of Northlink. (Brown)"
+    },
+    {
+     "id": "spiders-silverglade-acres-7",
+     "name": "Spider 7",
+     "group": "Silverglade Acres",
+     "note": "(X:169 Y:142) Hiding behind the shed near the vet paddocks at the Baroness's Racetrack. (Green)"
+    },
+    {
+     "id": "spiders-silverglade-acres-8",
+     "name": "Spider 8",
+     "group": "Silverglade Acres",
+     "note": "(X:129 Y:211) At the edge of Southsilver Waters by Birch Hill. (Blue)"
+    },
+    {
+     "id": "spiders-silverglade-acres-9",
+     "name": "Spider 9",
+     "group": "Silverglade Acres",
+     "note": "(X:109 Y:201) By Southsilver waters on a rock. (Blue)"
+    },
+    {
+     "id": "spiders-silverglade-acres-10",
+     "name": "Spider 10",
+     "group": "Silverglade Acres",
+     "note": "(X:199 Y:140) Everwind Fields under the hot air balloons, hiding in a bush. (Green)"
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-1",
+     "name": "Spider 1",
+     "group": "South Hoof Peninsula",
+     "note": "(X:177 Y:352) On the northwest corner of the peninsula in the grass near a stone circle. (Green)"
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-2",
+     "name": "Spider 2",
+     "group": "South Hoof Peninsula",
+     "note": "(X:184 Y:378) In a cave of the trunk of the Singing Yew (Ancient Tree). (Brown)"
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-3",
+     "name": "Spider 3",
+     "group": "South Hoof Peninsula",
+     "note": "(X:215 Y:357) Nestled in purple flowers between two tall rocks."
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-4",
+     "name": "Spider 4",
+     "group": "South Hoof Peninsula",
+     "note": "(X:272 Y:363) On the ceiling of the shed attached to the back of Hugh's house. (Brown)"
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-5",
+     "name": "Spider 5",
+     "group": "South Hoof Peninsula",
+     "note": "(X:207 Y:400) Head to the beach down by Hermit's Cottage. Once you reach X:207 Y: 403, face away from the water then jump onto the small rock ledges. (Brown)"
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-6",
+     "name": "Spider 6",
+     "group": "South Hoof Peninsula",
+     "note": "(X:196 Y:354) On the ocean side of a large rock on the beach. You can walk/swim around the front of the rock to reach it."
+    },
+    {
+     "id": "spiders-south-hoof-peninsula-7",
+     "name": "Spider 7",
+     "group": "South Hoof Peninsula",
+     "note": "(X:273 Y:338) On a half-submerged rock along the beach on the northeastern part of the island. Facing south on the ferry landing, go left (east) along the beach."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--1",
+     "name": "Spider 1",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:62 Y:259) In the blue flower field at Seashore point, near the house."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--2",
+     "name": "Spider 2",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:45 Y:253) In Jarlaheim at Jarlaheim wall in a turret on the ceiling."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--3",
+     "name": "Spider 3",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:57 Y:203) In the Forgotten Fields, at the top of the twisting hill."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--4",
+     "name": "Spider 4",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:99 Y:194) On a rock at the river near the Riding Hall."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--5",
+     "name": "Spider 5",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:58 Y:178) By the beach in a curve of rocks by the Primivial tree grown with the soul riders"
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--6",
+     "name": "Spider 6",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:43 Y:272) Where the broken bridge to Brokentooth Island connects to Paddock Island. When approaching the bridge, the spider will be on the side of the landscape at the water line. (Blue)"
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--7",
+     "name": "Spider 7",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:43 Y:253) Inside Thalia’s Studio in a box."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--8",
+     "name": "Spider 8",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(X:109 Y:242) Up in the Tree House hanging to the trunk (Bring treehouse key obtained on a quest to enter)."
+    },
+    {
+     "id": "spiders-the-harvest-counties-jarlaheim-forgotten-fields-etc--9",
+     "name": "Spider 9",
+     "group": "The Harvest Counties (Jarlaheim, Forgotten Fields, etc.)",
+     "note": "(Around X:78 Y:188) This spider walks on the ground around circumference of this hill outward from the base. You may need to log in multiple times to catch it, but listen for it. (Green)"
+    },
+    {
+     "id": "spiders-valedale-1",
+     "name": "Spider 1",
+     "group": "Valedale",
+     "note": "(X:293 Y:96) On the ceiling of the shed behind Avalon’s house. Stay. on your horse and go to the left side and click on the roofline. (Brown)"
+    },
+    {
+     "id": "spiders-valedale-2",
+     "name": "Spider 2",
+     "group": "Valedale",
+     "note": "(X:298 Y:89) Mountainside next to the waterfall behind Avalon's house. At the end of the grassy cliff. (Blue)"
+    },
+    {
+     "id": "spiders-valedale-3",
+     "name": "Spider 3",
+     "group": "Valedale",
+     "note": "(X:258 Y:100) On a rock wall in a little cave just to the left of the Secret Stone Circle, behind the big tree."
+    },
+    {
+     "id": "spiders-valedale-4",
+     "name": "Spider 4",
+     "group": "Valedale",
+     "note": "(X:249 Y:133) At the base of the tree next to picnic area. (Green)"
+    },
+    {
+     "id": "spiders-valedale-5",
+     "name": "Spider 5",
+     "group": "Valedale",
+     "note": "(X:241 Y:151) On a rock on the east cliff (overlooking the river) of Hollowbloom Hideaway. (Green)"
+    },
+    {
+     "id": "spiders-valedale-6",
+     "name": "Spider 6",
+     "group": "Valedale",
+     "note": "(X:334 Y:109) Valedale Lake. Just east of the waterfall (X:329 Y:111), along the track of Valedale Lake Leaper."
+    },
+    {
+     "id": "spiders-valedale-7",
+     "name": "Spider 7",
+     "group": "Valedale",
+     "note": "(X:332 Y:137) Valedale Lake. Next to a big rock In the water. You will need to jump from this coordinate to get it."
+    },
+    {
+     "id": "spiders-valedale-8",
+     "name": "Spider 8",
+     "group": "Valedale",
+     "note": "(X:308 Y:114) Near entrance to Valedale Lake. From Valedale go up Lake Road until you reach the last turnback to the lake. Go straight past the tree toward the coordinates on the left. The spider is on top of the boulder at the base of a large fir tree near the fence."
+    },
+    {
+     "id": "spiders-valedale-9",
+     "name": "Spider 9",
+     "group": "Valedale",
+     "note": "(X:268 Y:139) Behind the shed next to the mill. (Blue)"
+    },
+    {
+     "id": "spiders-valedale-10",
+     "name": "Spider 10",
+     "group": "Valedale",
+     "note": "(X:237 Y:78) In the Spymaster’s hideout, in a cage on the ground to the left of his computer/workstation. (Brown)"
+    },
+    {
+     "id": "spiders-western-epona-1",
+     "name": "Spider 1",
+     "group": "Western Epona",
+     "note": "(X:72 Y:339) On a pipe on the side of the house next to Frederik the Alchemist."
+    },
+    {
+     "id": "spiders-western-epona-2",
+     "name": "Spider 2",
+     "group": "Western Epona",
+     "note": "(X:49 Y:333) In the bunker behind the first inside door you open at the bottom of the slope."
+    },
+    {
+     "id": "spiders-western-epona-3",
+     "name": "Spider 3",
+     "group": "Western Epona",
+     "note": "(X:111 Y:313) Inside the cave arch at The Moon Spring."
+    },
+    {
+     "id": "spiders-western-epona-4",
+     "name": "Spider 4",
+     "group": "Western Epona",
+     "note": "(X:90 Y:283) Start at Stormgarden and take Jarleheim road NW. Go into the grape fields on the left. The spider is on the ground by a row near a tree surrounded by stones."
+    },
+    {
+     "id": "spiders-western-epona-5",
+     "name": "Spider 5",
+     "group": "Western Epona",
+     "note": "(X:85 Y:325) Go behind the house directly across the road (facing N) from the mill in Crescent Moon Village. In the barrels against the wall of the smaller back cottage next to the outhouse."
+    },
+    {
+     "id": "spiders-western-epona-6",
+     "name": "Spider 6",
+     "group": "Western Epona",
+     "note": "(X:76 Y:319) In the middle of Poison Pond on a metal box amidst the reeds. (Located NE of the Crescent Moon Village race.)"
+    },
+    {
+     "id": "spiders-western-epona-7",
+     "name": "Spider 7",
+     "group": "Western Epona",
+     "note": "(X:67 Y:289) At Stormgarden, go NW along Jarlaheim road and turn left onto the Western Trail along the ocean, in between the grape fields. Down on Seahorse Beach, the spider is on the water-end of a log partially in the water and partially on the beach."
+    },
+    {
+     "id": "spiders-western-epona-8",
+     "name": "Spider 8",
+     "group": "Western Epona",
+     "note": "(X:69 Y:299) Follow the Western Trail into Old Stormgarden and the spider is under the well roof near the entrance."
+    },
+    {
+     "id": "spiders-western-epona-9",
+     "name": "Spider 9",
+     "group": "Western Epona",
+     "note": "(X:92 Y:301) At Stormgarden, inside the barrels against the outer wall of the house. (To the right of a box of carrots.)"
+    }
+   ]
+  },
+  {
+   "id": "miniature_donkeys",
+   "title": "Miniature Donkeys",
+   "items": [
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-1",
+     "name": "Donkey 1",
+     "group": "Disappearing Donkeys",
+     "note": "(X:47 Y:259) A Brown Donkey. On the deck near Stablebucks Cafe, under a swinging bench."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-2",
+     "name": "Donkey 2",
+     "group": "Disappearing Donkeys",
+     "note": "(X:73 Y:246) A Grey Donkey. In the middle of the Goldspur wheat fields."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-3",
+     "name": "Donkey 3",
+     "group": "Disappearing Donkeys",
+     "note": "(X:96 Y:248) A White Donkey. On the double long log bridge in Greendale forest."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-4",
+     "name": "Donkey 4",
+     "group": "Disappearing Donkeys",
+     "note": "(X:118 Y:235) A Grey Donkey. In Greendale Forest near the cliffs beside a Runestone."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-5",
+     "name": "Donkey 5",
+     "group": "Disappearing Donkeys",
+     "note": "(X:10 Y:237) A Grey Donkey. Behind Jorvik Stables's west grandstand, right behind the shop."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-6",
+     "name": "Donkey 6",
+     "group": "Disappearing Donkeys",
+     "note": "(X:117 Y:247) A Brown Donkey. At the bottom of a cliff near Greendale forest on the Graydew Mountain side of things."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-7",
+     "name": "Donkey 7",
+     "group": "Disappearing Donkeys",
+     "note": "(X:35 Y:269) A Grey Donkey. On the highest hill on Paddock Island, near the picnic"
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-8",
+     "name": "Donkey 8",
+     "group": "Disappearing Donkeys",
+     "note": "(X:113 Y:246) A White Donkey. In a little corner behind a hillock."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-9",
+     "name": "Donkey 9",
+     "group": "Disappearing Donkeys",
+     "note": "(X:27 Y:224) A Grey Donkey. Under the boulder near the Sunfield farm fishing dock. You may need to dismount to reach it."
+    },
+    {
+     "id": "miniature_donkeys-disappearing-donkeys-10",
+     "name": "Donkey 10",
+     "group": "Disappearing Donkeys",
+     "note": "(X:77 Y:251) A Grey Donkey. In the corner stall of Jakob Goldspur's horse market stable."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-1",
+     "name": "Donkey 1",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 44 Y: 272) A Brown Donkey. On the other side of the broken bridge on Paddock Island. You need to use the bow emote to draw the donkey to you."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-2",
+     "name": "Donkey 2",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 86 Y: 234) A Grey Donkey. Behind the wall near the food store at Goldspur Farm. You have to buy a lemon pie from the Stablebucks Cafe."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-3",
+     "name": "Donkey 3",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 79 Y: 179) A Brown Donkey. Sitting on top of a large boulder in The Forgotten Fields. You need to use the bow emote to draw the donkey to you."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-4",
+     "name": "Donkey 4",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 37 Y: 255) A Grey Donkey. Hiding near the southern entrance to Jarleheim. You have to ride to where the donkey is hidden whilst doing the Jorvik Stables Competition Race in order for the donkey to appear."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-5",
+     "name": "Donkey 5",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 67 Y: 261) A White Donkey. Standing under a tree in a paddock of horses. Has to be found with no. 6."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-6",
+     "name": "Donkey 6",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 146 Y: 254) A White Donkey. Standing at the top of a hidden trail next to Wolf Hall Inn. Has to be found with no. 5."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-7",
+     "name": "Donkey 7",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 77 Y: 207) A Brown Donkey. Behind the barn at the Unfortunate Dews' Farm. You need to dismount and crouch as you walk towards the donkey."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-8",
+     "name": "Donkey 8",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 90 Y: 192) A Grey Donkey. Hiding behind a house atop a hill in The Forgotten Fields. You have to buy a lemon pie from the Stablebucks Cafe."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-9",
+     "name": "Donkey 9",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 100 Y: 248) A Grey Donkey. Hiding near Morgana in Greendale. You have to ride to where the donkey is hidden whilst doing The Greendale Race in order for the donkey to appear."
+    },
+    {
+     "id": "miniature_donkeys-determined-disappearing-donkeys-10",
+     "name": "Donkey 10",
+     "group": "Determined Disappearing Donkeys",
+     "note": "(X: 112 Y: 246) A Brown Donkey. You need to dismount and crouch as you walk towards the donkey."
+    }
+   ]
+  },
+  {
+   "id": "toy_postcards",
+   "title": "Toy Postcards",
+   "items": [
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-1",
+     "name": "Postcard 1",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 231, Y: 266) Near James on the statue fence"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-2",
+     "name": "Postcard 2",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 253 , Y: 267) Fort Pinta beach, the side nearest to Mistfall"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-3",
+     "name": "Postcard 3",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 243 , Y: 235) Doyle's Abbey, on a tree stump"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-4",
+     "name": "Postcard 4",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 216, Y: 248) Moorland fishermen dock"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-5",
+     "name": "Postcard 5",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 181, Y: 254) Moorland beach by the firepit"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-6",
+     "name": "Postcard 6",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 165, Y: 240) Nilmer's Highland cliff behind the old buildings, behind a pine tree"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-7",
+     "name": "Postcard 7",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 158, Y: 222) By the circus, a small cliff facing the circus, South-East from the circus"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-8",
+     "name": "Postcard 8",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 227 , Y: 248) Sitting on a rock near the edge."
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-9",
+     "name": "Postcard 9",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 189, Y: 229) Cozy Picnic spot behind the blacksmith"
+    },
+    {
+     "id": "toy_postcards-chapter-1-moorland-and-fort-pinta-10",
+     "name": "Postcard 10",
+     "group": "Chapter 1 - Moorland and Fort Pinta",
+     "note": "(X: 252, Y: 230) Near pony training race, by the shore"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-1",
+     "name": "Postcard 1",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 184, Y: 200) On a tree stump in front of Silverglade Castle, next to the pink trailer"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-2",
+     "name": "Postcard 2",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 199, Y: 203) On the fence of the Lusitano paddock at Steve's Farm"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-3",
+     "name": "Postcard 3",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 190, Y: 157) Sitting on one of the sheep close to the Rabbit race"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-4",
+     "name": "Postcard 4",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 171, Y: 177) At Marley's farm, under the birch tree in the flowerbed"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-5",
+     "name": "Postcard 5",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 207, Y: 192) Sitting on a rock behind the grey trailer at Steve's farm"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-6",
+     "name": "Postcard 6",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 216, Y: 198) On a stack of grain sacks at Barney's Silo"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-7",
+     "name": "Postcard 7",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 183, Y: 193) Sitting on the left of the ruin entrance on the wall"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-8",
+     "name": "Postcard 8",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 145, Y: 165) Behind the stable, near the round pen"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-9",
+     "name": "Postcard 9",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 138, Y: 169) At the restaurant on top of the Manor"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-10",
+     "name": "Postcard 10",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 110, Y: 180) Riding Arena, right side if the stable*"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-11",
+     "name": "Postcard 11",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 119, Y: 163) At the bottom of the cliff, next to a pipe*"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-12",
+     "name": "Postcard 12",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 249, Y: 92) On the fence at the training grounds above the stone circle by Valedale"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-13",
+     "name": "Postcard 13",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 283, Y: 106) By the dock in Valedale"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-14",
+     "name": "Postcard 14",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 313, Y: 156) At the Red String Trail Ride, on the timber log running across a gully"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-15",
+     "name": "Postcard 15",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 335, Y: 128) Valedale lake - underneath the big tree in the middle of Valedale lake. Not possible to directly see this from the road, you have to climb up to the left from the bridge"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-16",
+     "name": "Postcard 16",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 311, Y: 176) At the beginning of the Red String Trail Ride, at a viewpoint over the fireplace"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-17",
+     "name": "Postcard 17",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 337, Y: 181) In Firgrove on a fence close to the horse hairdresser"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-18",
+     "name": "Postcard 18",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 270, Y: 227) At the apple orchard on a ladder"
+    },
+    {
+     "id": "toy_postcards-chapter-2-silverglade-firgrove-and-valedale-19",
+     "name": "Postcard 19",
+     "group": "Chapter 2 - Silverglade, Firgrove and Valedale",
+     "note": "(X: 284, Y: 85) On the road towards the entrance to the Valley of the Hidden Dinosaur"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-1",
+     "name": "Postcard 1",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 38, Y: 249) Situated inside Jarlaheim, close to the mayor, on a rock"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-2",
+     "name": "Postcard 2",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 40, Y: 253) On the city walls, overlooking Paddock Island"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-3",
+     "name": "Postcard 3",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 49, Y: 255) Stablebucks cafe"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-4",
+     "name": "Postcard 4",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 63, Y: 252) On fence next to sunflower field on Seahorse Point"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-5",
+     "name": "Postcard 5",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 24, Y: 266) In the pumpkin field on Paddock Island"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-6",
+     "name": "Postcard 6",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 28, Y: 234) Middle of Sunfield Farm by the big tree"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-7",
+     "name": "Postcard 7",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 12, Y: 252) Pig pen by Jorvik Stables"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-8",
+     "name": "Postcard 8",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 37, Y: 228) On fence behind the house on Tor's Heel (overlooking Sunfield Farm)"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-9",
+     "name": "Postcard 9",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 49, Y: 247) Inside Jarlaheim on a fence close to the eastern city gates"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-10",
+     "name": "Postcard 10",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 74, Y: 252) Goldspur's Mill inside the pen with the animals."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-11",
+     "name": "Postcard 11",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 7, Y: 6) Jorvik City Mall, inside the Horse Equipment store."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-12",
+     "name": "Postcard 12",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 4, Y: 4) Jorvik City Mall, on a table outside of the cafe."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-13",
+     "name": "Postcard 13",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 0, Y: 6) Jorvik City Mall, inside Purple Pony store, display shelf."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-14",
+     "name": "Postcard 14",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 0, Y: 7) Same as above"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-15",
+     "name": "Postcard 15",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 0, Y: 3) Governor's Fall by \"Star Stable Headquarters\""
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-16",
+     "name": "Postcard 16",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 6, Y: 2) Governor's Fall in black convertible car"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-17",
+     "name": "Postcard 17",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 9, Y: 9) Governor’s Fall inside Leonardo's Ice Cream Parlor, on one of the tables near the stage."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-18",
+     "name": "Postcard 18",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 6, Y: 1) Governor's Fall next to #16 by the road closure"
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-19",
+     "name": "Postcard 19",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 11, Y: 6) Governor’s Fall outside Leonardo’s Ice Cream Parlor, on a green recycle bin underneath a tree next to two benches."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-20",
+     "name": "Postcard 20",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 9, Y: 3) Aideen's Plaza by sleeping person."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-21",
+     "name": "Postcard 21",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 6, Y: 5) Aideen’s Plaza by the golden statue on the fountain, next to Konrad."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-22",
+     "name": "Postcard 22",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 11, Y: 7) Aideen's Plaza next to pantomime guy in side street."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-23",
+     "name": "Postcard 23",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 8, Y: 1) Aideen's Plaza sitting in wicker chair outside the cafe."
+    },
+    {
+     "id": "toy_postcards-chapter-3-jarlaheim-and-jorvik-city-24",
+     "name": "Postcard 24",
+     "group": "Chapter 3 - Jarlaheim and Jorvik City",
+     "note": "(X: 3, Y: 9) Aideen's Plaza in side street on boxes"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-1",
+     "name": "Postcard 1",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 191, Y: 386) South Hoof outside The Stone Circle, on a tree root."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-2",
+     "name": "Postcard 2",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 173, Y: 354) South hoof in the small stone circle by the bridge to New Hillcrest Stables"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-3",
+     "name": "Postcard 3",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 206, Y: 397) South Hoof in the Carrot Patch by Hermit's Cottage"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-4",
+     "name": "Postcard 4",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 203, Y: 401) Boat trailer by the Hermit's Cottage"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-5",
+     "name": "Postcard 5",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 287, Y: 392) Sigrid's House - sitting on some boxes on the closest side to the outhouse."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-6",
+     "name": "Postcard 6",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 290, Y: 392) South Hoof Lighthouse"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-7",
+     "name": "Postcard 7",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 275, Y: 377) Next to a tall rock by South Hoof Farm just off of the road that goes between the lighthouse and the farm."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-8",
+     "name": "Postcard 8",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 271, Y: 352) South Hoof Farm - on a hay bale near the cows under the tree."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-9",
+     "name": "Postcard 9",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 270, Y: 357) South Hoof Farm, by the Hanging laundry by Jonas' House"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-10",
+     "name": "Postcard 10",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 264, Y: 367) Up the right side ramp of the Home Stable at South Hoof Farm"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-11",
+     "name": "Postcard 11",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 263, Y: 355) By the well near the corn field at South Hoof Farm"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-12",
+     "name": "Postcard 12",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 271, Y: 357) On Jonas' House Doorstep"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-13",
+     "name": "Postcard 13",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 253, Y: 342) At the top landing of the Ferry Dock at South Hoof"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-14",
+     "name": "Postcard 14",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 322, Y: 256) Birk's Grange by one of the houses"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-15",
+     "name": "Postcard 15",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 326, Y: 302) Near the bridge at the Keel"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-16",
+     "name": "Postcard 16",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 378, Y: 341) Facing the sea by the base of a red-leaved tree nestled in mushrooms which is near to a picnic/bbq area just outside of Dundull,"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-17",
+     "name": "Postcard 17",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 381, Y: 349) Sitting on the Pen in Dundull where two Connemaras are held"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-18",
+     "name": "Postcard 18",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 359, Y: 356) At the end of the longest dock in dundull facing South Hoof. Violet the Ranger stands near this dock."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-19",
+     "name": "Postcard 19",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 382, Y: 359) At the base of the giant circular runestone in the middle of Dundull"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-20",
+     "name": "Postcard 20",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 392, Y: 356) At Kit Shorthouse's Home where she sells foxes - on the porch."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-21",
+     "name": "Postcard 21",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 393, Y: 347) At the Dundull Stable where horses are sold. It used to sit on a green wheelbarrow, but the wheelbarrow has since been removed. Instead Tolkein is floating at the west side of the stable."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-22",
+     "name": "Postcard 22",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 391, Y: 348) To the left of the Dundull Trailer sitting on the hitching post."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-23",
+     "name": "Postcard 23",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 396, Y: 333) At Kora's Cottage - in front of the house, on top of a crate."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-24",
+     "name": "Postcard 24",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 395, Y: 315) At Berry Hill - on a rock near a clump of red and white mushrooms."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-25",
+     "name": "Postcard 25",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 391, Y: 298) At the Ranger Station sitting on a hitching post"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-26",
+     "name": "Postcard 26",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 380, Y: 294) Take the road going up the right at the Wolves Den and follow it to the top of the mountain, token will be sitting by the big white tree"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-27",
+     "name": "Postcard 27",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 380, Y: 320) Underneath the hill where a small cove of water is."
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-28",
+     "name": "Postcard 28",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 381, Y: 307) On the upper levels of Bramble Gorge, Next to a tent at a campsite"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-29",
+     "name": "Postcard 29",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 363, Y: 326) At the rest area on the Peregrine Trail (Only accessible once “Popular” with jorvik rangers)"
+    },
+    {
+     "id": "toy_postcards-chapter-4-mistfall-and-south-hoof-peninsula-30",
+     "name": "Postcard 30",
+     "group": "Chapter 4 - Mistfall and South Hoof Peninsula",
+     "note": "(X: 384, Y: 334) A tree stump next to a cut down tree along the Wagon Train Road"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-1",
+     "name": "Postcard 1",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 305, Y: 69) Valley of the Hidden Dinosaur to the left of the cabin near the elevator, standing up against some sheets of ice"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-2",
+     "name": "Postcard 2",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 307, Y: 47) Sitting next to Nic Stoneground"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-3",
+     "name": "Postcard 3",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 332, Y: 50) On top of the hill with the lightning rod"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-4",
+     "name": "Postcard 4",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 331, Y: 38) In front of the Hidden Dinosaur’s mouth on a small hill near a couple of large rocks"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-5",
+     "name": "Postcard 5",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 338, Y: 32) At the top of Icepeak Island in the small ice cave"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-6",
+     "name": "Postcard 6",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 343, Y: 15) In the area with geysers by the bridge that leads to icepeak island"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-7",
+     "name": "Postcard 7",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 319, Y: 11) Sitting in front of Icengate"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-8",
+     "name": "Postcard 8",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 386, Y: 86) In the of Valley of Frozen Mist, on a fallen tree at the edge of the dead trees nearest the portal"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-9",
+     "name": "Postcard 9",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 365, Y: 58) The top of the mountain at the ashen steep, the broken bridge leading to ashland."
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-10",
+     "name": "Postcard 10",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 343, Y: 42) Next to the crashed Helicopter"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-11",
+     "name": "Postcard 11",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 118, Y: 158) Goldenhills Valley at Jasper’s Pumpkin farm near the back right corner of the pumpkin patch"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-12",
+     "name": "Postcard 12",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 119, Y: 149) At Jasper’s pumpkin farm in the potato patch left of the big brown barn"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-13",
+     "name": "Postcard 13",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 55, Y: 158) Near a small fishing dock on the beaches near the Smuggler’s Cave"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-14",
+     "name": "Postcard 14",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 86, Y: 134) On a small rock near the center of the Goldenhills Forest"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-15",
+     "name": "Postcard 15",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 76, Y: 149) Behind a small brown fence near a brown shed"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-16",
+     "name": "Postcard 16",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 118, Y: 126) Off to the right of Shadowhill Road heading towards the Witch Pi’s house"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-17",
+     "name": "Postcard 17",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 43, Y: 71) Behind the Goldenleaf Stables Arena in a rock crevice with a tree"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-18",
+     "name": "Postcard 18",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X, 35, Y: 85) Inside the Goldenleaf Stables sitting on a horse to the left"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-19",
+     "name": "Postcard 19",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 29, Y: 127) Next to the lighthouse in Cape West Fishing Village"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-20",
+     "name": "Postcard 20",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 38, Y: 122) Near the top of the Cape west village sitting on a post by a blue house"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-21",
+     "name": "Postcard 21",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 71, Y: 317) In Epona next to a large rock in the center of a plowed field Near the Poisoned Pond"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-22",
+     "name": "Postcard 22",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 49, Y: 314) On a steep hill near the edges of Shipwreck Shore"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-23",
+     "name": "Postcard 23",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 72, Y: 344) Bordering Epona lake, sitting on a rock"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-24",
+     "name": "Postcard 24",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 84, Y: 328) Near the crescent moon stables, in-between two houses sitting on a barrel next to some hay bales"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-25",
+     "name": "Postcard 25",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 94, Y: 327) In Pamela Moonriver’s Flower garden, sitting on a bee box"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-26",
+     "name": "Postcard 26",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 96, Y: 348) At the Buttergood Mansion to the right of the door sitting on a stump"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-27",
+     "name": "Postcard 27",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 93, Y: 344) Outside the Buttergood Mansion sitting on a bush of red flowers"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-28",
+     "name": "Postcard 28",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 113, Y: 321) In the Mirror Marshes sitting on a stump"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-29",
+     "name": "Postcard 29",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 106, Y: 350) On the western side of the bridge spanning the great thunder. Between New Hillcrest and Old ridge caster"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-30",
+     "name": "Postcard 30",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 124, Y: 323) In the Mirror marshes on a stone wall near Professor Hayden’s research spot"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-31",
+     "name": "Postcard 31",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 130, Y: 305) At Observatory 12 up the rear ramp, sitting on the fencing."
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-32",
+     "name": "Postcard 32",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 147, Y: 299) At Dew’s Old Paddock sitting on the fencing near the entrance"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-33",
+     "name": "Postcard 33",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 169, Y: 277) Dew’s Farm, northwest of the well in the center of the farm."
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-34",
+     "name": "Postcard 34",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 174, Y: 283) Dew’s Farm, on the fence near the entrance of the square paddock next to the three silos"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-35",
+     "name": "Postcard 35",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 154, Y: 345) In the the periwinkle flowers patches of the road towards New Hillcrest stables"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-36",
+     "name": "Postcard 36",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 144, Y: 346) At the rockwell family’s home on the right of the stone wall bordering the home"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-37",
+     "name": "Postcard 37",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 138, Y: 338) In the middle of the New Hillcrest Homes, sitting on a blue chair"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-38",
+     "name": "Postcard 38",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 129, Y: 347) New Hillcrest by the square paddocks, sitting on a hay bale next to a white bush by the Icelandic Horses"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-39",
+     "name": "Postcard 39",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 142, Y: 376) On Sunset Island under a small tree"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-40",
+     "name": "Postcard 40",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 127, Y: 345) On a fence post bordering the Sunflower patch in New Hillcrest"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-41",
+     "name": "Postcard 41",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 95, Y: 275) Just inside the eastern Gate of Stormgarden Fields"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-42",
+     "name": "Postcard 42",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 94, Y: 300) In Stormgarden in the Chicken coop next to Li Jian"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-43",
+     "name": "Postcard 43",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 100, Y: 297) In Stormgarden in-between two cows near Ming Yue"
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-44",
+     "name": "Postcard 44",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 103, Y: 305) Follow the path from Crescent Moon Village up to Stormgarden. Before reaching the gate, on your right, Token is sitting on the cliff by an Evergreen tree."
+    },
+    {
+     "id": "toy_postcards-chapter-5-epona-golden-hills-valley-of-the-hidden-dinosaur-45",
+     "name": "Postcard 45",
+     "group": "Chapter 5 - Epona, Golden Hills, Valley Of the Hidden Dinosaur",
+     "note": "(X: 65, Y: 290) At Seahorse Beach, sitting on a a large log"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-1",
+     "name": "Postcard 1",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 626, Y: -93) In Pandoria, west of the portal entrance, in a patch of mushrooms"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-2",
+     "name": "Postcard 2",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 624, Y: -110) west of the portal, follow the path through the orange and purple kelp until you reach a blue cave. in the blue cave there will be two tunnels. The token will be in the entrance to the right tunnel."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-3",
+     "name": "Postcard 3",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 634, Y: -100) From where the fourth token is found, headsouth east through the pink and purple trees continue until you reach a clearing with white treelike coral formations, token will be in the middle next to a pink crystal"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-4",
+     "name": "Postcard 4",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 626, Y: -113) From where the second token was found, head through the left hand side of the fork in the blue tunnel and head right when you reach the end. follow the path up until you are in between two sets of pink crystals, then jump to the path in front of you. Once on the opposite side, head"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-5",
+     "name": "Postcard 5",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 635, Y: -104) Starting at the portal entrance again, head right and follow the path until you see large pink spikes and a black smoke monster. Jump over to that island and head left towards a forest of pink spikes. Avoid the other smoke monster."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-6",
+     "name": "Postcard 6",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: -7 Y: 457) Stonecutter’s Vault directly in the entrance sitting on a stone pedestal."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-7",
+     "name": "Postcard 7",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 457, Y: 101) Stonecutter’s Vault Starting from the entrance head to the right through a doorway. follow the path to another doorway and turn right. Token will be sitting on a pedestal in a round room."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-8",
+     "name": "Postcard 8",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 8, Y: 8) Pier 13 near the first set of scaffolding"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-9",
+     "name": "Postcard 9",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "Inside the Pier 13 building inside the laboratory"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-10",
+     "name": "Postcard 10",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 289,Y: 109) Inside the Valedale home where Justin is kept prisoner."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-11",
+     "name": "Postcard 11",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 289, Y: 109) Inside the same Valedale home where Justin is kept prisoner but this one is in the dungeon in Justin's cell."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-12",
+     "name": "Postcard 12",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 109, Y: 69) In Fripp’s secret home inside the secret stone circle."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-13",
+     "name": "Postcard 13",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 160, Y: 217) Inside the Ydris' circus tent near the middle of the ring."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-14",
+     "name": "Postcard 14",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 138, Y: 171) Inside Silverglade Manor on a table to the right of the entrance."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-15",
+     "name": "Postcard 15",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 265, Y: 100) Just outside the entrance to the secret stone circle."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-16",
+     "name": "Postcard 16",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 190, Y: 189) Inside the silverglade clock tower sitting on the face of the clock."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-17",
+     "name": "Postcard 17",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 184, Y: 213) In Silverglade castle at the top of the righthand staircase"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-18",
+     "name": "Postcard 18",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 123, Y: 98) At Pi, the witch’s house, in her cauldron"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-19",
+     "name": "Postcard 19",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 337, Y: 234) Just outside the Bear’s cave in Firgrove"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-20",
+     "name": "Postcard 20",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 41, Y: 196) At the Forgotten fields at the ancient tree on a pedestal"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-21",
+     "name": "Postcard 21",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 14, Y: 246) Jorvik stables on the staircase to the front of the barn"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-22",
+     "name": "Postcard 22",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 234, Y: 274) At the top of the centermost tower of fort pinta"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-23",
+     "name": "Postcard 23",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 43, Y: 253) Inside Thalia’s small theatre in Jarlaheim"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-24",
+     "name": "Postcard 24",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 390, Y: 288) Follow the trail up the hill behind the ranger station. Once you reach the top with the red tree turn north and walk through the green bushes to reveal a hidden path. Token will be there."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-25",
+     "name": "Postcard 25",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 339, Y: 302) At the very end of the peregrine trail in the cave"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-26",
+     "name": "Postcard 26",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 153, Y: 266) At the campsite where the soul riders meet up. Token is sitting on a saddle rack."
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-27",
+     "name": "Postcard 27",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 122, Y: 297) At the bottom of The Cauldron in Epona"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-28",
+     "name": "Postcard 28",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 133, Y: 301) Inside observatory 12, next to Mrs. X"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-29",
+     "name": "Postcard 29",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 101, Y: 343) At the Twilight Temple sitting on a bench"
+    },
+    {
+     "id": "toy_postcards-chapter-6-the-secret-chapter-30",
+     "name": "Postcard 30",
+     "group": "Chapter 6 - The Secret Chapter",
+     "note": "(X: 85, Y: 271) At the Unsuccessful gift behind Mrs. Pike’s house"
+    }
+   ]
+  },
+  {
+   "id": "horse-breeds",
+   "title": "Horse Breeds",
+   "items": [
+    {
+     "id": "breed-akhal-teke",
+     "name": "Akhal-Teke",
+     "group": "Breeds",
+     "note": "Level 13 · Coins 850 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1"
+    },
+    {
+     "id": "breed-aldrach",
+     "name": "Aldrach",
+     "group": "Breeds",
+     "note": "Coins 950 · Speed 1 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Changes Colors, Canter Pirouette"
+    },
+    {
+     "id": "breed-alter-real",
+     "name": "Alter-Real",
+     "group": "Breeds",
+     "note": "The Alter-Real is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-alvirah",
+     "name": "Alvirah",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 719 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes Colors, Running Walk Gait"
+    },
+    {
+     "id": "breed-american-paint-horse",
+     "name": "American Paint Horse",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 850 · Strength 1 · Agility 3 · Discipline 2 — Reining Spin, Reining Slide Stop, Reining Back Up"
+    },
+    {
+     "id": "breed-american-quarter-horse",
+     "name": "American Quarter Horse",
+     "group": "Breeds",
+     "note": "Level 5 · Coins 950 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 3 — Jog, Spin, Reining Slide Stop, Reining Back Up"
+    },
+    {
+     "id": "breed-american-saddlebred",
+     "name": "American Saddlebred",
+     "group": "Breeds",
+     "note": "Level 8 · Coins 900 · Speed 0 · Strength 2 · Agility 2 · Endurance 0 · Discipline 2 — Slow Gait"
+    },
+    {
+     "id": "breed-american-standardbred",
+     "name": "American Standardbred",
+     "group": "Breeds",
+     "note": "The American Standardbred is a horse breed available in Star Stable: The Summer Rider."
+    },
+    {
+     "id": "breed-american-warmblood",
+     "name": "American Warmblood",
+     "group": "Breeds",
+     "note": "The American Warmblood is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-andalusian",
+     "name": "Andalusian",
+     "group": "Breeds",
+     "note": "Level 5 · Coins 950 · Strength 3 · Agility 2 · Discipline 2 — Spanish Walk, Passage"
+    },
+    {
+     "id": "breed-anglo-arabian",
+     "name": "Anglo-Arabian",
+     "group": "Breeds",
+     "note": "The Anglo-Arabian is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-antheia",
+     "name": "Antheia",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 450 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-appaloosa",
+     "name": "Appaloosa",
+     "group": "Breeds",
+     "note": "Level 11 · Coins 900 · Strength 1 · Agility 3 · Discipline 2 — Appy Amble Gait (Gen 3 only)"
+    },
+    {
+     "id": "breed-arabian",
+     "name": "Arabian",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 950 · Strength 1 · Agility 3 · Discipline 2 — Walking Rear"
+    },
+    {
+     "id": "breed-ardennes",
+     "name": "Ardennes",
+     "group": "Breeds",
+     "note": "Level 5 · Coins 900 · Speed 0 · Strength 4 · Agility 0 · Endurance 1 · Discipline 2 — Sitting & Butterfly"
+    },
+    {
+     "id": "breed-audra",
+     "name": "Audra",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 689 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-aurora",
+     "name": "Aurora",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 750 · Speed 0 · Strength 3 · Agility 1 · Endurance 1 · Discipline 2 — Color Changing"
+    },
+    {
+     "id": "breed-australian-stock-horse",
+     "name": "Australian Stock Horse",
+     "group": "Breeds",
+     "note": "The Australian Stock Horse is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-australian-warmblood",
+     "name": "Australian Warmblood",
+     "group": "Breeds",
+     "note": "The Australian Warmblood is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-ayla",
+     "name": "Ayla",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 469 · Strength 3 · Agility 2 · Discipline 2 — Changes Colors, Spanish Walk"
+    },
+    {
+     "id": "breed-azteca",
+     "name": "Azteca",
+     "group": "Breeds",
+     "note": "The Azteca is a horse breed available in Star Stable: The Summer Rider."
+    },
+    {
+     "id": "breed-barkhart",
+     "name": "Barkhart",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 950 · Strength 3 · Agility 2 · Discipline 2 — Changes Colors, Piaffe"
+    },
+    {
+     "id": "breed-bashkir-horse",
+     "name": "Bashkir Horse",
+     "group": "Breeds",
+     "note": "The Bashkir Horse is a horse breed available in Star Stable: The Summer Rider."
+    },
+    {
+     "id": "breed-belgian-warmblood",
+     "name": "Belgian Warmblood",
+     "group": "Breeds",
+     "note": "Level 8 · Coins 850 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2"
+    },
+    {
+     "id": "breed-birkir",
+     "name": "Birkir",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 450 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Changes Colors, Bow, Piaffe Pirouette"
+    },
+    {
+     "id": "breed-bixbite",
+     "name": "Bixbite",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 799 · Speed 0 · Strength 3 · Agility 2 · Endurance 2 · Discipline 2 — Changes Colors, La Courbette, Bounce Jump"
+    },
+    {
+     "id": "breed-black-forest-horse",
+     "name": "Black Forest Horse",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 900 · Speed 0 · Strength 3 · Agility 1 · Endurance 1 · Discipline 2 — Hug"
+    },
+    {
+     "id": "breed-bolt",
+     "name": "Bolt",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 699 · Speed 2 · Strength 2 · Agility 2 · Discipline 2 — Changes Colors, Buck, Glows in the dark, Custom Sounds"
+    },
+    {
+     "id": "breed-borea",
+     "name": "Borea",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 850 · Speed 0 · Strength 3 · Agility 1 · Endurance 1 · Discipline 2 — Color Changing, Thunder Trot, Yoga"
+    },
+    {
+     "id": "breed-brabant",
+     "name": "Brabant",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 850 · Speed 0 · Strength 3 · Agility 1 · Endurance 1 · Discipline 2 — Thunder Trot, Yoga"
+    },
+    {
+     "id": "breed-brinicle",
+     "name": "Brinicle",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 299 · Strength 4 · Endurance 2 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-bronte",
+     "name": "Bronte",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 699 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Changes Colors, Glows in the dark, Piaffe, Extended trot"
+    },
+    {
+     "id": "breed-budyonny",
+     "name": "Budyonny",
+     "group": "Breeds",
+     "note": "The Budyonny is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-calder",
+     "name": "Calder",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 570 · Strength 4 · Endurance 1 · Discipline 2 — Changes Colors, Paso Largo gait, Classic Fino move, Reining Slide Stop"
+    },
+    {
+     "id": "breed-calliope",
+     "name": "Calliope",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 789 · Speed 2 · Strength 2 · Agility 2 · Discipline 2 — Changes Colors, Buck, Glows in the dark, Custom Sounds"
+    },
+    {
+     "id": "breed-canadian-warmblood",
+     "name": "Canadian Warmblood",
+     "group": "Breeds",
+     "note": "The Canadian Warmblood is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-chincoteague-pony",
+     "name": "Chincoteague Pony",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 700 · Strength 4 · Discipline 2"
+    },
+    {
+     "id": "breed-choctaw-horse",
+     "name": "Choctaw Horse",
+     "group": "Breeds",
+     "note": "The Choctaw Horse is a horse breed available in Star Stable: The Summer Rider."
+    },
+    {
+     "id": "breed-cleveland-bay",
+     "name": "Cleveland Bay",
+     "group": "Breeds",
+     "note": "The Cleveland Bay is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-clydesdale",
+     "name": "Clydesdale",
+     "group": "Breeds",
+     "note": "Level 12 · Coins 750 · Strength 4 · Endurance 1 · Discipline 2"
+    },
+    {
+     "id": "breed-colorado-ranger",
+     "name": "Colorado Ranger",
+     "group": "Breeds",
+     "note": "The Colorado Ranger is a horse breed available in Star Stable: The Summer Rider."
+    },
+    {
+     "id": "breed-connemara",
+     "name": "Connemara",
+     "group": "Breeds",
+     "note": "Level 5 · Coins 850 · Speed 0 · Strength 3 · Agility 2 · Endurance 0 · Discipline 2 — Bounce Jumps, Buck"
+    },
+    {
+     "id": "breed-criollo",
+     "name": "Criollo",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 3 · Discipline 1 — Double Spin, Pace"
+    },
+    {
+     "id": "breed-curly-horse",
+     "name": "Curly Horse",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 850 · Strength 2 · Agility 1 · Endurance 3 · Discipline 2 — Curly Shuffle Gait"
+    },
+    {
+     "id": "breed-czech-warmblood",
+     "name": "Czech Warmblood",
+     "group": "Breeds",
+     "note": "The Czech Warmblood is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-danish-warmblood",
+     "name": "Danish Warmblood",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 300 · Strength 4 · Agility 2 · Discipline 1"
+    },
+    {
+     "id": "breed-dartmoor-pony",
+     "name": "Dartmoor Pony",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 850 · Strength 4 · Endurance 1 · Discipline 2 — Wave"
+    },
+    {
+     "id": "breed-don",
+     "name": "Don",
+     "group": "Breeds",
+     "note": "The Don is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-dorcha",
+     "name": "Dorcha",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 425 · Strength 4 · Agility 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-duskgrim",
+     "name": "Duskgrim",
+     "group": "Breeds",
+     "note": "Level 0 · Coins 559 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Lay Down, Mezair Gait, Changes Colors"
+    },
+    {
+     "id": "breed-dutch-warmblood",
+     "name": "Dutch Warmblood",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 950 · Strength 3 · Agility 2 · Discipline 2 — Piaffe Motion, Extended Trot Gait"
+    },
+    {
+     "id": "breed-earik",
+     "name": "Earik",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 679 · Speed 0 · Strength 2 · Agility 2 · Endurance 0 · Discipline 2 — Changes colors, Sitting & Butterfly"
+    },
+    {
+     "id": "breed-einsiedler",
+     "name": "Einsiedler",
+     "group": "Breeds",
+     "note": "The Einsiedler is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-english-thoroughbred",
+     "name": "English Thoroughbred",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 850 · Strength 1 · Agility 3 · Discipline 2"
+    },
+    {
+     "id": "breed-ephyra",
+     "name": "Ephyra",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 570 · Strength 4 · Endurance 1 · Discipline 2 — Changes Colors, Paso Largo gait, Classic Fino move, Reining Slide Stop"
+    },
+    {
+     "id": "breed-erinys",
+     "name": "Erinys",
+     "group": "Breeds",
+     "note": "Level 3 · Coins 450 · Strength 3 · Agility 2 · Endurance 2 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-faramawr",
+     "name": "Faramawr",
+     "group": "Breeds",
+     "note": "Coins 950 · Speed 1 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Changes Colors, Canter Pirouette"
+    },
+    {
+     "id": "breed-fawncy",
+     "name": "Fawncy",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 429 · Strength 3 · Agility 2 · Discipline 2 — Changes Colors, Spanish Walk"
+    },
+    {
+     "id": "breed-fendwurm",
+     "name": "Fendwurm",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3 — Color Changing, Extended Trot, Dragon Mode, Semi-unique Animation"
+    },
+    {
+     "id": "breed-finnhorse",
+     "name": "Finnhorse",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 850 · Strength 4 · Agility 1 · Discipline 2 — Lay Down Animation"
+    },
+    {
+     "id": "breed-fjord",
+     "name": "Fjord",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 900 · Strength 4 · Agility 1 · Discipline 2"
+    },
+    {
+     "id": "breed-friesian-horse",
+     "name": "Friesian Horse",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 950 · Speed 1 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3"
+    },
+    {
+     "id": "breed-friesian-sport-horse",
+     "name": "Friesian Sport Horse",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 950 · Strength 3 · Agility 2 · Discipline 2"
+    },
+    {
+     "id": "breed-furioso",
+     "name": "Furioso",
+     "group": "Breeds",
+     "note": "The Furioso is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-galvatair",
+     "name": "Galvatair",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 839 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes Colors, Bounce Jump, Buck"
+    },
+    {
+     "id": "breed-gelderlander",
+     "name": "Gelderlander",
+     "group": "Breeds",
+     "note": "The Gelderlander is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-gotland-pony",
+     "name": "Gotland Pony",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 750 · Endurance 1"
+    },
+    {
+     "id": "breed-haflinger",
+     "name": "Haflinger",
+     "group": "Breeds",
+     "note": "Level 11 · Coins 900 · Strength 1 · Agility 3 · Discipline 2"
+    },
+    {
+     "id": "breed-hanami",
+     "name": "Hanami",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 450 · Strength 1 · Agility 3 · Discipline 2 — Changes Colors, Moose Walk"
+    },
+    {
+     "id": "breed-hanoverian",
+     "name": "Hanoverian",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 950 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2"
+    },
+    {
+     "id": "breed-heidrun",
+     "name": "Heidrun",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 429 · Strength 2 · Agility 1 · Endurance 3 · Discipline 2 — Changes Colors, Curly Shuffle Gait"
+    },
+    {
+     "id": "breed-hemera",
+     "name": "Hemera",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 450 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-hjortensia",
+     "name": "Hjortensia",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 679 · Speed 0 · Strength 2 · Agility 2 · Endurance 0 · Discipline 2 — Changes colors, Slow Gait"
+    },
+    {
+     "id": "breed-holsteiner",
+     "name": "Holsteiner",
+     "group": "Breeds",
+     "note": "The Holsteiner is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-icelandic-horse",
+     "name": "Icelandic Horse",
+     "group": "Breeds",
+     "note": "Level 15 · Coins 950 · Strength 4 · Agility 1 · Discipline 2 — Tölt Gait, Flying Pace"
+    },
+    {
+     "id": "breed-irish-cob",
+     "name": "Irish Cob",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 850 · Strength 4 · Agility 1 · Discipline 2"
+    },
+    {
+     "id": "breed-irish-draft",
+     "name": "Irish Draft",
+     "group": "Breeds",
+     "note": "The Irish Draft is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-jorvegian-fjord-horse",
+     "name": "Jorvegian Fjord Horse",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 595 · Strength 4 · Agility 1 · Discipline 2"
+    },
+    {
+     "id": "breed-jorvegian-quarter-horse",
+     "name": "Jorvegian Quarter Horse",
+     "group": "Breeds",
+     "note": "Level 5 · Coins 665 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 3 — Western Spin, Reining Slide Stop, Reining Back Up"
+    },
+    {
+     "id": "breed-jorvik-andalusian",
+     "name": "Jorvik Andalusian",
+     "group": "Breeds",
+     "note": "Level 5 · Coins 665 · Speed 0 · Strength 3 · Agility 2 · Endurance 0 · Discipline 2 — Spanish Walk"
+    },
+    {
+     "id": "breed-jorvik-friesian",
+     "name": "Jorvik Friesian",
+     "group": "Breeds",
+     "note": "Level 8 · Coins 665 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Canter Pirouette"
+    },
+    {
+     "id": "breed-jorvik-mountain-horse",
+     "name": "Jorvik Mountain Horse",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 900 · Speed 0 · Strength 2 · Agility 1 · Endurance 3 · Discipline 2 — Pleasure Gait, Fetch"
+    },
+    {
+     "id": "breed-jorvik-pony",
+     "name": "Jorvik Pony",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 350 · Endurance 1"
+    },
+    {
+     "id": "breed-jorvik-warmblood",
+     "name": "Jorvik Warmblood",
+     "group": "Breeds",
+     "note": "Level 0 · Coins 0 · Speed 2 · Strength 2 · Agility 2 · Endurance 1 · Discipline 2"
+    },
+    {
+     "id": "breed-jorvik-wild-horse",
+     "name": "Jorvik Wild Horse",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 975 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Lay Down, Mezair Gait"
+    },
+    {
+     "id": "breed-kampos",
+     "name": "Kampos",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 419 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Changes Colors"
+    },
+    {
+     "id": "breed-keima",
+     "name": "Keima",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3 — Color Changing, Dragon Mode, Extended Trot, Semi-unique Animation"
+    },
+    {
+     "id": "breed-kiger-mustang",
+     "name": "Kiger Mustang",
+     "group": "Breeds",
+     "note": "The Kiger Mustang is a horse breed available in Star Stable: The Summer Rider."
+    },
+    {
+     "id": "breed-knabstrupper",
+     "name": "Knabstrupper",
+     "group": "Breeds",
+     "note": "Level 10 · Coins 750 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3"
+    },
+    {
+     "id": "breed-kyria",
+     "name": "Kyria",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3 — Color Changing, Glows in the Dark, -, -"
+    },
+    {
+     "id": "breed-k-tur",
+     "name": "Kátur",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 529 · Strength 4 · Agility 1 · Discipline 2 — Changes Colors, Tölt Gait, Flying Pace"
+    },
+    {
+     "id": "breed-latvian-draft",
+     "name": "Latvian Draft",
+     "group": "Breeds",
+     "note": "The Latvian Draft is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-laverna",
+     "name": "Laverna",
+     "group": "Breeds",
+     "note": "Level 2 · Coins 589 · Strength 1 · Agility 3 · Endurance 589 · Discipline 2 — Changes Colors, Reining Spin, Reining Slide Stop, Reining Back Up"
+    },
+    {
+     "id": "breed-lebkuchen",
+     "name": "Lebkuchen",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 589 · Speed 3 · Strength 3 · Agility 2 · Endurance 1 · Discipline 2 — Changes Colors, Capriole, Levade, Passage"
+    },
+    {
+     "id": "breed-lipizzaner",
+     "name": "Lipizzaner",
+     "group": "Breeds",
+     "note": "Level 12 · Coins 950 · Strength 3 · Agility 2 · Discipline 2 — Levade motion, Capriole, Passage"
+    },
+    {
+     "id": "breed-luna",
+     "name": "Luna",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 764 · Speed 0 · Strength 2 · Agility 2 · Endurance 0 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-lusitano",
+     "name": "Lusitano",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 949 · Strength 3 · Agility 2 · Discipline 2 — Piaffe motion"
+    },
+    {
+     "id": "breed-lycan",
+     "name": "Lycan",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 900 · Speed 0 · Strength 2 · Agility 1 · Endurance 3 · Discipline 2 — Changes colors, Fetch, Pleasure gait, Custom animations"
+    },
+    {
+     "id": "breed-mangalarga-marchador",
+     "name": "Mangalarga Marchador",
+     "group": "Breeds",
+     "note": "The Mangalarga Marchador is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-marwari",
+     "name": "Marwari",
+     "group": "Breeds",
+     "note": "Level 12 · Coins 950 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Bow, Piaffe Pirouette"
+    },
+    {
+     "id": "breed-missouri-fox-trotter",
+     "name": "Missouri Fox Trotter",
+     "group": "Breeds",
+     "note": "The Missouri Fox Trotter is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-monarch",
+     "name": "Monarch",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 714 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-morab",
+     "name": "Morab",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 295 · Strength 3 · Agility 2 · Discipline 2"
+    },
+    {
+     "id": "breed-morgan",
+     "name": "Morgan",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 850 · Speed 2 · Strength 2 · Agility 2 · Endurance 1 · Discipline 2 — Reining Slide Stop"
+    },
+    {
+     "id": "breed-mule",
+     "name": "Mule",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 850 · Speed 0 · Strength 2 · Agility 2 · Endurance 3 · Discipline 1 — Hee-Haw, Floppy Groove"
+    },
+    {
+     "id": "breed-mustang",
+     "name": "Mustang",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 900 · Strength 2 · Agility 2 · Discipline 2 — Buck motion"
+    },
+    {
+     "id": "breed-m-ni",
+     "name": "Máni",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 810 · Speed 0 · Strength 3 · Agility 2 · Endurance 0 · Discipline 2 — Changes Colors, Spanish Walk, Passage"
+    },
+    {
+     "id": "breed-nemain",
+     "name": "Nemain",
+     "group": "Breeds",
+     "note": "Level 2 · Coins 529 · Strength 4 · Endurance 1 · Discipline 2 — Changes Colors, Lay Down"
+    },
+    {
+     "id": "breed-nixie",
+     "name": "Nixie",
+     "group": "Breeds",
+     "note": "Level 2 · Strength 4 · Agility 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-nonius",
+     "name": "Nonius",
+     "group": "Breeds",
+     "note": "The Nonius is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-noriker",
+     "name": "Noriker",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 900 · Speed 0 · Strength 2 · Agility 2 · Endurance 0 · Discipline 2 — Bow"
+    },
+    {
+     "id": "breed-north-swedish-horse",
+     "name": "North Swedish Horse",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 749 · Strength 8 · Agility 1 · Endurance 3 · Discipline 3"
+    },
+    {
+     "id": "breed-nottsoren",
+     "name": "Nottsoren",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 900 · Speed 0 · Strength 2 · Agility 2 · Endurance 0 · Discipline 2 — Color Changing, Sitting & Butterfly"
+    },
+    {
+     "id": "breed-oldenburg",
+     "name": "Oldenburg",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 300 · Strength 2 · Agility 2 · Discipline 2"
+    },
+    {
+     "id": "breed-paso-fino",
+     "name": "Paso Fino",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 950 · Strength 4 · Endurance 1 · Discipline 2 — Paso Largo gait, Classic Fino move, Reining Slide Stop"
+    },
+    {
+     "id": "breed-pelagos",
+     "name": "Pelagos",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 900 · Speed 0 · Strength 3 · Agility 1 · Endurance 1 · Discipline 2 — Color Changing, Hug"
+    },
+    {
+     "id": "breed-pepita",
+     "name": "Pepita",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 449 · Strength 4 · Agility 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-percheron",
+     "name": "Percheron",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 850 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Moose Walk Gait"
+    },
+    {
+     "id": "breed-perla",
+     "name": "Perla",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 3 · Discipline 1 — Color Changing, Pace, Double Spin"
+    },
+    {
+     "id": "breed-persano",
+     "name": "Persano",
+     "group": "Breeds",
+     "note": "The Persano is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-petra",
+     "name": "Petra",
+     "group": "Breeds",
+     "note": "Level 3 · Coins 450 · Strength 3 · Agility 2 · Endurance 2 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-pharaoh",
+     "name": "Pharaoh",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 850 · Speed 0 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Changes colors"
+    },
+    {
+     "id": "breed-phoebe",
+     "name": "Phoebe",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 950 · Speed 0 · Strength 4 · Agility 0 · Endurance 1 · Discipline 2 — Changes Colors, Glows in the dark, Paso Largo, Classic Fino"
+    },
+    {
+     "id": "breed-pintabian",
+     "name": "Pintabian",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 950 · Strength 1 · Agility 3 · Discipline 2 — Walking Rear"
+    },
+    {
+     "id": "breed-prisma",
+     "name": "Prisma",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 494 · Strength 2 · Agility 2 · Endurance 1 · Discipline 2 — Changes Colors, Appy Amble Gait"
+    },
+    {
+     "id": "breed-proteus",
+     "name": "Proteus",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 434 · Strength 2 · Agility 2 · Endurance 1 · Discipline 2 — Changes Colors, Appy Amble Gait"
+    },
+    {
+     "id": "breed-rune-runner",
+     "name": "Rune Runner",
+     "group": "Breeds",
+     "note": "Level 9 · Strength 4 · Endurance 2 · Discipline 2"
+    },
+    {
+     "id": "breed-russian-riding-horse",
+     "name": "Russian Riding Horse",
+     "group": "Breeds",
+     "note": "The Russian Riding Horse is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-ryume",
+     "name": "Ryume",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3 — Color Changing, Dragon Mode, Extended Trot, Semi-unique Animation"
+    },
+    {
+     "id": "breed-salernitano",
+     "name": "Salernitano",
+     "group": "Breeds",
+     "note": "The Salernitano is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-sardinian",
+     "name": "Sardinian",
+     "group": "Breeds",
+     "note": "The Sardinian is a horse breed available in Star Stable: The Winter Rider."
+    },
+    {
+     "id": "breed-sedna",
+     "name": "Sedna",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 434 · Strength 2 · Agility 2 · Endurance 1 · Discipline 2 — Changes Colors, Appy Amble Gait"
+    },
+    {
+     "id": "breed-sella-italiano",
+     "name": "Sella Italiano",
+     "group": "Breeds",
+     "note": "The Sella Italiano is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-selle-fran-ais",
+     "name": "Selle Français",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 900 · Speed 0 · Strength 3 · Agility 2 · Endurance 2 · Discipline 2 — Courbette, Bounce Jumps"
+    },
+    {
+     "id": "breed-serenus",
+     "name": "Serenus",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 699 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Changes Colors, Piaffe, Extended trot"
+    },
+    {
+     "id": "breed-shadowshield",
+     "name": "Shadowshield",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 569 · Strength 1 · Agility 3 · Discipline 2 — Changes Colors, Walking Rear"
+    },
+    {
+     "id": "breed-shagya-arab",
+     "name": "Shagya Arab",
+     "group": "Breeds",
+     "note": "The Shagya Arab is a horse breed available in Star Stable: The Autumn Rider."
+    },
+    {
+     "id": "breed-shire-horse",
+     "name": "Shire Horse",
+     "group": "Breeds",
+     "note": "Level 8 · Coins 900 · Strength 4 · Endurance 1 · Discipline 2 — Lay Down"
+    },
+    {
+     "id": "breed-snowdancer",
+     "name": "Snowdancer",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 569 · Strength 1 · Agility 3 · Discipline 2 — Changes Colors, Walking Rear"
+    },
+    {
+     "id": "breed-solas",
+     "name": "Solas",
+     "group": "Breeds",
+     "note": "Level 4 · Coins 425 · Strength 4 · Agility 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-songsorrow",
+     "name": "Songsorrow",
+     "group": "Breeds",
+     "note": "Level 0 · Coins 559 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Lay Down, Mezair Gait, Changes Colors"
+    },
+    {
+     "id": "breed-soul-steed",
+     "name": "Soul Steed",
+     "group": "Breeds",
+     "note": "Level 0 · Coins 2021 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Lay Down, Mezair Gait"
+    },
+    {
+     "id": "breed-star-horse",
+     "name": "Star Horse",
+     "group": "Breeds",
+     "note": "The Star Horse is a fictional horse breed found in Starshine Legacy."
+    },
+    {
+     "id": "breed-starbreed",
+     "name": "Starbreed",
+     "group": "Breeds",
+     "note": "Starbreeds are mystical and rare horses making an appearance exclusively in Jorvik."
+    },
+    {
+     "id": "breed-supershire",
+     "name": "SuperShire",
+     "group": "Breeds",
+     "note": "Level 1205 · Coins 25 · Speed 612 · Strength 987 · Agility 612 · Endurance 112 · Discipline 58"
+    },
+    {
+     "id": "breed-swedish-ardennes",
+     "name": "Swedish Ardennes",
+     "group": "Breeds",
+     "note": "Coins 1"
+    },
+    {
+     "id": "breed-swedish-warmblood",
+     "name": "Swedish Warmblood",
+     "group": "Breeds",
+     "note": "Level 7 · Coins 950 · Speed 0 · Strength 2 · Agility 2 · Endurance 1 · Discipline 3 — Tempi Changes, Bow"
+    },
+    {
+     "id": "breed-sylvan-unicorn",
+     "name": "Sylvan Unicorn",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 529 · Strength 4 · Endurance 1 · Discipline 2 — Changes Colors, Paso Largo gait, Classic Fino move, Reining Slide Stop"
+    },
+    {
+     "id": "breed-s-l",
+     "name": "Sól",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 810 · Speed 0 · Strength 3 · Agility 2 · Endurance 0 · Discipline 2 — Changes Colors, Spanish Walk, Passage"
+    },
+    {
+     "id": "breed-tellina",
+     "name": "Tellina",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 419 · Strength 1 · Agility 3 · Endurance 3 · Discipline 1 — Changes Colors"
+    },
+    {
+     "id": "breed-tenebri",
+     "name": "Tenebri",
+     "group": "Breeds",
+     "note": "Level 0 · Coins 494 · Speed 4 · Strength 4 · Agility 1 · Endurance 1 · Discipline 2 — Lay Down, Mezair Gait, Changes Colors"
+    },
+    {
+     "id": "breed-tennessee-walking-horse",
+     "name": "Tennessee Walking Horse",
+     "group": "Breeds",
+     "note": "Level 11 · Coins 950 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2 — Running Walk Gait"
+    },
+    {
+     "id": "breed-tombhoof",
+     "name": "Tombhoof",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 499 · Speed 1 · Strength 1 · Agility 3 · Endurance 1 · Discipline 3 — Changes Colors, Reining Spin, Reining Slide Stop, Reining Back Up"
+    },
+    {
+     "id": "breed-trakehner",
+     "name": "Trakehner",
+     "group": "Breeds",
+     "note": "Level 9 · Coins 750 · Strength 1 · Agility 3 · Endurance 1 · Discipline 2"
+    },
+    {
+     "id": "breed-tynan",
+     "name": "Tynan",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 950 · Speed 0 · Strength 4 · Agility 0 · Endurance 1 · Discipline 2 — Changes Colors, Glows in the dark, Paso Largo, Classic Fino"
+    },
+    {
+     "id": "breed-ukrainian-riding-horse",
+     "name": "Ukrainian Riding Horse",
+     "group": "Breeds",
+     "note": "The Ukrainian Riding Horse is a horse breed available in Star Stable: The Spring Rider."
+    },
+    {
+     "id": "breed-umbra",
+     "name": "Umbra",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 469 · Speed 3 · Strength 3 · Agility 2 · Discipline 2 — Changes Colors, Spanish Walk"
+    },
+    {
+     "id": "breed-vega",
+     "name": "Vega",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 550 · Strength 1 · Agility 1 · Endurance 2"
+    },
+    {
+     "id": "breed-vetle",
+     "name": "Vetle",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 589 · Agility 1 · Endurance 1 · Discipline 2 — Changes Colors, Glows in the dark, Laying down"
+    },
+    {
+     "id": "breed-welsh-pony",
+     "name": "Welsh Pony",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 800 · Strength 4 · Endurance 1 · Discipline 2"
+    },
+    {
+     "id": "breed-westphalian",
+     "name": "Westphalian",
+     "group": "Breeds",
+     "note": "Level 6 · Coins 900 · Speed 0 · Strength 3 · Agility 2 · Endurance 0 · Discipline 2 — Tempi Changes, Canter Pirouette"
+    },
+    {
+     "id": "breed-whinfell",
+     "name": "Whinfell",
+     "group": "Breeds",
+     "note": "Level 1 · Strength 5 · Endurance 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-woodear",
+     "name": "Woodear",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 449 · Strength 4 · Agility 1 · Discipline 2 — Changes Colors"
+    },
+    {
+     "id": "breed-zony",
+     "name": "Zony",
+     "group": "Breeds",
+     "note": "Level 1 · Coins 550 · Strength 1 · Agility 1 · Endurance 2"
+    }
+   ]
+  }
+ ]
+}

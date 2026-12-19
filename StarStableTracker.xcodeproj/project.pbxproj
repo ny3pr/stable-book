@@ -1,0 +1,434 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		107B87059DB729CC511E12DA /* BackupFileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21F5CD2B18AF32C9FBB69853 /* BackupFileTests.swift */; };
+		2301B2E8C0071132CB94B33A /* StarStableTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D84DBB1C40192E3470CFD44 /* StarStableTrackerApp.swift */; };
+		2FDC24FB00F681A21F0E7F57 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0B9A008469783203905A87 /* Models.swift */; };
+		3F612159EB3AA090AD6EFCBB /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03B6C82B23E8C052AAA62E6 /* Theme.swift */; };
+		5470E47484E4FFCB91A7F584 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = A4B086089537CFE80BBE0FF7 /* catalog.json */; };
+		61221842530B99A90E9DF7BF /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CB73052D07A61845C73F6F /* ItemListView.swift */; };
+		A4642812FF0CB75A12D5540B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 917E66A38479E4A3A1848F19 /* Assets.xcassets */; };
+		A55085DF9D667CC8447E2A96 /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B6260464672850CD79D700 /* Backup.swift */; };
+		A6CB0310594B9176841ADE99 /* CollectionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2568DE121CCA65757E1A05 /* CollectionListView.swift */; };
+		CBA40CDF3F1B7D81AC6E407E /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 021821BA19E2F349DD4E69EE /* ConfettiView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3B62C0B901D34734DFA33279 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF5EEF20552E85D727792181 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69F41B64E3820E439E4F0714;
+			remoteInfo = StarStableTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		021821BA19E2F349DD4E69EE /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		21F5CD2B18AF32C9FBB69853 /* BackupFileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupFileTests.swift; sourceTree = "<group>"; };
+		30EE545DD92AFCC1AACC034A /* StarStableTracker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StarStableTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F0B9A008469783203905A87 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		57CB73052D07A61845C73F6F /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
+		8D84DBB1C40192E3470CFD44 /* StarStableTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarStableTrackerApp.swift; sourceTree = "<group>"; };
+		917E66A38479E4A3A1848F19 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A4B086089537CFE80BBE0FF7 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
+		AE2568DE121CCA65757E1A05 /* CollectionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionListView.swift; sourceTree = "<group>"; };
+		B03B6C82B23E8C052AAA62E6 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C5B6260464672850CD79D700 /* Backup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backup.swift; sourceTree = "<group>"; };
+		D9B0DBD8F2D01AB029590A59 /* StarStableTrackerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StarStableTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1B4E16FE10AA671A3511452B /* StarStableTracker */ = {
+			isa = PBXGroup;
+			children = (
+				917E66A38479E4A3A1848F19 /* Assets.xcassets */,
+				C5B6260464672850CD79D700 /* Backup.swift */,
+				A4B086089537CFE80BBE0FF7 /* catalog.json */,
+				AE2568DE121CCA65757E1A05 /* CollectionListView.swift */,
+				021821BA19E2F349DD4E69EE /* ConfettiView.swift */,
+				57CB73052D07A61845C73F6F /* ItemListView.swift */,
+				4F0B9A008469783203905A87 /* Models.swift */,
+				8D84DBB1C40192E3470CFD44 /* StarStableTrackerApp.swift */,
+				B03B6C82B23E8C052AAA62E6 /* Theme.swift */,
+			);
+			path = StarStableTracker;
+			sourceTree = "<group>";
+		};
+		697BFDADFE09652BF3E4432D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				30EE545DD92AFCC1AACC034A /* StarStableTracker.app */,
+				D9B0DBD8F2D01AB029590A59 /* StarStableTrackerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6D1B2A9034F4A54A4823C88A /* StarStableTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				21F5CD2B18AF32C9FBB69853 /* BackupFileTests.swift */,
+			);
+			path = StarStableTrackerTests;
+			sourceTree = "<group>";
+		};
+		857AF47DC6474F7A36F96EB3 = {
+			isa = PBXGroup;
+			children = (
+				1B4E16FE10AA671A3511452B /* StarStableTracker */,
+				6D1B2A9034F4A54A4823C88A /* StarStableTrackerTests */,
+				697BFDADFE09652BF3E4432D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3E04346D7A8FA74BE9CBC56B /* StarStableTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABD1C52C27E4B68E6F31A876 /* Build configuration list for PBXNativeTarget "StarStableTrackerTests" */;
+			buildPhases = (
+				1CE3D754614038CC5C411CE5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				79A4F22E174D53C587D9DE32 /* PBXTargetDependency */,
+			);
+			name = StarStableTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = StarStableTrackerTests;
+			productReference = D9B0DBD8F2D01AB029590A59 /* StarStableTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		69F41B64E3820E439E4F0714 /* StarStableTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 710DB0744B1DC6CAF49D177F /* Build configuration list for PBXNativeTarget "StarStableTracker" */;
+			buildPhases = (
+				106D4B2F9E6E0814F563266C /* Sources */,
+				8235A6A494FF9A7BF842D71B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StarStableTracker;
+			packageProductDependencies = (
+			);
+			productName = StarStableTracker;
+			productReference = 30EE545DD92AFCC1AACC034A /* StarStableTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF5EEF20552E85D727792181 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = AAFAFB817FBD50A43A359E29 /* Build configuration list for PBXProject "StarStableTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 857AF47DC6474F7A36F96EB3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 697BFDADFE09652BF3E4432D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69F41B64E3820E439E4F0714 /* StarStableTracker */,
+				3E04346D7A8FA74BE9CBC56B /* StarStableTrackerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8235A6A494FF9A7BF842D71B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4642812FF0CB75A12D5540B /* Assets.xcassets in Resources */,
+				5470E47484E4FFCB91A7F584 /* catalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		106D4B2F9E6E0814F563266C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A55085DF9D667CC8447E2A96 /* Backup.swift in Sources */,
+				A6CB0310594B9176841ADE99 /* CollectionListView.swift in Sources */,
+				CBA40CDF3F1B7D81AC6E407E /* ConfettiView.swift in Sources */,
+				61221842530B99A90E9DF7BF /* ItemListView.swift in Sources */,
+				2FDC24FB00F681A21F0E7F57 /* Models.swift in Sources */,
+				2301B2E8C0071132CB94B33A /* StarStableTrackerApp.swift in Sources */,
+				3F612159EB3AA090AD6EFCBB /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CE3D754614038CC5C411CE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				107B87059DB729CC511E12DA /* BackupFileTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		79A4F22E174D53C587D9DE32 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69F41B64E3820E439E4F0714 /* StarStableTracker */;
+			targetProxy = 3B62C0B901D34734DFA33279 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F367FCE871F223715DBB3F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StarStableTrackerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StarStableTracker.app/StarStableTracker";
+			};
+			name = Debug;
+		};
+		A6CA6F21787DBF5582F1D279 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StarStableTrackerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StarStableTracker.app/StarStableTracker";
+			};
+			name = Release;
+		};
+		A84F11189E8A7F7F90F02509 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Star Stable Tracker";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StarStableTracker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D03A5C090D8B243832FD5D93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Star Stable Tracker";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StarStableTracker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DB05DD401C014EAEDBA9E2DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DCA52D06EC429955BCE534FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		710DB0744B1DC6CAF49D177F /* Build configuration list for PBXNativeTarget "StarStableTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D03A5C090D8B243832FD5D93 /* Debug */,
+				A84F11189E8A7F7F90F02509 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AAFAFB817FBD50A43A359E29 /* Build configuration list for PBXProject "StarStableTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB05DD401C014EAEDBA9E2DC /* Debug */,
+				DCA52D06EC429955BCE534FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ABD1C52C27E4B68E6F31A876 /* Build configuration list for PBXNativeTarget "StarStableTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F367FCE871F223715DBB3F6 /* Debug */,
+				A6CA6F21787DBF5582F1D279 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CF5EEF20552E85D727792181 /* Project object */;
+}
