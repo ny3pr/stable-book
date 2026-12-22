@@ -69,8 +69,10 @@ const count = c => c.all.filter(i => collected.has(i.id)).length;
 async function loadData() {
   const base = await (await fetch("catalog.json")).json();
   let list = base.collections;
+  const bundled = await fetch("ssodb_catalog.json").then(r => r.ok ? r.json() : null).catch(() => null);
+  if (bundled) list = list.concat(bundled.collections);
   const extra = await idbGet("extraCatalog").catch(() => null);
-  if (extra) list = list.concat(extra.collections);
+  if (extra && !bundled) list = list.concat(extra.collections);
   collections = list.map(prep);
 }
 

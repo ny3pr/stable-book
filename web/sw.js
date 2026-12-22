@@ -1,6 +1,6 @@
 // Network-first so updates show up, falling back to the cache when offline.
-const CACHE = "ssb-v1";
-const FILES = ["./", "index.html", "style.css", "app.js", "catalog.json", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
+const CACHE = "ssb-v2";
+const FILES = ["./", "index.html", "style.css", "app.js", "catalog.json", "ssodb_catalog.json", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(

@@ -5,3 +5,4 @@ xcuserdata/
 *.xcuserstate
 
 web/catalog.json
+web/ssodb_catalog.json
