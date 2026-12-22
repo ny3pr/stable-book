@@ -8,11 +8,15 @@ targets:
     type: application
     platform: iOS
     sources: [StarStableTracker]
+    info:
+      path: StarStableTracker/Info.plist
+      properties:
+        UILaunchScreen:
+          UIColorName: LaunchBackground
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.StarStableTracker
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_CFBundleDisplayName: Star Stable Tracker
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SWIFT_VERSION: "5.0"

@@ -12,6 +12,22 @@ struct ItemCollection: Codable, Identifiable, Hashable {
     let id: String
     let title: String
     let items: [CatalogItem]
+    let subcollections: [ItemCollection]?
+    /// Items in this collection plus all of its subcollections; computed once at decode time.
+    let allItems: [CatalogItem]
+
+    var hasSubcollections: Bool { !(subcollections ?? []).isEmpty }
+
+    private enum CodingKeys: String, CodingKey { case id, title, items, subcollections }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        title = try c.decode(String.self, forKey: .title)
+        items = try c.decodeIfPresent([CatalogItem].self, forKey: .items) ?? []
+        subcollections = try c.decodeIfPresent([ItemCollection].self, forKey: .subcollections)
+        allItems = items + (subcollections ?? []).flatMap(\.allItems)
+    }
 
     var groups: [(name: String, items: [CatalogItem])] {
         var order: [String] = []

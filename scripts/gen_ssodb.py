@@ -118,9 +118,32 @@ def build(section, data):
             "group": where,
             "note": "\n".join(l for l in lines if l),
             "_sort": (int(site or 0), int(shop or 0), name.lower()),
+            "_typeid": int(get(row, layout, "type") or 0),
+            "_kind": kind,
         })
     items.sort(key=lambda i: i.pop("_sort"))
     return {"id": "ssodb-" + section, "title": title, "items": items}
+
+
+CLOTHES_PLURALS = {"Helmet": "Helmets"}
+
+
+def strip(items):
+    return [{k: v for k, v in i.items() if not k.startswith("_")} for i in items]
+
+
+def clothes_collection(clothes, accessories):
+    """Clothes becomes a parent whose children are each clothing type plus Accessories."""
+    kinds = {}
+    for item in clothes["items"]:
+        kinds.setdefault((item["_typeid"], item["_kind"]), []).append(item)
+    children = [
+        {"id": "ssodb-clothes-" + re.sub(r"[^a-z0-9]+", "-", kind.lower()),
+         "title": CLOTHES_PLURALS.get(kind, kind), "items": strip(items)}
+        for (_, kind), items in sorted(kinds.items())
+    ]
+    children.append({"id": accessories["id"], "title": accessories["title"], "items": strip(accessories["items"])})
+    return {"id": clothes["id"], "title": clothes["title"], "items": [], "subcollections": children}
 
 
 def main():
@@ -130,11 +153,22 @@ def main():
         os.path.dirname(os.path.abspath(__file__)), "..", "StarStableTracker", "ssodb_catalog.json"))
     args = ap.parse_args()
 
+    built = {section: build(section, fetch(section, args.cache)) for section in SECTIONS}
     collections = []
-    for section in SECTIONS:
-        c = build(section, fetch(section, args.cache))
-        print(f"{c['title']}: {len(c['items'])} items, {len({i['group'] for i in c['items']})} groups", file=sys.stderr)
+    for section, c in built.items():
+        if section == "accessories":
+            continue  # lives inside Clothes
+        if section == "clothes":
+            c = clothes_collection(c, built["accessories"])
+        else:
+            c["items"] = strip(c["items"])
         collections.append(c)
+
+    for c in collections:
+        subs = c.get("subcollections") or [c]
+        print(f"{c['title']}: {sum(len(x['items']) for x in subs)} items"
+              + (" (" + ", ".join(f"{x['title']} {len(x['items'])}" for x in subs) + ")" if "subcollections" in c else ""),
+              file=sys.stderr)
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump({"collections": collections}, f, ensure_ascii=False, separators=(",", ":"))
 

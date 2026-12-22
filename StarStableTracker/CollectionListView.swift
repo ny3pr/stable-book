@@ -10,7 +10,7 @@ struct CollectionListView: View {
 
     var body: some View {
         let ids = Set(collected.map(\.itemID))
-        let all = Catalog.shared.collections.flatMap(\.items)
+        let all = Catalog.shared.collections.flatMap(\.allItems)
         let have = all.filter { ids.contains($0.id) }.count
 
         NavigationStack {
@@ -18,7 +18,7 @@ struct CollectionListView: View {
                 VStack(spacing: 16) {
                     header(have: have, total: all.count)
                     ForEach(Catalog.shared.collections) { collection in
-                        NavigationLink(value: collection) { card(collection, ids: ids) }
+                        NavigationLink(value: collection) { CollectionCard(collection: collection, ids: ids) }
                             .buttonStyle(.plain)
                     }
                 }
@@ -36,7 +36,13 @@ struct CollectionListView: View {
             .alert("Backup", isPresented: Binding(get: { message != nil }, set: { if !$0 { message = nil } })) {
                 Button("OK", role: .cancel) {}
             } message: { Text(message ?? "") }
-            .navigationDestination(for: ItemCollection.self) { ItemListView(collection: $0) }
+            .navigationDestination(for: ItemCollection.self) { collection in
+                if collection.hasSubcollections {
+                    SubcategoryListView(collection: collection)
+                } else {
+                    ItemListView(collection: collection)
+                }
+            }
         }
     }
 
@@ -63,7 +69,7 @@ struct CollectionListView: View {
     private func importBackup(_ result: Result<URL, Error>) {
         do {
             let backup = try BackupFile.read(from: try result.get())
-            let known = Set(Catalog.shared.collections.flatMap(\.items).map(\.id))
+            let known = Set(Catalog.shared.collections.flatMap(\.allItems).map(\.id))
             let existing = Set(collected.map(\.itemID))
             let new = Set(backup.collected).intersection(known).subtracting(existing)
             new.forEach { context.insert(CollectedItem(itemID: $0)) }
@@ -90,30 +96,5 @@ struct CollectionListView: View {
             in: RoundedRectangle(cornerRadius: 24)
         )
         .overlay(RoundedRectangle(cornerRadius: 24).stroke(Theme.saddle.opacity(0.35), lineWidth: 2))
-    }
-
-    private func card(_ collection: ItemCollection, ids: Set<String>) -> some View {
-        let have = collection.items.filter { ids.contains($0.id) }.count
-        let done = have == collection.items.count && have > 0
-        return HStack(spacing: 14) {
-            Text(Theme.emoji(for: collection.id))
-                .font(.system(size: 34))
-                .frame(width: 56, height: 56)
-                .background(Theme.gold.opacity(0.25), in: Circle())
-            VStack(alignment: .leading, spacing: 8) {
-                HStack {
-                    Text(collection.title).font(.headline)
-                    Spacer()
-                    Text(done ? "Complete 🏆" : "\(have)/\(collection.items.count)")
-                        .font(.subheadline.monospacedDigit())
-                        .foregroundStyle(Theme.saddle)
-                }
-                HorseshoeProgress(value: have, total: collection.items.count)
-            }
-            Image(systemName: "chevron.right").foregroundStyle(Theme.saddle.opacity(0.6))
-        }
-        .padding(14)
-        .background(Theme.card, in: RoundedRectangle(cornerRadius: 20))
-        .overlay(RoundedRectangle(cornerRadius: 20).stroke(Theme.saddle.opacity(0.25), lineWidth: 1.5))
     }
 }
