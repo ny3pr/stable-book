@@ -22,6 +22,8 @@ struct SubcategoryListView: View {
         .fontDesign(.rounded)
         .tint(Theme.forest)
         .navigationTitle(collection.title)
+        #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
+        #endif
     }
 }

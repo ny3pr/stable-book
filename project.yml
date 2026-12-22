@@ -22,6 +22,26 @@ targets:
         SWIFT_VERSION: "5.0"
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
+  StarStableTrackerMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: StarStableTracker
+        excludes: [Info.plist]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.StarStableTracker
+        PRODUCT_NAME: Star Stable Tracker
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Star Stable Tracker
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.games
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_USER_SELECTED_FILES: readwrite
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
   StarStableTrackerTests:
     type: bundle.unit-test
     platform: iOS
@@ -33,6 +53,10 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.example.StarStableTrackerTests
 schemes:
+  StarStableTrackerMac:
+    build:
+      targets:
+        StarStableTrackerMac: all
   StarStableTracker:
     build:
       targets:

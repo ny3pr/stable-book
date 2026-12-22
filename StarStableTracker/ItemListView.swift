@@ -60,7 +60,9 @@ struct ItemListView: View {
         }
         .overlay { if isEmpty(ids) { emptyState } }
         .navigationTitle(collection.title)
+        #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
+        #endif
         .searchable(text: $search)
         .themed()
         .overlay { if showConfetti { ConfettiView() } }

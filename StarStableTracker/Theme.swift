@@ -1,11 +1,23 @@
 import SwiftUI
+#if canImport(UIKit)
 import UIKit
+#else
+import AppKit
+#endif
 
 private func dynamic(light: (CGFloat, CGFloat, CGFloat), dark: (CGFloat, CGFloat, CGFloat)) -> Color {
+    #if canImport(UIKit)
     Color(UIColor { traits in
         let c = traits.userInterfaceStyle == .dark ? dark : light
         return UIColor(red: c.0, green: c.1, blue: c.2, alpha: 1)
     })
+    #else
+    Color(NSColor(name: nil) { appearance in
+        let isDark = appearance.bestMatch(from: [.aqua, .darkAqua]) == .darkAqua
+        let c = isDark ? dark : light
+        return NSColor(red: c.0, green: c.1, blue: c.2, alpha: 1)
+    })
+    #endif
 }
 
 enum Theme {

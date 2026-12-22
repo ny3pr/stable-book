@@ -7,20 +7,33 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		00AE44E8E08AF2D62ED6E763 /* SubcategoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296D8D5C2868E0273CB9C9E2 /* SubcategoryListView.swift */; };
 		107B87059DB729CC511E12DA /* BackupFileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21F5CD2B18AF32C9FBB69853 /* BackupFileTests.swift */; };
+		10D16ACFBDC461B01B21F1AB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0B9A008469783203905A87 /* Models.swift */; };
 		2301B2E8C0071132CB94B33A /* StarStableTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D84DBB1C40192E3470CFD44 /* StarStableTrackerApp.swift */; };
 		2A1EE25DFBF47633966EB08A /* SubcategoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296D8D5C2868E0273CB9C9E2 /* SubcategoryListView.swift */; };
 		2FDC24FB00F681A21F0E7F57 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0B9A008469783203905A87 /* Models.swift */; };
+		3CDB288D06411CD488BEC49A /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2986C0EF8B62E7732A3A9DFA /* SplashView.swift */; };
 		3F612159EB3AA090AD6EFCBB /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03B6C82B23E8C052AAA62E6 /* Theme.swift */; };
+		49C3293B2DD656A3FB11F451 /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CB73052D07A61845C73F6F /* ItemListView.swift */; };
 		508531A3FAA72A7529624909 /* CollectionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED62E5DE124C403681EE2B4 /* CollectionCard.swift */; };
 		5470E47484E4FFCB91A7F584 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = A4B086089537CFE80BBE0FF7 /* catalog.json */; };
+		5D48A7935D9FFF148BFB385F /* StarStableTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D84DBB1C40192E3470CFD44 /* StarStableTrackerApp.swift */; };
 		5D4BCE99C27BBA6DCD49904E /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2986C0EF8B62E7732A3A9DFA /* SplashView.swift */; };
+		5D79C5C0739F8101F1985EA4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03B6C82B23E8C052AAA62E6 /* Theme.swift */; };
 		61221842530B99A90E9DF7BF /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CB73052D07A61845C73F6F /* ItemListView.swift */; };
 		7FB81CDB4C21067F5A275F86 /* ssodb_catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 02F774C0676808ED2DC941FE /* ssodb_catalog.json */; };
+		9602DCDDC508F35D54CA2205 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = A4B086089537CFE80BBE0FF7 /* catalog.json */; };
 		A4642812FF0CB75A12D5540B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 917E66A38479E4A3A1848F19 /* Assets.xcassets */; };
+		A50E77FAB9761570E8AB051F /* CollectionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2568DE121CCA65757E1A05 /* CollectionListView.swift */; };
 		A55085DF9D667CC8447E2A96 /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B6260464672850CD79D700 /* Backup.swift */; };
 		A6CB0310594B9176841ADE99 /* CollectionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2568DE121CCA65757E1A05 /* CollectionListView.swift */; };
+		C10405C80121580C876B27CA /* ssodb_catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 02F774C0676808ED2DC941FE /* ssodb_catalog.json */; };
+		C7AB22FB108EEC2DC7F120F7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 917E66A38479E4A3A1848F19 /* Assets.xcassets */; };
+		C8A8D723CF0876C2E3F056DC /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 021821BA19E2F349DD4E69EE /* ConfettiView.swift */; };
 		CBA40CDF3F1B7D81AC6E407E /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 021821BA19E2F349DD4E69EE /* ConfettiView.swift */; };
+		CBD8073DB9B96FC992724C9B /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B6260464672850CD79D700 /* Backup.swift */; };
+		E929AE87096DC7C7791D9F29 /* CollectionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED62E5DE124C403681EE2B4 /* CollectionCard.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,6 +49,7 @@
 /* Begin PBXFileReference section */
 		021821BA19E2F349DD4E69EE /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
 		02F774C0676808ED2DC941FE /* ssodb_catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ssodb_catalog.json; sourceTree = "<group>"; };
+		11B23EB176EFBD2FACB5D1DA /* StarStableTrackerMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarStableTrackerMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1837CF37DC0ADCCEC6CFE350 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		1ED62E5DE124C403681EE2B4 /* CollectionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionCard.swift; sourceTree = "<group>"; };
 		21F5CD2B18AF32C9FBB69853 /* BackupFileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupFileTests.swift; sourceTree = "<group>"; };
@@ -79,6 +93,7 @@
 			isa = PBXGroup;
 			children = (
 				30EE545DD92AFCC1AACC034A /* StarStableTracker.app */,
+				11B23EB176EFBD2FACB5D1DA /* StarStableTrackerMac.app */,
 				D9B0DBD8F2D01AB029590A59 /* StarStableTrackerTests.xctest */,
 			);
 			name = Products;
@@ -104,6 +119,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		2D50CAC597D3B773576D7890 /* StarStableTrackerMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F7E9B8C4A755FE94074041D /* Build configuration list for PBXNativeTarget "StarStableTrackerMac" */;
+			buildPhases = (
+				54873EDD6BF759BAACDA09B4 /* Sources */,
+				55F25EE9469C6667FBA86408 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StarStableTrackerMac;
+			packageProductDependencies = (
+			);
+			productName = StarStableTrackerMac;
+			productReference = 11B23EB176EFBD2FACB5D1DA /* StarStableTrackerMac.app */;
+			productType = "com.apple.product-type.application";
+		};
 		3E04346D7A8FA74BE9CBC56B /* StarStableTrackerTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = ABD1C52C27E4B68E6F31A876 /* Build configuration list for PBXNativeTarget "StarStableTrackerTests" */;
@@ -166,12 +199,23 @@
 			projectRoot = "";
 			targets = (
 				69F41B64E3820E439E4F0714 /* StarStableTracker */,
+				2D50CAC597D3B773576D7890 /* StarStableTrackerMac */,
 				3E04346D7A8FA74BE9CBC56B /* StarStableTrackerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		55F25EE9469C6667FBA86408 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7AB22FB108EEC2DC7F120F7 /* Assets.xcassets in Resources */,
+				9602DCDDC508F35D54CA2205 /* catalog.json in Resources */,
+				C10405C80121580C876B27CA /* ssodb_catalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8235A6A494FF9A7BF842D71B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -210,6 +254,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		54873EDD6BF759BAACDA09B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBD8073DB9B96FC992724C9B /* Backup.swift in Sources */,
+				E929AE87096DC7C7791D9F29 /* CollectionCard.swift in Sources */,
+				A50E77FAB9761570E8AB051F /* CollectionListView.swift in Sources */,
+				C8A8D723CF0876C2E3F056DC /* ConfettiView.swift in Sources */,
+				49C3293B2DD656A3FB11F451 /* ItemListView.swift in Sources */,
+				10D16ACFBDC461B01B21F1AB /* Models.swift in Sources */,
+				3CDB288D06411CD488BEC49A /* SplashView.swift in Sources */,
+				5D48A7935D9FFF148BFB385F /* StarStableTrackerApp.swift in Sources */,
+				00AE44E8E08AF2D62ED6E763 /* SubcategoryListView.swift in Sources */,
+				5D79C5C0739F8101F1985EA4 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -237,6 +298,31 @@
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StarStableTracker.app/StarStableTracker";
 			};
 			name = Debug;
+		};
+		2400EBCBAFAF286815B7A5EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StarStableTracker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Star Stable Tracker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StarStableTracker;
+				PRODUCT_NAME = "Star Stable Tracker";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
 		};
 		A6CA6F21787DBF5582F1D279 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -275,6 +361,31 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
+		};
+		C2D4A5DB6CF016FCE327CD80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StarStableTracker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Star Stable Tracker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StarStableTracker;
+				PRODUCT_NAME = "Star Stable Tracker";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
 		};
 		D03A5C090D8B243832FD5D93 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -353,7 +464,6 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -409,7 +519,6 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
@@ -424,6 +533,15 @@
 			buildConfigurations = (
 				D03A5C090D8B243832FD5D93 /* Debug */,
 				A84F11189E8A7F7F90F02509 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8F7E9B8C4A755FE94074041D /* Build configuration list for PBXNativeTarget "StarStableTrackerMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2D4A5DB6CF016FCE327CD80 /* Debug */,
+				2400EBCBAFAF286815B7A5EE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

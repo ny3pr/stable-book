@@ -29,7 +29,7 @@ struct CollectionListView: View {
             .fontDesign(.rounded)
             .tint(Theme.forest)
             .navigationTitle("Stable Book")
-            .toolbar { ToolbarItem(placement: .topBarTrailing) { menu(ids: ids) } }
+            .toolbar { ToolbarItem(placement: .primaryAction) { menu(ids: ids) } }
             .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { result in
                 importBackup(result)
             }

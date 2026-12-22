@@ -40,3 +40,16 @@ Rebuild the Xcode project afterwards with `xcodegen generate`.
 Catalogue data is derived from the [Star Stable Wiki](https://starstable.fandom.com), licensed under
 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). This is an unofficial fan project and is not
 affiliated with Star Stable Entertainment.
+
+## Running on a Mac
+
+A native macOS target (`StarStableTrackerMac`) shares the same SwiftUI code. Build and install it with:
+
+```sh
+xcodegen generate
+xcodebuild build -project StarStableTracker.xcodeproj -scheme StarStableTrackerMac -configuration Release \
+  -destination 'platform=macOS' CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual CONFIGURATION_BUILD_DIR=/tmp/macbuild
+cp -R "/tmp/macbuild/Star Stable Tracker.app" /Applications/
+```
+
+Progress is stored separately from the iPhone app; use Export/Import to move it between devices.
