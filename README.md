@@ -31,8 +31,9 @@ swift scripts/make_icon.swift StarStableTracker/Assets.xcassets/AppIcon.appicons
 
 `python3 scripts/gen_ssodb.py` builds `StarStableTracker/ssodb_catalog.json` (about 9,800 items) from the
 [Star Stable Database](https://ssodb.bplaced.net), a private fan site. Its author permits use in personal
-projects, but the data is not open-licensed. The file is gitignored: don't commit or publish it, and don't ship it
-in a build other people install without her permission. The app works without it (it just shows fewer collections).
+projects, but the data is not open-licensed. The generated file is committed to this **private** repo for personal
+use only: keep the repo private, and don't publish it (for example on a public GitHub Pages site) or ship it in a
+build other people install without her permission. The app works without it (it just shows fewer collections).
 Rebuild the Xcode project afterwards with `xcodegen generate`.
 
 ## Attribution
