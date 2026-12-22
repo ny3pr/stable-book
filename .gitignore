@@ -3,3 +3,6 @@ build/
 DerivedData/
 xcuserdata/
 *.xcuserstate
+
+# Personal-use data from the Star Stable Database (see scripts/gen_ssodb.py). Do not commit.
+StarStableTracker/ssodb_catalog.json

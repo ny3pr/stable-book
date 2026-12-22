@@ -13,6 +13,7 @@
 		3F612159EB3AA090AD6EFCBB /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03B6C82B23E8C052AAA62E6 /* Theme.swift */; };
 		5470E47484E4FFCB91A7F584 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = A4B086089537CFE80BBE0FF7 /* catalog.json */; };
 		61221842530B99A90E9DF7BF /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CB73052D07A61845C73F6F /* ItemListView.swift */; };
+		7FB81CDB4C21067F5A275F86 /* ssodb_catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 02F774C0676808ED2DC941FE /* ssodb_catalog.json */; };
 		A4642812FF0CB75A12D5540B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 917E66A38479E4A3A1848F19 /* Assets.xcassets */; };
 		A55085DF9D667CC8447E2A96 /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B6260464672850CD79D700 /* Backup.swift */; };
 		A6CB0310594B9176841ADE99 /* CollectionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2568DE121CCA65757E1A05 /* CollectionListView.swift */; };
@@ -31,6 +32,7 @@
 
 /* Begin PBXFileReference section */
 		021821BA19E2F349DD4E69EE /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		02F774C0676808ED2DC941FE /* ssodb_catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ssodb_catalog.json; sourceTree = "<group>"; };
 		21F5CD2B18AF32C9FBB69853 /* BackupFileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupFileTests.swift; sourceTree = "<group>"; };
 		30EE545DD92AFCC1AACC034A /* StarStableTracker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StarStableTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4F0B9A008469783203905A87 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
@@ -55,6 +57,7 @@
 				021821BA19E2F349DD4E69EE /* ConfettiView.swift */,
 				57CB73052D07A61845C73F6F /* ItemListView.swift */,
 				4F0B9A008469783203905A87 /* Models.swift */,
+				02F774C0676808ED2DC941FE /* ssodb_catalog.json */,
 				8D84DBB1C40192E3470CFD44 /* StarStableTrackerApp.swift */,
 				B03B6C82B23E8C052AAA62E6 /* Theme.swift */,
 			);
@@ -164,6 +167,7 @@
 			files = (
 				A4642812FF0CB75A12D5540B /* Assets.xcassets in Resources */,
 				5470E47484E4FFCB91A7F584 /* catalog.json in Resources */,
+				7FB81CDB4C21067F5A275F86 /* ssodb_catalog.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

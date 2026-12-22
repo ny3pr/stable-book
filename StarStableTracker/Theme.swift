@@ -23,6 +23,12 @@ enum Theme {
         case "miniature_donkeys": "🫏"
         case "toy_postcards": "📮"
         case "horse-breeds": "🐴"
+        case "ssodb-equipment": "🏇"
+        case "ssodb-clothes": "👚"
+        case "ssodb-accessories": "🕶️"
+        case "ssodb-pets": "🐾"
+        case "ssodb-bags": "🎒"
+        case "ssodb-decorations": "🎀"
         default: "🐎"
         }
     }

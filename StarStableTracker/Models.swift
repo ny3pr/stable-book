@@ -31,11 +31,15 @@ struct Catalog: Codable {
     let collections: [ItemCollection]
 
     static let shared: Catalog = {
-        guard let url = Bundle.main.url(forResource: "catalog", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let catalog = try? JSONDecoder().decode(Catalog.self, from: data)
-        else { return Catalog(collections: []) }
-        return catalog
+        // ssodb_catalog.json is an optional, personal-use extra (see scripts/gen_ssodb.py).
+        let collections = ["catalog", "ssodb_catalog"].flatMap { name -> [ItemCollection] in
+            guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+                  let data = try? Data(contentsOf: url),
+                  let catalog = try? JSONDecoder().decode(Catalog.self, from: data)
+            else { return [] }
+            return catalog.collections
+        }
+        return Catalog(collections: collections)
     }()
 }
 

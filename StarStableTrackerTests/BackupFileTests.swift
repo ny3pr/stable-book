@@ -32,8 +32,9 @@ final class BackupFileTests: XCTestCase {
 
     func testCatalogHasUniqueIDsAndNotes() {
         let items = Catalog.shared.collections.flatMap(\.items)
-        XCTAssertEqual(items.count, 641)
         XCTAssertEqual(Set(items.map(\.id)).count, items.count)
         XCTAssertTrue(items.allSatisfy { !$0.note.isEmpty })
+        // The personal-use ssodb catalogue is optional, so only the wiki data has a fixed size.
+        XCTAssertEqual(items.filter { !$0.id.hasPrefix("ssodb-") }.count, 641)
     }
 }
