@@ -47,7 +47,7 @@ struct Catalog: Codable {
     let collections: [ItemCollection]
 
     static let shared: Catalog = {
-        // ssodb_catalog.json is an optional, personal-use extra (see scripts/gen_ssodb.py).
+        // ssodb_catalog.json is an optional extra (see scripts/gen_ssodb.py).
         let collections = ["catalog", "ssodb_catalog"].flatMap { name -> [ItemCollection] in
             guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
                   let data = try? Data(contentsOf: url),

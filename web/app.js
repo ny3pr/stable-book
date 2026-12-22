@@ -1,0 +1,305 @@
+"use strict";
+
+const LS_COLLECTED = "ssb.collected";
+const LS_THEME = "ssb.theme";
+const DB_NAME = "ssb", DB_STORE = "kv";
+
+const EMOJI = {
+  fallen_stars: "⭐️", spiders: "🕷️", miniature_donkeys: "🫏", toy_postcards: "📮", "horse-breeds": "🐴",
+  "ssodb-equipment": "🏇", "ssodb-clothes": "👚", "ssodb-clothes-helmet": "⛑️", "ssodb-clothes-tops": "👕",
+  "ssodb-clothes-gloves": "🧤", "ssodb-clothes-pants": "👖", "ssodb-clothes-shoes": "👢",
+  "ssodb-accessories": "🕶️", "ssodb-pets": "🐶", "ssodb-bags": "🎒", "ssodb-decorations": "🏡",
+};
+const emoji = id => EMOJI[id] || "🐎";
+
+const $app = document.getElementById("app");
+const $file = document.getElementById("file");
+
+let collections = [];
+let collected = new Set(JSON.parse(localStorage.getItem(LS_COLLECTED) || "[]"));
+let ui = { filter: "all", search: "" };
+
+// ---------- storage ----------
+function saveCollected() { localStorage.setItem(LS_COLLECTED, JSON.stringify([...collected])); }
+
+function idb() {
+  return new Promise((res, rej) => {
+    const r = indexedDB.open(DB_NAME, 1);
+    r.onupgradeneeded = () => r.result.createObjectStore(DB_STORE);
+    r.onsuccess = () => res(r.result);
+    r.onerror = () => rej(r.error);
+  });
+}
+async function idbGet(key) {
+  const db = await idb();
+  return new Promise((res, rej) => {
+    const q = db.transaction(DB_STORE).objectStore(DB_STORE).get(key);
+    q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error);
+  });
+}
+async function idbSet(key, value) {
+  const db = await idb();
+  return new Promise((res, rej) => {
+    const tx = db.transaction(DB_STORE, "readwrite");
+    value === undefined ? tx.objectStore(DB_STORE).delete(key) : tx.objectStore(DB_STORE).put(value, key);
+    tx.oncomplete = res; tx.onerror = () => rej(tx.error);
+  });
+}
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+
+// ---------- data ----------
+function prep(c) {
+  c.subs = c.subcollections || [];
+  c.subs.forEach(prep);
+  c.items = c.items || [];
+  c.all = c.items.concat(...c.subs.map(s => s.all));
+  return c;
+}
+function findCollection(path) {
+  let list = collections, found = null;
+  for (const id of path) {
+    found = list.find(c => c.id === id);
+    if (!found) return null;
+    list = found.subs;
+  }
+  return found;
+}
+const count = c => c.all.filter(i => collected.has(i.id)).length;
+
+async function loadData() {
+  const base = await (await fetch("catalog.json")).json();
+  let list = base.collections;
+  const extra = await idbGet("extraCatalog").catch(() => null);
+  if (extra) list = list.concat(extra.collections);
+  collections = list.map(prep);
+}
+
+// ---------- helpers ----------
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") e.className = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v === true) e.setAttribute(k, "");
+    else if (v !== false && v != null) e.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null) e.append(k);
+  return e;
+}
+const bar = (v, t) => el("div", { class: "bar-track", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": t, "aria-valuenow": v },
+  el("div", { class: "bar-fill", style: `width:${t ? (100 * v / t) : 0}%` }));
+
+function toast(msg) {
+  const t = el("div", { class: "toast", role: "status" }, msg);
+  document.body.append(t);
+  setTimeout(() => t.remove(), 4000);
+}
+function confetti() {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const bits = ["⭐️", "🐴", "🏆", "✨", "🌟"];
+  for (let i = 0; i < 40; i++) {
+    const c = el("div", { class: "confetti", style: `left:${Math.random() * 100}vw;animation-duration:${2 + Math.random() * 2}s;animation-delay:${Math.random()}s` }, bits[i % bits.length]);
+    document.body.append(c);
+    setTimeout(() => c.remove(), 5500);
+  }
+}
+function applyTheme() {
+  const t = localStorage.getItem(LS_THEME) || "system";
+  if (t === "system") document.documentElement.removeAttribute("data-theme");
+  else document.documentElement.dataset.theme = t;
+}
+
+// ---------- views ----------
+function card(c, path) {
+  const have = count(c), total = c.all.length, done = total > 0 && have === total;
+  return el("a", { class: "card", href: "#/" + path.join("/") },
+    el("div", { class: "emoji", "aria-hidden": "true" }, emoji(c.id)),
+    el("div", { class: "body" },
+      el("div", { class: "top" }, el("span", {}, c.title), el("span", {}, done ? "Complete 🏆" : `${have}/${total}`)),
+      bar(have, total)),
+    el("span", { class: "chev", "aria-hidden": "true" }, "›"));
+}
+
+function homeView() {
+  const total = collections.reduce((n, c) => n + c.all.length, 0);
+  const have = collections.reduce((n, c) => n + count(c), 0);
+  return el("main", {},
+    el("header", { class: "bar" }, el("h1", {}, "Stable Book"),
+      el("button", { class: "icon-btn", "aria-label": "Settings", onclick: openMenu }, "⚙️")),
+    el("section", { class: "hero" },
+      el("div", { class: "horse", "aria-hidden": "true" }, "🐎"),
+      el("h2", {}, `${have.toLocaleString()} of ${total.toLocaleString()} found`),
+      bar(have, total),
+      el("p", {}, have === total && total ? "Every item found! 🏆" : "Keep riding around Jorvik!")),
+    collections.map(c => card(c, [c.id])),
+    el("p", { class: "foot" }, "Catalogue data from the ",
+      el("a", { href: "https://starstable.fandom.com" }, "Star Stable Wiki"), ". Unofficial fan project."));
+}
+
+function subView(c, path) {
+  return el("main", {},
+    el("header", { class: "bar sub" },
+      el("a", { class: "icon-btn", href: "#/" + path.slice(0, -1).join("/"), "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
+      el("h1", {}, c.title), el("span", { style: "width:44px" })),
+    c.subs.map(s => card(s, [...path, s.id])));
+}
+
+function matches(item, owned) {
+  if (ui.filter === "missing" && owned) return false;
+  if (ui.filter === "have" && !owned) return false;
+  const q = ui.search.trim().toLowerCase();
+  return !q || (item.name + " " + item.group + " " + item.note).toLowerCase().includes(q);
+}
+
+function listView(c, path) {
+  const wasComplete = () => c.items.length > 0 && count(c) === c.items.length;
+  const body = el("div", {});
+  const summary = el("div", { class: "summary" });
+  const progress = el("div", {});
+  const segs = el("div", { class: "seg", role: "group", "aria-label": "Filter" });
+  const search = el("input", { type: "search", placeholder: "Search", "aria-label": "Search", value: ui.search });
+
+  const groups = [];
+  for (const it of c.items) {
+    let g = groups.find(x => x.name === it.group);
+    if (!g) groups.push(g = { name: it.group, items: [] });
+    g.items.push(it);
+  }
+
+  function refreshTop() {
+    const have = count(c);
+    summary.textContent = `${have} of ${c.items.length} collected`;
+    progress.replaceChildren(bar(have, c.items.length));
+    segs.replaceChildren(...[["all", "All"], ["missing", "Missing"], ["have", "Have"]].map(([k, label]) =>
+      el("button", { "aria-pressed": String(ui.filter === k), onclick: () => { ui.filter = k; refreshTop(); renderRows(); } }, label)));
+  }
+
+  function renderRows() {
+    body.replaceChildren();
+    let any = false;
+    for (const g of groups) {
+      const rows = g.items.filter(i => matches(i, collected.has(i.id)));
+      if (!rows.length) continue;
+      any = true;
+      const have = g.items.filter(i => collected.has(i.id)).length;
+      body.append(el("h3", { class: "group" }, `${g.name} · ${have}/${g.items.length}`));
+      const wrap = el("div", {});
+      for (const it of rows) wrap.append(rowEl(it));
+      body.append(wrap);
+    }
+    if (!any) {
+      const [title, text] = ui.search ? ["No results", `Nothing matches “${ui.search}”.`]
+        : ui.filter === "missing" ? ["All collected! 🏆", "Nothing left to find here."]
+        : ["Nothing collected yet", "Tap an item in All to mark it as collected."];
+      body.append(el("div", { class: "empty" }, el("b", {}, title), text));
+    }
+  }
+
+  function rowEl(it) {
+    const owned = collected.has(it.id);
+    return el("button", {
+      class: "row", "aria-pressed": String(owned),
+      onclick: event => {
+        const before = wasComplete();
+        collected.has(it.id) ? collected.delete(it.id) : collected.add(it.id);
+        saveCollected();
+        refreshTop();
+        if (ui.filter === "all" && !ui.search) {
+          // update in place so scroll position and focus are preserved
+          const b = event.currentTarget, on = collected.has(it.id);
+          b.setAttribute("aria-pressed", String(on));
+          b.querySelector(".mark").textContent = on ? "★" : "○";
+        } else renderRows();
+        if (!before && wasComplete()) { confetti(); toast(`🏆 ${c.title} complete!`); }
+      },
+    }, el("span", { class: "mark", "aria-hidden": "true" }, owned ? "★" : "○"),
+      el("span", {}, it.name, it.note ? el("small", {}, it.note) : null));
+  }
+
+  search.addEventListener("input", () => { ui.search = search.value; renderRows(); });
+  refreshTop(); renderRows();
+  return el("main", {},
+    el("header", { class: "bar sub" },
+      el("a", { class: "icon-btn", href: "#/" + path.slice(0, -1).join("/"), "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
+      el("h1", {}, c.title), el("span", { style: "width:44px" })),
+    el("div", { class: "controls" }, summary, progress, segs, search),
+    body);
+}
+
+// ---------- menu / backup ----------
+function closeMenu() { document.querySelector(".menu")?.remove(); }
+function openMenu() {
+  const theme = localStorage.getItem(LS_THEME) || "system";
+  const themeBtn = (k, l) => el("button", { class: "btn", "aria-pressed": String(theme === k), onclick: () => { localStorage.setItem(LS_THEME, k); applyTheme(); closeMenu(); } }, (theme === k ? "✓ " : "") + l);
+  const sheet = el("div", { class: "sheet", role: "dialog", "aria-label": "Settings" },
+    el("h4", {}, "Appearance"), themeBtn("system", "System"), themeBtn("light", "Light"), themeBtn("dark", "Dark"),
+    el("h4", {}, "Progress"),
+    el("button", { class: "btn", onclick: exportBackup }, "Export progress"),
+    el("button", { class: "btn", onclick: () => pick("backup") }, "Import progress"),
+    el("h4", {}, "Extra catalogue (this browser only)"),
+    el("button", { class: "btn", onclick: () => pick("catalog") }, "Load extra catalogue file…"),
+    el("button", { class: "btn", onclick: removeExtra }, "Remove extra catalogue"),
+    el("button", { class: "btn", onclick: closeMenu }, "Close"));
+  const m = el("div", { class: "menu", onclick: e => { if (e.target === m) closeMenu(); } }, sheet);
+  document.body.append(m);
+}
+
+// Same file format as the iOS/macOS apps, so progress can move between them.
+function exportBackup() {
+  const data = { version: 1, exportedAt: new Date().toISOString(), collected: [...collected].sort() };
+  const a = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" })), download: `StarStableTracker-${data.exportedAt.slice(0, 10)}.json` });
+  document.body.append(a); a.click(); a.remove();
+  closeMenu();
+}
+let pickMode = null;
+function pick(mode) { pickMode = mode; $file.value = ""; $file.click(); }
+$file.addEventListener("change", async () => {
+  const f = $file.files[0]; if (!f) return;
+  closeMenu();
+  try {
+    const json = JSON.parse(await f.text());
+    if (pickMode === "backup") {
+      if (!Array.isArray(json.collected)) throw new Error("That file isn't a Star Stable Tracker backup.");
+      if (json.version > 1) throw new Error("That backup was made by a newer version of the app.");
+      const known = new Set(collections.flatMap(c => c.all.map(i => i.id)));
+      const before = collected.size;
+      json.collected.filter(id => known.has(id)).forEach(id => collected.add(id));
+      saveCollected();
+      toast(`Imported ${collected.size - before} new items`);
+    } else {
+      if (!Array.isArray(json.collections)) throw new Error("That isn't a catalogue file.");
+      await idbSet("extraCatalog", json);
+      await loadData();
+      toast("Extra catalogue loaded");
+    }
+    route();
+  } catch (e) { alert(e.message || "Couldn't read that file."); }
+});
+async function removeExtra() {
+  closeMenu();
+  await idbSet("extraCatalog", undefined);
+  await loadData(); route();
+}
+
+// ---------- routing ----------
+function route() {
+  const path = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+  const c = path.length ? findCollection(path) : null;
+  let view;
+  if (!path.length || !c) view = homeView();
+  else if (c.subs.length) view = subView(c, path);
+  else view = listView(c, path);
+  $app.replaceChildren(view);
+  document.title = c ? `${c.title} · Stable Book` : "Stable Book";
+  scrollTo(0, 0);
+}
+addEventListener("hashchange", () => { ui = { filter: "all", search: "" }; route(); });
+
+(async function init() {
+  applyTheme();
+  try { await loadData(); } catch { $app.textContent = "Couldn't load the catalogue."; }
+  route();
+  setTimeout(() => document.getElementById("splash").classList.add("hide"), 2200);
+  setTimeout(() => document.getElementById("splash").remove(), 2800);
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+})();

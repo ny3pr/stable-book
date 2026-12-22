@@ -1,9 +1,5 @@
 """Builds StarStableTracker/ssodb_catalog.json from the Star Stable Database (ssodb.bplaced.net).
 
-PERSONAL USE ONLY. That site is a private fan project; its author has allowed use in personal
-projects, but the data is NOT open-licensed. The generated file is gitignored on purpose: do not
-commit it, publish it, or ship it in a build other people install without the author's permission.
-
 Usage:
     python3 scripts/gen_ssodb.py [--cache DIR] [output.json]
 
@@ -12,7 +8,7 @@ With --cache, raw downloads are stored in / reused from DIR so the site is only 
 import argparse, html, json, os, re, sys, time, urllib.request
 
 BASE = "https://ssodb.bplaced.net/db/en"
-UA = "StarStableTrackerPersonal/1.0 (personal use)"
+UA = "StarStableTracker/1.0"
 TOKENS = ["Shillings", "Spring Tokens", "Summer Tokens", "Autumn Tokens", "Winter Tokens", "Light"]
 COLORS = ["black", "gray", "white", "brown", "red", "orange", "yellow/gold", "green",
           "turquoise", "blue", "purple/violet", "pink/rose"]
