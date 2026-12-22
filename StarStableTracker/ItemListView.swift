@@ -24,10 +24,19 @@ struct ItemListView: View {
         let ids = Set(collected.map(\.itemID))
         List {
             Section {
-                Picker("Filter", selection: $filter) {
-                    ForEach(Filter.allCases) { Text($0.rawValue).tag($0) }
+                VStack(spacing: 10) {
+                    HStack {
+                        Text("\(haveCount) of \(collection.items.count) collected")
+                            .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                            .foregroundStyle(Theme.saddle)
+                        Spacer()
+                    }
+                    HorseshoeProgress(value: haveCount, total: collection.items.count)
+                    Picker("Filter", selection: $filter) {
+                        ForEach(Filter.allCases) { Text($0.rawValue).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
                 }
-                .pickerStyle(.segmented)
                 .listRowBackground(Color.clear)
             }
             .listRowSeparator(.hidden)
@@ -41,7 +50,7 @@ struct ItemListView: View {
                         }
                     } header: {
                         let have = group.items.filter { ids.contains($0.id) }.count
-                        Text("🌿 \(group.name) · \(have)/\(group.items.count)")
+                        Text("\(group.name) · \(have)/\(group.items.count)")
                             .font(.system(.subheadline, design: .rounded, weight: .bold))
                             .foregroundStyle(Theme.forest)
                             .textCase(nil)
@@ -49,6 +58,7 @@ struct ItemListView: View {
                 }
             }
         }
+        .overlay { if isEmpty(ids) { emptyState } }
         .navigationTitle(collection.title)
         .navigationBarTitleDisplayMode(.inline)
         .searchable(text: $search)
@@ -76,6 +86,22 @@ struct ItemListView: View {
         }
     }
 
+    private func isEmpty(_ ids: Set<String>) -> Bool {
+        !collection.items.contains { matches($0, owned: ids.contains($0.id)) }
+    }
+
+    @ViewBuilder private var emptyState: some View {
+        if !search.isEmpty {
+            ContentUnavailableView.search(text: search)
+        } else if filter == .missing {
+            ContentUnavailableView("All collected! 🏆", systemImage: "star.circle.fill",
+                                   description: Text("Nothing left to find here."))
+        } else {
+            ContentUnavailableView("Nothing collected yet", systemImage: "circle.dashed",
+                                   description: Text("Tap an item in All to mark it as collected."))
+        }
+    }
+
     private func matches(_ item: CatalogItem, owned: Bool) -> Bool {
         switch filter {
         case .all: break
@@ -100,6 +126,8 @@ struct ItemListView: View {
                         Text(item.note).font(.caption).foregroundStyle(Theme.saddle)
                     }
                 }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .contentShape(Rectangle())
             }
         }
         .buttonStyle(.plain)
