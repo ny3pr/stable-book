@@ -193,7 +193,7 @@ function passportView(h) {
   const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breed = breed.value; save(); } },
     (BREEDS.includes(cur) ? BREEDS : [cur, ...BREEDS]).map(b => el("option", { value: b, selected: b === cur }, b)));
   h.disciplines ||= []; h.stats ||= {}; h.ribbons ||= []; h.gallery ||= [];
-  const coatNames = () => (collections.find(c => c.id === "ssodb-horses-breeds")?.all || []).filter(i => i.group === h.breed);
+  const coatNames = () => (collections.find(c => c.id === "ssodb-horses")?.subs.find(c => c.id === "ssodb-horses-breeds")?.all || []).filter(i => i.group === h.breed);
   const fillCoat = () => {
     const opts = coatNames();
     const missing = h.coat && !opts.some(o => o.id === h.coat);
