@@ -199,8 +199,8 @@ function passportView(h) {
     const opts = coatNames();
     const missing = h.coat && !opts.some(o => o.id === h.coat);
     coat.replaceChildren(el("option", { value: "" }, "Choose coat…"),
-      missing ? el("option", { value: h.coat, selected: true }, "Other (no longer listed)") : null,
-      opts.map(o => el("option", { value: o.id, selected: o.id === h.coat }, o.name)));
+      ...(missing ? [el("option", { value: h.coat, selected: true }, "Other (no longer listed)")] : []),
+      ...opts.map(o => el("option", { value: o.id, selected: o.id === h.coat }, o.name)));
     coatField.hidden = !opts.length && !missing;
   };
   const coat = el("select", { "aria-label": "Coat", onchange: () => { h.coat = coat.value; save(); } });
