@@ -105,3 +105,30 @@ h3.group { margin: 18px 4px 6px; color: var(--forest); font-size: .95rem; }
   #splash *, .confetti { animation-duration: 1ms !important; animation-delay: 0s !important; }
 }
 :focus-visible { outline: 3px solid var(--forest); outline-offset: 2px; }
+
+.muted { color: var(--saddle); }
+.thumb { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--gold); }
+.thumb.ph { display: grid; place-items: center; background: var(--cream); font-size: 1.6rem; }
+.addhorse { margin: 8px 0 12px; }
+select, .pp-name, .pp-nick {
+  width: 100%; min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font: inherit;
+}
+.passport { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 16px; text-align: center; }
+.passport .photo {
+  width: 200px; height: 200px; max-width: 100%; border-radius: 16px; border: 3px solid var(--gold); background: var(--cream);
+  overflow: hidden; padding: 0; cursor: pointer; display: grid; place-items: center; margin: 0 auto 8px; font-size: 3rem; color: var(--saddle);
+}
+.passport .photo img { width: 100%; height: 100%; object-fit: cover; }
+.passport .photo small { display: block; font-size: .9rem; }
+.passport .link { background: none; border: 0; color: var(--saddle); text-decoration: underline; cursor: pointer; min-height: 44px; }
+.pp-name { text-align: center; font-size: 1.6rem; font-weight: 800; border-color: transparent; background: transparent; margin-top: 8px; }
+.nickwrap { display: flex; align-items: center; justify-content: center; gap: 2px; font-size: 1.2rem; color: var(--saddle); }
+.pp-nick { width: auto; max-width: 70%; text-align: center; font-style: italic; border-color: transparent; background: transparent; color: var(--saddle); }
+.pp-name:hover, .pp-nick:hover, .pp-name:focus, .pp-nick:focus { border-color: var(--line); background: var(--cream); }
+.field { display: block; text-align: left; margin-top: 18px; }
+.field span { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--saddle); margin-bottom: 4px; }
+.passport .danger { margin-top: 20px; min-height: 44px; padding: 8px 16px; border-radius: 12px; border: 1px solid #b3261e; color: #b3261e; background: transparent; cursor: pointer; }
+.pp-nick { field-sizing: content; min-width: 6ch; }
+.card .body small { display: block; }
+.pp-nick { padding-inline: 2px; }

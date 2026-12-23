@@ -17,6 +17,7 @@ const $file = document.getElementById("file");
 
 let collections = [];
 let collected = new Set(JSON.parse(localStorage.getItem(LS_COLLECTED) || "[]"));
+let horses = [];
 let ui = { filter: "all", search: "" };
 
 // ---------- storage ----------
@@ -76,6 +77,18 @@ async function loadData() {
   collections = list.map(prep);
 }
 
+async function loadHorses() { horses = (await idbGet("horses").catch(() => null)) || []; }
+const saveHorses = () => idbSet("horses", horses).catch(() => toast("Couldn't save — storage may be full"));
+const breeds = () => (collections.find(c => c.id === "horse-breeds")?.all || []).slice().sort((a, b) => a.name.localeCompare(b.name));
+
+async function resizePhoto(file, max = 720) {
+  const bmp = await createImageBitmap(file);
+  const k = Math.min(1, max / Math.max(bmp.width, bmp.height));
+  const cv = el("canvas", { width: Math.round(bmp.width * k), height: Math.round(bmp.height * k) });
+  cv.getContext("2d").drawImage(bmp, 0, 0, cv.width, cv.height);
+  return cv.toDataURL("image/jpeg", 0.85);
+}
+
 // ---------- helpers ----------
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
@@ -122,6 +135,72 @@ function card(c, path) {
     el("span", { class: "chev", "aria-hidden": "true" }, "›"));
 }
 
+function horsesCard() {
+  return el("a", { class: "card", href: "#/horses" },
+    el("div", { class: "emoji", "aria-hidden": "true" }, "🐴"),
+    el("div", { class: "body" }, el("div", { class: "top" }, el("span", {}, "My Horses"), el("span", {}, String(horses.length))),
+      el("small", { class: "muted" }, "Passports for the horses you own")),
+    el("span", { class: "chev", "aria-hidden": "true" }, "›"));
+}
+
+function thumb(h, cls = "") {
+  return h.photo ? el("img", { class: "thumb " + cls, src: h.photo, alt: "" }) : el("div", { class: "thumb ph " + cls, "aria-hidden": "true" }, "🐴");
+}
+
+function horsesView() {
+  const sel = el("select", { "aria-label": "Add a horse by breed", onchange: () => {
+    if (!sel.value) return;
+    const h = { id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), breedId: sel.value, name: "", nickname: "", photo: null, added: Date.now() };
+    horses.push(h); saveHorses(); location.hash = "#/horses/" + h.id;
+  } }, el("option", { value: "" }, "＋ Add a horse — choose breed…"), breeds().map(b => el("option", { value: b.id }, b.name)));
+  return el("main", {},
+    el("header", { class: "bar sub" },
+      el("a", { class: "icon-btn", href: "#/", "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
+      el("h1", {}, "My Horses"), el("span", { style: "width:44px" })),
+    el("div", { class: "addhorse" }, sel),
+    horses.length ? horses.map(h => {
+      const b = breeds().find(x => x.id === h.breedId);
+      return el("a", { class: "card", href: "#/horses/" + h.id },
+        thumb(h),
+        el("div", { class: "body" }, el("div", { class: "top" }, el("span", {}, h.name || "Unnamed horse")),
+          h.nickname ? el("small", { class: "muted" }, `\u2018${h.nickname}\u2019`) : null,
+          el("small", { class: "muted" }, b ? b.name : "")),
+        el("span", { class: "chev", "aria-hidden": "true" }, "›"));
+    }) : el("div", { class: "empty" }, el("b", {}, "No horses yet"), "Pick a breed above to add your first horse."));
+}
+
+function passportView(h) {
+  const save = () => saveHorses();
+  const file = el("input", { type: "file", accept: "image/*", hidden: true, onchange: async () => {
+    const f = file.files[0]; if (!f) return;
+    try { h.photo = await resizePhoto(f); save(); route(); } catch { alert("Couldn't read that image."); }
+  } });
+  const name = el("input", { class: "pp-name", value: h.name, placeholder: "Barn name", "aria-label": "Barn name", autocomplete: "off",
+    oninput: () => { h.name = name.value; save(); } });
+  const nick = el("input", { class: "pp-nick", value: h.nickname, placeholder: "nickname", "aria-label": "Nickname", autocomplete: "off", size: Math.max(8, h.nickname.length + 1),
+    oninput: () => { h.nickname = nick.value; nick.size = Math.max(8, nick.value.length + 1); save(); } });
+  const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breedId = breed.value; save(); } },
+    breeds().map(b => el("option", { value: b.id, selected: b.id === h.breedId }, b.name)));
+  const b = breeds().find(x => x.id === h.breedId);
+  return el("main", {},
+    el("header", { class: "bar sub" },
+      el("a", { class: "icon-btn", href: "#/horses", "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
+      el("h1", {}, "Passport"), el("span", { style: "width:44px" })),
+    el("section", { class: "passport" },
+      el("button", { class: "photo", "aria-label": h.photo ? "Change photo" : "Add photo", onclick: () => file.click() },
+        h.photo ? el("img", { src: h.photo, alt: "Photo of " + (h.name || "your horse") }) : el("span", {}, "📷", el("small", {}, "Add photo"))),
+      file,
+      h.photo ? el("button", { class: "link", onclick: () => { h.photo = null; save(); route(); } }, "Remove photo") : null,
+      name,
+      el("div", { class: "nickwrap" }, el("span", { "aria-hidden": "true" }, "\u2018"), nick, el("span", { "aria-hidden": "true" }, "\u2019")),
+      el("label", { class: "field" }, el("span", {}, "Breed"), breed),
+      b && b.note ? el("p", { class: "muted" }, b.note) : null,
+      el("button", { class: "danger", onclick: () => {
+        if (!confirm(`Remove ${h.name || "this horse"}? This can't be undone.`)) return;
+        horses = horses.filter(x => x !== h); save(); location.hash = "#/horses";
+      } }, "Remove horse")));
+}
+
 function homeView() {
   const total = collections.reduce((n, c) => n + c.all.length, 0);
   const have = collections.reduce((n, c) => n + count(c), 0);
@@ -133,6 +212,7 @@ function homeView() {
       el("h2", {}, `${have.toLocaleString()} of ${total.toLocaleString()} found`),
       bar(have, total),
       el("p", {}, have === total && total ? "Every item found! 🏆" : "Keep riding around Jorvik!")),
+    horsesCard(),
     collections.map(c => card(c, [c.id])),
     el("p", { class: "foot" }, "Catalogue data from the ",
       el("a", { href: "https://starstable.fandom.com" }, "Star Stable Wiki"), ". Unofficial fan project."));
@@ -248,7 +328,7 @@ function openMenu() {
 
 // Same file format as the iOS/macOS apps, so progress can move between them.
 function exportBackup() {
-  const data = { version: 1, exportedAt: new Date().toISOString(), collected: [...collected].sort() };
+  const data = { version: 1, exportedAt: new Date().toISOString(), collected: [...collected].sort(), horses };
   const a = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" })), download: `StarStableTracker-${data.exportedAt.slice(0, 10)}.json` });
   document.body.append(a); a.click(); a.remove();
   closeMenu();
@@ -267,7 +347,10 @@ $file.addEventListener("change", async () => {
       const before = collected.size;
       json.collected.filter(id => known.has(id)).forEach(id => collected.add(id));
       saveCollected();
-      toast(`Imported ${collected.size - before} new items`);
+      let addedHorses = 0;
+      if (Array.isArray(json.horses)) for (const h of json.horses) if (h && h.id && !horses.some(x => x.id === h.id)) { horses.push(h); addedHorses++; }
+      if (addedHorses) await saveHorses();
+      toast(`Imported ${collected.size - before} new items` + (addedHorses ? ` and ${addedHorses} horses` : ""));
     } else {
       if (!Array.isArray(json.collections)) throw new Error("That isn't a catalogue file.");
       await idbSet("extraCatalog", json);
@@ -286,8 +369,14 @@ async function removeExtra() {
 // ---------- routing ----------
 function route() {
   const path = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
-  const c = path.length ? findCollection(path) : null;
+  const c = path.length && path[0] !== "horses" ? findCollection(path) : null;
   let view;
+  if (path[0] === "horses") {
+    const h = path[1] && horses.find(x => x.id === path[1]);
+    view = h ? passportView(h) : horsesView();
+    document.title = "My Horses · Stable Book";
+    $app.replaceChildren(view); scrollTo(0, 0); return;
+  }
   if (!path.length || !c) view = homeView();
   else if (c.subs.length) view = subView(c, path);
   else view = listView(c, path);
@@ -299,7 +388,7 @@ addEventListener("hashchange", () => { ui = { filter: "all", search: "" }; route
 
 (async function init() {
   applyTheme();
-  try { await loadData(); } catch { $app.textContent = "Couldn't load the catalogue."; }
+  try { await loadData(); await loadHorses(); } catch { $app.textContent = "Couldn't load the catalogue."; }
   route();
   setTimeout(() => document.getElementById("splash").classList.add("hide"), 2200);
   setTimeout(() => document.getElementById("splash").remove(), 2800);
