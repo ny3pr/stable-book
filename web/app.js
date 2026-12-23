@@ -200,8 +200,10 @@ function passportView(h) {
     coat.replaceChildren(el("option", { value: "" }, "Choose coat…"),
       missing ? el("option", { value: h.coat, selected: true }, "Other (no longer listed)") : null,
       opts.map(o => el("option", { value: o.id, selected: o.id === h.coat }, o.name)));
+    coatField.hidden = !opts.length && !missing;
   };
   const coat = el("select", { "aria-label": "Coat", onchange: () => { h.coat = coat.value; save(); } });
+  const coatField = el("label", { class: "field" }, el("span", {}, "Coat"), coat);
   breed.addEventListener("change", () => { h.coat = ""; fillCoat(); save(); });
   fillCoat();
   const choice = (label, key, opts) => el("fieldset", { class: "field" }, el("legend", {}, label),
@@ -248,7 +250,7 @@ function passportView(h) {
       name,
       el("div", { class: "nickwrap" }, el("span", { "aria-hidden": "true" }, "\u2018"), nick, el("span", { "aria-hidden": "true" }, "\u2019")),
       el("label", { class: "field" }, el("span", {}, "Breed"), breed),
-      el("label", { class: "field" }, el("span", {}, "Coat"), coat),
+      coatField,
       choice("Sex", "sex", ["Mare", "Stallion", "Gelding"]),
       choice("Age", "age", ["Youngster", "Adult", "Senior"]),
       disc, stats,
