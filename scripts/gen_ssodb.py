@@ -121,6 +121,57 @@ def build(section, data):
     return {"id": "ssodb-" + section, "title": title, "items": items}
 
 
+COAT_COLORS = {"f11": "black", "f12": "gray", "f13": "white", "f14": "creamy", "f15": "red brown",
+               "f16": "light brown", "f17": "brown", "f18": "dark brown"}
+COAT_PATTERNS = {"p21": "pied", "p22": "spotty", "p23": "patterned"}
+MAGIC_TYPE = 698
+NOT_AVAILABLE_SITE = 98  # "not available anymore" in the database
+
+
+def horses_collection(data):
+    """One item per coat of each breed. Coats that can no longer be bought are left out."""
+    meta = data["aoSSO"]
+    types, sites, subtypes = meta["aTypes"], meta["aSites"], meta["aSubTypes"]
+    coats = {}
+    for row in data["aaData"]:
+        rid, typ, sub, code, sc, lvl, site = row[0], int(row[1]), int(row[2]), str(row[3]), row[4], row[5], int(row[12])
+        key = (typ, sub, code)
+        e = coats.setdefault(key, {"sites": [], "sc": sc, "lvl": lvl})
+        if site != NOT_AVAILABLE_SITE:
+            name = sites.get(str(site), "Unknown")
+            if name not in e["sites"]:
+                e["sites"].append(name)
+    groups = {"Breeds": {}, "Magic Horses": {}}
+    for (typ, sub, code), e in coats.items():
+        if not e["sites"]:
+            continue
+        parts = code.split(",")
+        colors = " & ".join(COAT_COLORS[p] for p in parts if p in COAT_COLORS)
+        pats = ", ".join(COAT_PATTERNS.get(p, p) for p in parts if p.startswith("p"))
+        coat = (colors + (" · " + pats if pats else "")).capitalize()
+        sub_name = ""
+        magic = typ == MAGIC_TYPE
+        if magic:
+            breed = subtypes[str(MAGIC_TYPE - 600)][sub]
+        else:
+            breed = types[str(typ)]
+            s = subtypes.get(str(typ - 600))
+            if sub and isinstance(s, dict):
+                sub_name = s.get(str(sub), "")
+        label = f"{sub_name} – {coat}" if sub_name else coat
+        price = f"{e['sc']:,} Star Coins" if e["sc"] else "not for sale"
+        if e["lvl"]:
+            price += f" · level {e['lvl']}"
+        item = {"id": f"ssodb-horse-{typ}-{sub}-{code.replace(',', '_')}", "name": label,
+                "group": breed, "note": f"{price}\n{' / '.join(e['sites'])}"}
+        groups["Magic Horses" if magic else "Breeds"].setdefault(breed, []).append(item)
+    subs = []
+    for title, by_breed in groups.items():
+        items = [i for b in sorted(by_breed, key=str.lower) for i in sorted(by_breed[b], key=lambda x: x["name"])]
+        subs.append({"id": "ssodb-horses-" + title.split()[0].lower(), "title": title, "items": items})
+    return {"id": "ssodb-horses", "title": "Horses", "items": [], "subcollections": subs}
+
+
 CLOTHES_PLURALS = {"Helmet": "Helmets"}
 
 
@@ -159,6 +210,8 @@ def main():
         else:
             c["items"] = strip(c["items"])
         collections.append(c)
+
+    collections.insert(0, horses_collection(fetch("horses", args.cache)))
 
     for c in collections:
         subs = c.get("subcollections") or [c]

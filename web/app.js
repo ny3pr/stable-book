@@ -5,7 +5,7 @@ const LS_THEME = "ssb.theme";
 const DB_NAME = "ssb", DB_STORE = "kv";
 
 const EMOJI = {
-  fallen_stars: "⭐️", spiders: "🕷️", miniature_donkeys: "🫏", toy_postcards: "📮", "horse-breeds": "🐴",
+  fallen_stars: "⭐️", spiders: "🕷️", miniature_donkeys: "🫏", toy_postcards: "📮", "ssodb-horses": "🐎", "ssodb-horses-magic": "✨",
   "ssodb-equipment": "🏇", "ssodb-clothes": "👚", "ssodb-clothes-helmet": "⛑️", "ssodb-clothes-tops": "👕",
   "ssodb-clothes-gloves": "🧤", "ssodb-clothes-pants": "👖", "ssodb-clothes-shoes": "👢",
   "ssodb-accessories": "🕶️", "ssodb-pets": "🐶", "ssodb-bags": "🎒", "ssodb-decorations": "🏡",
@@ -82,8 +82,11 @@ const saveHorses = () => idbSet("horses", horses).catch(() => toast("Couldn't sa
 // Breeds offered for passports: the Star Stable Database horse breed list, without magic horses.
 const BREEDS = ["Akhal-Teke", "American Paint Horse", "American Quarter Horse", "American Saddlebred", "Andalusian", "Appaloosa", "Arabian", "Arabian Thoroughbred", "Ardennes", "Belgian Warmblood", "Black Forest Horse", "Brabant", "Chincoteague Pony", "Clydesdale", "Connemara", "Criollo", "Curly Horse", "Danish Warmblood", "Dartmoor Pony", "Dutch Warmblood", "English Thoroughbred", "Finnhorse", "Friesian Horse", "Friesian Sport Horse", "Galaxy", "Gotland Pony", "Haflinger", "Hanoverian", "Icelandic Horse", "Irish Cob", "Jorvegian Fjord Horse", "Jorvegian Quarter Horse", "Jorvik Andalusian", "Jorvik Connemara", "Jorvik Friesian", "Jorvik Mountain Horse", "Jorvik Pony", "Jorvik Starter Pony", "Jorvik Warmblood", "Jorvik Wild Horse", "Knabstrupper", "Lipizzaner", "Lusitano", "Marwari", "Morab", "Morgan", "Mule", "Mustang", "Noriker", "North Swedish Horse", "North Swedish Rune Runner", "Norwegian Fjord Horse", "Oldenburg", "Paso Fino", "Percheron", "Pintabian", "Selle Français", "Shire", "Soul Steed", "Spirit", "Super Shire", "Swedish Warmblood", "Tennessee Walker", "Trakehner", "Welsh Pony", "Westphalian"];
 const breedName = h => h.breed || catalogBreedName(h.breedId) || "";
+// Early passports stored an id like "breed-akhal-teke".
 function catalogBreedName(id) {
-  return collections.find(c => c.id === "horse-breeds")?.all.find(b => b.id === id)?.name;
+  if (!id) return "";
+  const slug = s => "breed-" + s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  return BREEDS.find(b => slug(b) === id) || id.replace(/^breed-/, "").replace(/-/g, " ");
 }
 
 async function resizePhoto(file, max = 720) {
