@@ -79,7 +79,9 @@ async function loadData() {
 
 async function loadHorses() { horses = (await idbGet("horses").catch(() => null)) || []; }
 const saveHorses = () => idbSet("horses", horses).catch(() => toast("Couldn't save — storage may be full"));
-const breeds = () => (collections.find(c => c.id === "horse-breeds")?.all || []).slice().sort((a, b) => a.name.localeCompare(b.name));
+// Breeds in the wiki's "Magic Horses" category; not offered for passports.
+const MAGIC = new Set(["Aldrach", "Alvirah", "Antheia", "Audra", "Aurora", "Ayla", "Barkhart", "Birkir", "Bixbite", "Bolt", "Borea", "Brinicle", "Bronte", "Calder", "Calliope", "Dorcha", "Duskgrim", "Earik", "Ephyra", "Erinys", "Faramawr", "Fawncy", "Fendwurm", "Galvatair", "Hanami", "Heidrun", "Hemera", "Hjortensia", "Kampos", "Keima", "Kyria", "Kátur", "Laverna", "Lebkuchen", "Luna", "Lycan", "Monarch", "Máni", "Nemain", "Nixie", "Nottsoren", "Pelagos", "Pepita", "Perla", "Petra", "Pharaoh", "Phoebe", "Prisma", "Proteus", "Ryume", "Sedna", "Serenus", "Shadowshield", "Snowdancer", "Solas", "Songsorrow", "Sylvan Unicorn", "Sól", "Tellina", "Tenebri", "Tombhoof", "Tynan", "Umbra", "Vega", "Vetle", "Whinfell", "Woodear", "Zony"]);
+const breeds = (all = false) => (collections.find(c => c.id === "horse-breeds")?.all || []).filter(b => all || !MAGIC.has(b.name)).sort((a, b) => a.name.localeCompare(b.name));
 
 async function resizePhoto(file, max = 720) {
   const bmp = await createImageBitmap(file);
@@ -159,7 +161,7 @@ function horsesView() {
       el("h1", {}, "My Horses"), el("span", { style: "width:44px" })),
     el("div", { class: "addhorse" }, sel),
     horses.length ? horses.map(h => {
-      const b = breeds().find(x => x.id === h.breedId);
+      const b = breeds(true).find(x => x.id === h.breedId);
       return el("a", { class: "card", href: "#/horses/" + h.id },
         thumb(h),
         el("div", { class: "body" }, el("div", { class: "top" }, el("span", {}, h.name || "Unnamed horse")),
@@ -181,7 +183,7 @@ function passportView(h) {
     oninput: () => { h.nickname = nick.value; nick.size = Math.max(8, nick.value.length + 1); save(); } });
   const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breedId = breed.value; save(); } },
     breeds().map(b => el("option", { value: b.id, selected: b.id === h.breedId }, b.name)));
-  const b = breeds().find(x => x.id === h.breedId);
+  const b = breeds(true).find(x => x.id === h.breedId);
   return el("main", {},
     el("header", { class: "bar sub" },
       el("a", { class: "icon-btn", href: "#/horses", "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
