@@ -8,7 +8,7 @@ const EMOJI = {
   fallen_stars: "⭐️", spiders: "🕷️", miniature_donkeys: "🫏", toy_postcards: "📮", "ssodb-horses": "🐎", "ssodb-horses-magic": "✨",
   "ssodb-equipment": "🏇", "ssodb-clothes": "👚", "ssodb-clothes-helmet": "⛑️", "ssodb-clothes-tops": "👕",
   "ssodb-clothes-gloves": "🧤", "ssodb-clothes-pants": "👖", "ssodb-clothes-shoes": "👢",
-  "ssodb-accessories": "🕶️", "ssodb-pets": "🐶", "ssodb-bags": "🎒", "ssodb-decorations": "🏡",
+  "ssodb-accessories": "🕶️", "ssodb-pets": "🐶", "ssodb-hairstyles": "💇", "ssodb-makeup": "💄", "ssodb-bags": "🎒", "ssodb-decorations": "🏡",
 };
 const emoji = id => EMOJI[id] || "🐎";
 

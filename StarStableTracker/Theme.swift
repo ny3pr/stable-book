@@ -45,6 +45,8 @@ enum Theme {
         case "ssodb-clothes-shoes": "👢"
         case "ssodb-accessories": "🕶️"
         case "ssodb-pets": "🐾"
+        case "ssodb-hairstyles": "💇"
+        case "ssodb-makeup": "💄"
         case "ssodb-bags": "🎒"
         case "ssodb-decorations": "🎀"
         default: "🐎"

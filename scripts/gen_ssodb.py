@@ -172,6 +172,52 @@ def horses_collection(data):
     return {"id": "ssodb-horses", "title": "Horses", "items": [], "subcollections": subs}
 
 
+def hair_colors(code):
+    out = []
+    for c in code.split(","):
+        m = re.fullmatch(r"c+(\d\d)(\d?)", c.strip())
+        if m and 11 <= int(m.group(1)) <= 22:
+            name = COLORS[int(m.group(1)) - 11]
+            out.append(name + (f" (shade {m.group(2)})" if m.group(2) else ""))
+    return " & ".join(out)
+
+
+def price_text(js, sc):
+    price = []
+    if js > 0:
+        price.append(f"{js:,} Shillings")
+    if sc > 0:
+        price.append(f"{sc:,} Star Coins")
+    return " · ".join(price) or "not for sale"
+
+
+def hairstyles_collection(data):
+    meta = data["aoSSO"]
+    types, sites, shops = meta["aTypes"], meta["aSites"], meta["aShops"]
+    items = []
+    for rid, typ, col, js, sc, site, shop, *_ in data["aaData"]:
+        style = html.unescape(types.get(str(typ), "Hairstyle")).strip()
+        style = style[:1].upper() + style[1:]
+        where = f"{sites.get(str(site), 'Unknown')} / {shops.get(str(shop), 'Unknown')}"
+        items.append({"id": f"ssodb-hair-{rid}", "name": hair_colors(col) or "Default colour", "group": style,
+                      "note": f"{price_text(js, sc)}\n{where}"})
+    items.sort(key=lambda i: (i["group"].lower(), i["name"]))
+    return {"id": "ssodb-hairstyles", "title": "Hairstyles", "items": items}
+
+
+def makeup_collection(data):
+    sites, shops = data["aoSSO"]["aSites"], data["aoSSO"]["aShops"]
+    items = []
+    for n, row in enumerate(data["aaData"], 1):
+        rid, js, sc, notes, site_ids, shop_ids = row[0], row[1], row[2], row[9], row[10], row[11]
+        where = " / ".join(sorted({f"{sites.get(str(sid), 'Unknown')} - {shops.get(str(sh), 'Unknown')}"
+                                   for sh in shop_ids for sid in [sh // 100]})) or "Unknown"
+        label = f"Make-up {rid}" + (f" ({', '.join(notes)})" if notes else "")
+        items.append({"id": f"ssodb-makeup-{rid}", "name": label, "group": "Make-up",
+                      "note": f"{price_text(js, sc)}\n{where}"})
+    return {"id": "ssodb-makeup", "title": "Make-Up", "items": items}
+
+
 CLOTHES_PLURALS = {"Helmet": "Helmets"}
 
 
@@ -212,6 +258,8 @@ def main():
         collections.append(c)
 
     collections.insert(0, horses_collection(fetch("horses", args.cache)))
+    collections.append(hairstyles_collection(fetch("hairstyles", args.cache)))
+    collections.append(makeup_collection(fetch("makeup", args.cache)))
 
     for c in collections:
         subs = c.get("subcollections") or [c]
