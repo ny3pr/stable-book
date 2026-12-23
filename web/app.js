@@ -82,6 +82,8 @@ async function loadHorses() { horses = (await idbGet("horses").catch(() => null)
 const saveHorses = () => idbSet("horses", horses).catch(() => toast("Couldn't save — storage may be full"));
 // Breeds offered for passports: the Star Stable Database horse breed list, without magic horses.
 const BREEDS = ["Akhal-Teke", "American Paint Horse", "American Quarter Horse", "American Saddlebred", "Andalusian", "Appaloosa", "Arabian", "Arabian Thoroughbred", "Ardennes", "Belgian Warmblood", "Black Forest Horse", "Brabant", "Chincoteague Pony", "Clydesdale", "Connemara", "Criollo", "Curly Horse", "Danish Warmblood", "Dartmoor Pony", "Dutch Warmblood", "English Thoroughbred", "Finnhorse", "Friesian Horse", "Friesian Sport Horse", "Galaxy", "Gotland Pony", "Haflinger", "Hanoverian", "Icelandic Horse", "Irish Cob", "Jorvegian Fjord Horse", "Jorvegian Quarter Horse", "Jorvik Andalusian", "Jorvik Connemara", "Jorvik Friesian", "Jorvik Mountain Horse", "Jorvik Pony", "Jorvik Starter Pony", "Jorvik Warmblood", "Jorvik Wild Horse", "Knabstrupper", "Lipizzaner", "Lusitano", "Marwari", "Morab", "Morgan", "Mule", "Mustang", "Noriker", "North Swedish Horse", "North Swedish Rune Runner", "Norwegian Fjord Horse", "Oldenburg", "Paso Fino", "Percheron", "Pintabian", "Selle Français", "Shire", "Soul Steed", "Spirit", "Super Shire", "Swedish Warmblood", "Tennessee Walker", "Trakehner", "Welsh Pony", "Westphalian"];
+const DISCIPLINES = ["All rounder", "Happy hacker", "Retired", "Broodmare", "Stud", "Show jumper", "Hunter", "Eventer", "Dressage", "Point to point", "Lessons"];
+const STATS = ["Jump", "Stamina", "Agility", "Temperament", "Bravery", "Intelligence"];
 const breedName = h => h.breed || catalogBreedName(h.breedId) || "";
 // Early passports stored an id like "breed-akhal-teke".
 function catalogBreedName(id) {
@@ -159,7 +161,7 @@ function thumb(h, cls = "") {
 function horsesView() {
   const sel = el("select", { "aria-label": "Add a horse by breed", onchange: () => {
     if (!sel.value) return;
-    const h = { id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), breed: sel.value, name: "", nickname: "", photo: null, added: Date.now() };
+    const h = { id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), breed: sel.value, name: "", nickname: "", coat: "", sex: "", age: "", disciplines: [], stats: {}, ribbons: [], gallery: [], notes: "", photo: null, added: Date.now() };
     horses.push(h); saveHorses(); location.hash = "#/horses/" + h.id;
   } }, el("option", { value: "" }, "＋ Add a horse — choose breed…"), BREEDS.map(b => el("option", { value: b }, b)));
   return el("main", {},
@@ -185,11 +187,55 @@ function passportView(h) {
   } });
   const name = el("input", { class: "pp-name", value: h.name, placeholder: "Barn name", "aria-label": "Barn name", autocomplete: "off",
     oninput: () => { h.name = name.value; save(); } });
-  const nick = el("input", { class: "pp-nick", value: h.nickname, placeholder: "nickname", "aria-label": "Nickname", autocomplete: "off", size: Math.max(8, h.nickname.length + 1),
+  const nick = el("input", { class: "pp-nick", value: h.nickname, placeholder: "call name", "aria-label": "Call name", autocomplete: "off", size: Math.max(8, h.nickname.length + 1),
     oninput: () => { h.nickname = nick.value; nick.size = Math.max(8, nick.value.length + 1); save(); } });
   const cur = breedName(h);
   const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breed = breed.value; save(); } },
     (BREEDS.includes(cur) ? BREEDS : [cur, ...BREEDS]).map(b => el("option", { value: b, selected: b === cur }, b)));
+  h.disciplines ||= []; h.stats ||= {}; h.ribbons ||= []; h.gallery ||= [];
+  const coatNames = () => (collections.find(c => c.id === "ssodb-horses-breeds")?.all || []).filter(i => i.group === h.breed);
+  const fillCoat = () => {
+    const opts = coatNames();
+    const missing = h.coat && !opts.some(o => o.id === h.coat);
+    coat.replaceChildren(el("option", { value: "" }, "Choose coat…"),
+      missing ? el("option", { value: h.coat, selected: true }, "Other (no longer listed)") : null,
+      opts.map(o => el("option", { value: o.id, selected: o.id === h.coat }, o.name)));
+  };
+  const coat = el("select", { "aria-label": "Coat", onchange: () => { h.coat = coat.value; save(); } });
+  breed.addEventListener("change", () => { h.coat = ""; fillCoat(); save(); });
+  fillCoat();
+  const choice = (label, key, opts) => el("fieldset", { class: "field" }, el("legend", {}, label),
+    el("div", { class: "seg wrap" }, opts.map(o => el("button", { type: "button", "aria-pressed": String(h[key] === o), onclick: e => {
+      h[key] = h[key] === o ? "" : o; save();
+      e.currentTarget.parentNode.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.textContent === h[key])));
+    } }, o))));
+  const disc = el("fieldset", { class: "field" }, el("legend", {}, "Discipline(s)"),
+    el("div", { class: "chips" }, DISCIPLINES.map(d => el("button", { type: "button", class: "chip", "aria-pressed": String(h.disciplines.includes(d)), onclick: e => {
+      h.disciplines = h.disciplines.includes(d) ? h.disciplines.filter(x => x !== d) : [...h.disciplines, d]; save();
+      e.currentTarget.setAttribute("aria-pressed", String(h.disciplines.includes(d)));
+    } }, d))));
+  const stats = el("fieldset", { class: "field" }, el("legend", {}, "Stats (1–100)"),
+    el("div", { class: "stats" }, STATS.map(st => el("label", {}, el("span", {}, st),
+      el("input", { type: "number", inputmode: "numeric", min: 1, max: 100, value: h.stats[st] ?? "", oninput: e => {
+        const v = Math.min(100, Math.max(1, Math.round(+e.target.value)));
+        if (e.target.value === "" || isNaN(v)) delete h.stats[st]; else h.stats[st] = v;
+        save();
+      } })))));
+  const ribbonList = el("ul", { class: "ribbons" });
+  const drawRibbons = () => ribbonList.replaceChildren(...h.ribbons.map((r, i) => el("li", {}, el("span", {}, "🎀 " + r),
+    el("button", { type: "button", class: "link", "aria-label": "Remove ribbon " + r, onclick: () => { h.ribbons.splice(i, 1); save(); drawRibbons(); } }, "✕"))));
+  const ribbonIn = el("input", { type: "text", placeholder: "Add a ribbon, e.g. 1st – Jumping Show", "aria-label": "New ribbon", autocomplete: "off",
+    onkeydown: e => { if (e.key === "Enter") { e.preventDefault(); addRibbon(); } } });
+  const addRibbon = () => { const v = ribbonIn.value.trim(); if (!v) return; h.ribbons.push(v); ribbonIn.value = ""; save(); drawRibbons(); };
+  drawRibbons();
+  const galFile = el("input", { type: "file", accept: "image/*", multiple: true, hidden: true, onchange: async () => {
+    try { for (const f of galFile.files) h.gallery.push(await resizePhoto(f, 1024)); await save(); route(); } catch { alert("Couldn't read that image."); }
+  } });
+  const gallery = el("div", { class: "gallery" },
+    h.gallery.map((src, i) => el("div", { class: "gitem" }, el("img", { src, alt: `Gallery photo ${i + 1}` }),
+      el("button", { type: "button", "aria-label": `Remove gallery photo ${i + 1}`, onclick: () => { h.gallery.splice(i, 1); save(); route(); } }, "✕"))),
+    el("button", { type: "button", class: "gadd", onclick: () => galFile.click() }, "＋", el("small", {}, "Add photos")), galFile);
+  const notes = el("textarea", { rows: 3, placeholder: "Anything else about this horse", "aria-label": "Notes", oninput: () => { h.notes = notes.value; save(); } }, h.notes || "");
   return el("main", {},
     el("header", { class: "bar sub" },
       el("a", { class: "icon-btn", href: "#/horses", "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
@@ -202,6 +248,14 @@ function passportView(h) {
       name,
       el("div", { class: "nickwrap" }, el("span", { "aria-hidden": "true" }, "\u2018"), nick, el("span", { "aria-hidden": "true" }, "\u2019")),
       el("label", { class: "field" }, el("span", {}, "Breed"), breed),
+      el("label", { class: "field" }, el("span", {}, "Coat"), coat),
+      choice("Sex", "sex", ["Mare", "Stallion", "Gelding"]),
+      choice("Age", "age", ["Youngster", "Adult", "Senior"]),
+      disc, stats,
+      el("fieldset", { class: "field" }, el("legend", {}, "Ribbons"), ribbonList,
+        el("div", { class: "addrow" }, ribbonIn, el("button", { type: "button", class: "btn-add", onclick: addRibbon }, "Add"))),
+      el("fieldset", { class: "field" }, el("legend", {}, "Gallery"), gallery),
+      el("label", { class: "field" }, el("span", {}, "Notes"), notes),
       el("button", { class: "danger", onclick: () => {
         if (!confirm(`Remove ${h.name || "this horse"}? This can't be undone.`)) return;
         horses = horses.filter(x => x !== h); save(); location.hash = "#/horses";
