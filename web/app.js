@@ -74,6 +74,7 @@ async function loadData() {
   if (bundled) list = list.concat(bundled.collections);
   const extra = await idbGet("extraCatalog").catch(() => null);
   if (extra && !bundled) list = list.concat(extra.collections);
+  list = list.filter(c => c.id === "ssodb-horses").concat(list.filter(c => c.id !== "ssodb-horses"));
   collections = list.map(prep);
 }
 

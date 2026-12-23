@@ -55,7 +55,9 @@ struct Catalog: Codable {
             else { return [] }
             return catalog.collections
         }
-        return Catalog(collections: collections)
+        // Horses lead the home screen.
+        let horses = collections.filter { $0.id == "ssodb-horses" }
+        return Catalog(collections: horses + collections.filter { $0.id != "ssodb-horses" })
     }()
 }
 
