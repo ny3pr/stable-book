@@ -190,6 +190,7 @@ function passportView(h) {
   const nick = el("input", { class: "pp-nick", value: h.nickname, placeholder: "call name", "aria-label": "Call name", autocomplete: "off", size: Math.max(8, h.nickname.length + 1),
     oninput: () => { h.nickname = nick.value; nick.size = Math.max(8, nick.value.length + 1); save(); } });
   const cur = breedName(h);
+  if (!h.breed && cur) h.breed = cur;
   const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breed = breed.value; save(); } },
     (BREEDS.includes(cur) ? BREEDS : [cur, ...BREEDS]).map(b => el("option", { value: b, selected: b === cur }, b)));
   h.disciplines ||= []; h.stats ||= {}; h.ribbons ||= []; h.gallery ||= [];
