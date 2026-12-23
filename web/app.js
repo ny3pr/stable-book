@@ -79,9 +79,12 @@ async function loadData() {
 
 async function loadHorses() { horses = (await idbGet("horses").catch(() => null)) || []; }
 const saveHorses = () => idbSet("horses", horses).catch(() => toast("Couldn't save — storage may be full"));
-// Breeds in the wiki's "Magic Horses" category; not offered for passports.
-const MAGIC = new Set(["Aldrach", "Alvirah", "Antheia", "Audra", "Aurora", "Ayla", "Barkhart", "Birkir", "Bixbite", "Bolt", "Borea", "Brinicle", "Bronte", "Calder", "Calliope", "Dorcha", "Duskgrim", "Earik", "Ephyra", "Erinys", "Faramawr", "Fawncy", "Fendwurm", "Galvatair", "Hanami", "Heidrun", "Hemera", "Hjortensia", "Kampos", "Keima", "Kyria", "Kátur", "Laverna", "Lebkuchen", "Luna", "Lycan", "Monarch", "Máni", "Nemain", "Nixie", "Nottsoren", "Pelagos", "Pepita", "Perla", "Petra", "Pharaoh", "Phoebe", "Prisma", "Proteus", "Ryume", "Sedna", "Serenus", "Shadowshield", "Snowdancer", "Solas", "Songsorrow", "Sylvan Unicorn", "Sól", "Tellina", "Tenebri", "Tombhoof", "Tynan", "Umbra", "Vega", "Vetle", "Whinfell", "Woodear", "Zony"]);
-const breeds = (all = false) => (collections.find(c => c.id === "horse-breeds")?.all || []).filter(b => all || !MAGIC.has(b.name)).sort((a, b) => a.name.localeCompare(b.name));
+// Breeds offered for passports: the Star Stable Database horse breed list, without magic horses.
+const BREEDS = ["Akhal-Teke", "American Paint Horse", "American Quarter Horse", "American Saddlebred", "Andalusian", "Appaloosa", "Arabian", "Arabian Thoroughbred", "Ardennes", "Belgian Warmblood", "Black Forest Horse", "Brabant", "Chincoteague Pony", "Clydesdale", "Connemara", "Criollo", "Curly Horse", "Danish Warmblood", "Dartmoor Pony", "Dutch Warmblood", "English Thoroughbred", "Finnhorse", "Friesian Horse", "Friesian Sport Horse", "Galaxy", "Gotland Pony", "Haflinger", "Hanoverian", "Icelandic Horse", "Irish Cob", "Jorvegian Fjord Horse", "Jorvegian Quarter Horse", "Jorvik Andalusian", "Jorvik Connemara", "Jorvik Friesian", "Jorvik Mountain Horse", "Jorvik Pony", "Jorvik Starter Pony", "Jorvik Warmblood", "Jorvik Wild Horse", "Knabstrupper", "Lipizzaner", "Lusitano", "Marwari", "Morab", "Morgan", "Mule", "Mustang", "Noriker", "North Swedish Horse", "North Swedish Rune Runner", "Norwegian Fjord Horse", "Oldenburg", "Paso Fino", "Percheron", "Pintabian", "Selle Français", "Shire", "Soul Steed", "Spirit", "Super Shire", "Swedish Warmblood", "Tennessee Walker", "Trakehner", "Welsh Pony", "Westphalian"];
+const breedName = h => h.breed || catalogBreedName(h.breedId) || "";
+function catalogBreedName(id) {
+  return collections.find(c => c.id === "horse-breeds")?.all.find(b => b.id === id)?.name;
+}
 
 async function resizePhoto(file, max = 720) {
   const bmp = await createImageBitmap(file);
@@ -152,21 +155,20 @@ function thumb(h, cls = "") {
 function horsesView() {
   const sel = el("select", { "aria-label": "Add a horse by breed", onchange: () => {
     if (!sel.value) return;
-    const h = { id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), breedId: sel.value, name: "", nickname: "", photo: null, added: Date.now() };
+    const h = { id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), breed: sel.value, name: "", nickname: "", photo: null, added: Date.now() };
     horses.push(h); saveHorses(); location.hash = "#/horses/" + h.id;
-  } }, el("option", { value: "" }, "＋ Add a horse — choose breed…"), breeds().map(b => el("option", { value: b.id }, b.name)));
+  } }, el("option", { value: "" }, "＋ Add a horse — choose breed…"), BREEDS.map(b => el("option", { value: b }, b)));
   return el("main", {},
     el("header", { class: "bar sub" },
       el("a", { class: "icon-btn", href: "#/", "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
       el("h1", {}, "My Horses"), el("span", { style: "width:44px" })),
     el("div", { class: "addhorse" }, sel),
     horses.length ? horses.map(h => {
-      const b = breeds(true).find(x => x.id === h.breedId);
       return el("a", { class: "card", href: "#/horses/" + h.id },
         thumb(h),
         el("div", { class: "body" }, el("div", { class: "top" }, el("span", {}, h.name || "Unnamed horse")),
           h.nickname ? el("small", { class: "muted" }, `\u2018${h.nickname}\u2019`) : null,
-          el("small", { class: "muted" }, b ? b.name : "")),
+          el("small", { class: "muted" }, breedName(h))),
         el("span", { class: "chev", "aria-hidden": "true" }, "›"));
     }) : el("div", { class: "empty" }, el("b", {}, "No horses yet"), "Pick a breed above to add your first horse."));
 }
@@ -181,9 +183,9 @@ function passportView(h) {
     oninput: () => { h.name = name.value; save(); } });
   const nick = el("input", { class: "pp-nick", value: h.nickname, placeholder: "nickname", "aria-label": "Nickname", autocomplete: "off", size: Math.max(8, h.nickname.length + 1),
     oninput: () => { h.nickname = nick.value; nick.size = Math.max(8, nick.value.length + 1); save(); } });
-  const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breedId = breed.value; save(); } },
-    breeds().map(b => el("option", { value: b.id, selected: b.id === h.breedId }, b.name)));
-  const b = breeds(true).find(x => x.id === h.breedId);
+  const cur = breedName(h);
+  const breed = el("select", { "aria-label": "Breed", onchange: () => { h.breed = breed.value; save(); } },
+    (BREEDS.includes(cur) ? BREEDS : [cur, ...BREEDS]).map(b => el("option", { value: b, selected: b === cur }, b)));
   return el("main", {},
     el("header", { class: "bar sub" },
       el("a", { class: "icon-btn", href: "#/horses", "aria-label": "Back", style: "display:grid;place-items:center;text-decoration:none" }, "‹"),
@@ -196,7 +198,6 @@ function passportView(h) {
       name,
       el("div", { class: "nickwrap" }, el("span", { "aria-hidden": "true" }, "\u2018"), nick, el("span", { "aria-hidden": "true" }, "\u2019")),
       el("label", { class: "field" }, el("span", {}, "Breed"), breed),
-      b && b.note ? el("p", { class: "muted" }, b.note) : null,
       el("button", { class: "danger", onclick: () => {
         if (!confirm(`Remove ${h.name || "this horse"}? This can't be undone.`)) return;
         horses = horses.filter(x => x !== h); save(); location.hash = "#/horses";
